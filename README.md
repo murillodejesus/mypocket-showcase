@@ -1,185 +1,128 @@
 <details>
-<summary>🇧🇷 <strong>Ler este Case Study completo em Português (PT-BR)</strong> — clique para expandir</summary>
+<summary>🇧🇷 <strong>Ler este Case Study em Português (PT-BR)</strong> — clique para expandir</summary>
 
 <br />
 
-## 💚 MyPocket — Smart Finance PWA (Arquitetura & Estudo de Caso)
+## 💚 MyPocket `v2.0.0` — Smart Finance PWA (Case Study & Arquitetura)
 
-Este repositório é o **showcase público de produto e engenharia** do **MyPocket (v1.8+)** — um aplicativo pessoal **mobile-first (PWA)** de gestão financeira inteligente construído com código autoral em **Next.js 15, TypeScript, Tailwind CSS, Supabase (PostgreSQL + RLS), Google Gemini API e Google Apps Script**.
+Este repositório é o **showcase público de arquitetura, segurança e produto** do **MyPocket (`v2.0.0`)** — um aplicativo pessoal **Offline-First e Mobile-First (PWA)** de controle financeiro inteligente construído em **Next.js 15, TypeScript, Tailwind CSS, Supabase (PostgreSQL + RLS), Gemini API, WebAuthn e Google Apps Script**.
 
-🌐 **Página Interativa do Showcase (em Português):** https://murillodejesus.github.io/mypocket-showcase/?lang=pt  
-🧪 **Demo Open-Source Complementar (Extrator Estruturado com Gemini API):** https://murillodejesus.github.io/gemini-structured-extractor/?lang=pt
+🌐 **Página Interativa do Showcase (GitHub Pages):** https://murillodejesus.github.io/mypocket-showcase/
 
-> 🔒 **Nota sobre o repositório:** o MyPocket é um produto pessoal ativo e em evolução contínua, por isso o código-fonte de produção permanece privado. Este showcase documenta a arquitetura, decisões de engenharia, políticas de segurança (RLS) e o fluxo de integração da **Gemini API** sem expor credenciais nem código proprietário.
+> 🔒 **Por que este repositório não contém o código-fonte completo?**  
+> O MyPocket é um produto pessoal em uso real e evolução contínua; o código de produção permanece privado. Este showcase documenta a arquitetura, decisões de engenharia, políticas de segurança (RLS + criptografia), galeria real de telas e o fluxo de integração da **Gemini API**.
 
-### 🎯 Problema & Visão do Produto
-
-Controlar finanças pessoais falha quando cada compra exige digitação manual cansativa entre notas fiscais, áudios, extratos bancários (OFX/CSV) e faturas compartilhadas.
-
-O **MyPocket** elimina a digitação manual mantendo controle total e segurança:
-- **Ingestão Multimodal via Gemini API:** converte notas fiscais, áudios, arquivos **OFX** e **CSV** em lançamentos normalizados com schema JSON validado.
-- **Automação 24h no Google Drive:** rotinas em **Google Apps Script** monitoram uma pasta dedicada no Drive e alimentam o pipeline automaticamente.
-- **Cartões, Parcelas, Divisão de Gastos e Terceiros:** controla datas de fechamento/vencimento, projeção de parcelas, despesas divididas e saldos de terceiros.
-- **PWA Mobile-First Dark Neon:** instalável na tela inicial do celular com navegação rápida para uso diário.
-
-> **Sobre o uso de IA:** o MyPocket usa IA exclusivamente via **integração de APIs dentro do produto** (Gemini API para extração estruturada de dados e assistente financeiro conectado aos dados) — o aplicativo é desenvolvido com código autoral em TypeScript/Next.js, não gerado por IA.
-
-### 🏗️ Arquitetura do Sistema
-
-```mermaid
-flowchart TB
-    User["Usuário Mobile / Desktop<br/>(PWA Instalável — Next.js 15 + TypeScript)"]
-
-    subgraph Ingestion["Ingestão Multimodal & Automatizada"]
-        Manual["Entrada Manual / Foto de Nota / Áudio"]
-        BankFiles["Extratos Bancários OFX & CSV"]
-        DriveWatch["Google Apps Script<br/>(Monitor 24h do Google Drive)"]
-    end
-
-    subgraph AI["Camada de Integração de API de IA"]
-        Gemini["Google Gemini API<br/>(Extração Estruturada via JSON Schema)"]
-        Validator["Validação de Schema em TypeScript<br/>& Normalização"]
-    end
-
-    subgraph Backend["Camada de Dados & Segurança (Supabase)"]
-        Auth["Supabase Auth (JWT)"]
-        PG["PostgreSQL + Row Level Security (RLS)"]
-    end
-
-    User --> Manual
-    User --> BankFiles
-    DriveWatch --> Gemini
-    Manual --> Gemini
-    BankFiles --> Validator
-    Gemini --> Validator
-    Validator --> Auth
-    Auth --> PG
-    PG --> User
-```
-
-### 🔐 Principais Decisões de Engenharia
-
-1. **Isolamento no nível do banco com Supabase Row Level Security (RLS):**
-   Todas as tabelas financeiras (`transactions`, `cards`, `installments`, `third_party_balances`) aplicam políticas RLS diretamente no PostgreSQL:
-
-   ```sql
-   ALTER TABLE transactions ENABLE ROW LEVEL SECURITY;
-
-   CREATE POLICY "Users can only access their own transactions"
-     ON transactions
-     FOR ALL
-     USING (auth.uid() = user_id)
-     WITH CHECK (auth.uid() = user_id);
-   ```
-
-2. **Extração Estruturada Determinística via Gemini API:**
-   Em vez de depender de texto livre, o MyPocket envia um contrato `responseSchema` em JSON e valida todo payload em TypeScript antes de gravar no banco (normalizando valores em `R$`, datas `YYYY-MM-DD`, estabelecimentos e categorias).
-3. **Pipeline 24h sem custo no Google Drive:**
-   Um script agendado no Google Apps Script monitora novos comprovantes/OFX/CSV, envia para a ingestão e arquiva arquivos já processados.
-
-### 🛠️ Tech Stack
-
-| Camada | Tecnologias |
-| :--- | :--- |
-| **Frontend & UI** | `Next.js 15` · `React` · `TypeScript` · `Tailwind CSS` · `PWA` |
-| **Backend & Database** | `PostgreSQL` · `Supabase Auth` · `Row Level Security (RLS)` |
-| **AI APIs & Automation** | `Gemini API (Structured Output)` · `Google Apps Script` · `Parsers OFX / CSV` |
-| **Deploy** | `Vercel` · `GitHub` |
-
-### 📸 Screenshots & Mídia
-
-Para exibir prints reais do MyPocket aqui, adicione as imagens na pasta `screenshots/`:
-- `screenshots/dashboard.png` — Visão geral mobile dark neon
-- `screenshots/ai-ingestion.png` — Fluxo de extração estruturada via Gemini API
-- `screenshots/cards-and-splits.png` — Painel de cartões e divisão de gastos
+### O que há de mais recente na `v2.0.0`
+- **🔔 Alertas Inteligentes:** avisos discretos de contas atrasadas/vencendo em 3 dias, fechamento/vencimento de cartões e tetos de categoria ≥ 80%.
+- **🧠 Fechamento Mensal com IA:** comparativo automático do que mais subiu e baixou vs. mês anterior, projeção do próximo mês (parcelas + fixas) e diagnóstico personalizado via Gemini API.
+- **🔍 Busca Global Multi-Meses:** pesquisa instantânea em todo o histórico com filtros avançados e totais acumulados.
+- **📸 Câmera Leve Eco-RAM & Web Share Target:** câmera integrada no PWA (elimina falta de memória no Android) + compartilhamento direto de prints de Pix, PDFs e CSV pelo menu Compartilhar do celular.
+- **📶 Modo Offline Completo:** Service Worker + cofre persistente no IndexedDB + fila FIFO de sincronização automática ao reconectar.
+- **🧬 Biometria WebAuthn, PIN PBKDF2 & Backup AES-256-GCM:** desbloqueio por Digital/Face ID + PIN criptografado (120 mil iterações), botão **Pagar Fatura** em 1 clique e backups completos criptografados.
+- **🛡️ Blindagem de Segurança E/S:** CSP restritiva, Rate Limiting em todas as APIs, JWT + trava de proprietário, webhook SHA-256 `timingSafeEqual`, proteção anti-CSV Formula Injection e 10 tabelas com **Row Level Security (RLS)**.
 
 ---
 
 </details>
 
-# 💚 MyPocket — Smart Finance PWA (Architecture & Case Study)
+# 💚 MyPocket `v2.0.0` — Smart Finance PWA (Architecture & Case Study)
 
-Public product & engineering showcase for **MyPocket (v1.8+)** — a personal, handcrafted **mobile-first Progressive Web App (PWA)** for smart financial management built with **Next.js 15, TypeScript, Tailwind CSS, Supabase (PostgreSQL + RLS), Google Gemini API, and Google Apps Script**.
+![Version](https://img.shields.io/badge/version-v2.0.0-00f59b?style=for-the-badge&labelColor=0b1322)
+![Next.js](https://img.shields.io/badge/Next.js-15-000000?style=for-the-badge&logo=nextdotjs)
+![Supabase](https://img.shields.io/badge/Supabase-PostgreSQL%20%2B%20RLS-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Gemini AI](https://img.shields.io/badge/Gemini-Multimodal%20API-4285F4?style=for-the-badge&logo=google)
+![Offline PWA](https://img.shields.io/badge/PWA-Offline--First-065f46?style=for-the-badge)
 
-🌐 **Interactive Showcase (GitHub Pages):** https://murillodejesus.github.io/mypocket-showcase/ (EN & PT-BR toggle in the header, or direct PT-BR link via `?lang=pt`)  
+Public product & engineering showcase for **MyPocket (`v2.0.0`)** — an **Offline-First, mobile-first Progressive Web App (PWA)** for smart financial management built with **Next.js 15, TypeScript, Tailwind CSS, Supabase (PostgreSQL + RLS), IndexedDB, WebAuthn, Google Gemini API, and Google Apps Script**.
+
+🌐 **Interactive Showcase & Screenshot Gallery (GitHub Pages):** https://murillodejesus.github.io/mypocket-showcase/  
 🧪 **Live Companion Demo (Open-Source Gemini Extraction Workbench):** https://github.com/murillodejesus/gemini-structured-extractor
 
-> 🔒 **Repository Note:** MyPocket is an active personal product in continuous evolution, so its production source code remains private. This public showcase documents its system architecture, security model, and AI API integration patterns without exposing private credentials or proprietary business code.
+> 🔒 **Repository Note:** MyPocket is an active personal product in continuous evolution (`v1.0` → `v2.0.0`), so its production source code remains private. This showcase documents its system architecture, security engineering, real demo screenshots, and AI integration patterns.
 
 ---
 
-## 🎯 Problem & Product Vision
+## 📱 Real App Screens (Emerald Pulse Dark Neon)
 
-Tracking personal finances breaks down when every purchase requires tedious manual typing across receipts, voice reminders, bank exports (OFX/CSV), and shared credit card bills.
+<p align="center">
+  <table>
+    <tr>
+      <td align="center"><strong>💚 Interactive Home</strong></td>
+      <td align="center"><strong>➕ Quick Capture</strong></td>
+      <td align="center"><strong>💳 Cards &amp; Radar</strong></td>
+      <td align="center"><strong>✂️ Split Expenses</strong></td>
+    </tr>
+    <tr>
+      <td><img src="site/screenshots/home.png" alt="MyPocket Home Screen" width="200" /></td>
+      <td><img src="site/screenshots/quick-capture.png" alt="MyPocket Quick Capture Menu" width="200" /></td>
+      <td><img src="site/screenshots/cards.png" alt="Credit Cards & Future Installments Radar" width="200" /></td>
+      <td><img src="site/screenshots/splits.png" alt="Smart Expense Splitting" width="200" /></td>
+    </tr>
+    <tr>
+      <td align="center"><strong>🤝 Third-Party Billing</strong></td>
+      <td align="center"><strong>📅 Multi-Month Calendar</strong></td>
+      <td align="center"><strong>🎯 Category Caps</strong></td>
+      <td align="center"><strong>🎛️ Custom Dock &amp; Glow</strong></td>
+    </tr>
+    <tr>
+      <td><img src="site/screenshots/third-party.png" alt="Third-Party Reimbursements" width="200" /></td>
+      <td><img src="site/screenshots/calendar.png" alt="Interactive Financial Calendar" width="200" /></td>
+      <td><img src="site/screenshots/budgets.png" alt="Category Spending Caps" width="200" /></td>
+      <td><img src="site/screenshots/dock-settings.png" alt="Customizable Dock & Neon Settings" width="200" /></td>
+    </tr>
+  </table>
+</p>
 
-**MyPocket** eliminates manual data entry while keeping full control and security:
-- **Multimodal Ingestion via Gemini API:** Converts receipts, voice notes, OFX statements, and CSV exports into strictly structured, categorized financial transactions.
-- **24/7 Google Drive Automation:** Google Apps Script monitors designated Drive folders and triggers ingestion automatically.
-- **Credit Cards, Splits & Third-Party Balances:** Tracks billing cycles, installments, shared expenses, and amounts owed by/to other people.
-- **Mobile-First Dark Neon PWA:** Installable on Android/iOS home screens with fast navigation built for daily use.
-
-> **About AI usage:** MyPocket uses AI strictly via **API integrations inside the product** (Gemini API structured data extraction & in-app financial assistant) — the application itself is handcrafted TypeScript/Next.js engineering, not AI-generated code.
+*(See all **11 full-resolution screens** with interactive zoom & EN/PT-BR switcher on the [live GitHub Pages showcase](https://murillodejesus.github.io/mypocket-showcase/#screenshots).)*
 
 ---
 
-## 🏗️ System Architecture
+## ✨ Highlights (`v1.9` & `v2.0.0`)
+
+- **🔔 Smart Alerts Bar:** Actionable alerts on Home for overdue/upcoming bills (≤ 3 days), credit card closing/due dates, and category caps ≥ 80%.
+- **🧠 AI Monthly Closing & Next-Month Forecast:** Executive monthly breakdown (top risers & drops vs. prior month, fixed + installments projection, and Gemini AI insights with offline fallback).
+- **🔍 Global Multi-Month Search:** Accent-insensitive search across the entire transaction history with period, category, and person filters plus live accumulated totals.
+- **📸 Eco-RAM In-App Camera & Android Web Share Target:** Lightweight `getUserMedia` camera (`1280×960` → ~150 KB via `createImageBitmap`) prevents Android OOM crashes, plus native Share Sheet ingestion for Pix screenshots, receipts, PDFs, `.OFX` and `.CSV`.
+- **📶 Offline-First PWA + IndexedDB Sync Queue:** Service Worker shell caching + Persistent IndexedDB vault + FIFO sync queue let you open the app and log/edit expenses with zero signal — auto-syncing once back online.
+- **🧬 WebAuthn Biometrics, PBKDF2 PIN & AES-256-GCM Backups:** Native Fingerprint/Face ID + PBKDF2-HMAC-SHA256 PIN lock (120k iterations), 1-tap **Pay Card Statement**, and SHA-256 / AES-256-GCM encrypted full backups.
+
+---
+
+## 🏗️ System Architecture (`v2.0.0`)
 
 ```mermaid
 flowchart TB
-    User["Mobile / Desktop User<br/>(Installable PWA — Next.js 15 + TypeScript)"]
+    User["Mobile / Desktop PWA<br/>(Next.js 15 + Service Worker + IndexedDB Vault)"]
 
-    subgraph Ingestion["Multimodal & Automated Ingestion"]
-        Manual["Manual Entry / Receipt Photo / Voice Note"]
-        BankFiles["OFX & CSV Bank Exports"]
-        DriveWatch["Google Apps Script<br/>(24/7 Google Drive Watcher)"]
+    subgraph Capture["Multimodal & Automated Ingestion"]
+        Cam["Eco-RAM Camera / Voice / Android Share Target"]
+        BankFiles["Brazilian OFX & CSV Parsers"]
+        DriveWatch["Google Apps Script<br/>(24/7 Drive Watcher — SHA-256 Webhook)"]
+    end
+
+    subgraph Security["Defense-in-Depth Security Layer"]
+        Lock["WebAuthn Biometrics + PBKDF2 PIN + AES-256 Backups"]
+        ApiGuard["JWT Owner-Lock + Rate Limiting (429) + CSP/HSTS"]
     end
 
     subgraph AI["AI API Integration Layer"]
-        Gemini["Google Gemini API<br/>(Structured JSON Schema Extraction)"]
-        Validator["TypeScript Schema Validation<br/>& Normalization"]
+        Gemini["Google Gemini API<br/>(Structured JSON Extraction, Assistant & Monthly Closing)"]
     end
 
-    subgraph Backend["Data & Security Layer (Supabase)"]
-        Auth["Supabase Auth (JWT)"]
-        PG["PostgreSQL + Row Level Security (RLS)"]
+    subgraph Backend["Data Layer (Supabase)"]
+        PG["PostgreSQL + Row Level Security (10 Tables)"]
     end
 
-    User --> Manual
+    User --> Lock
+    User --> Cam
     User --> BankFiles
-    DriveWatch --> Gemini
-    Manual --> Gemini
-    BankFiles --> Validator
-    Gemini --> Validator
-    Validator --> Auth
-    Auth --> PG
-    PG --> User
+    Cam --> ApiGuard
+    BankFiles --> ApiGuard
+    DriveWatch --> ApiGuard
+    ApiGuard --> Gemini
+    Gemini --> PG
+    User <-->|"Online Sync / Offline Queue"| PG
 ```
-
----
-
-## 🔐 Key Engineering Decisions
-
-### 1. Database-Level Isolation with Supabase Row Level Security (RLS)
-Every financial table (`transactions`, `cards`, `installments`, `third_party_balances`) enforces strict PostgreSQL RLS policies so authorization is guaranteed at the database engine level, not only in frontend or API routes:
-
-```sql
-ALTER TABLE transactions ENABLE ROW LEVEL SECURITY;
-
-CREATE POLICY "Users can only access their own transactions"
-  ON transactions
-  FOR ALL
-  USING (auth.uid() = user_id)
-  WITH CHECK (auth.uid() = user_id);
-```
-
-### 2. Deterministic Structured Extraction via Gemini API
-Instead of parsing fragile free-form text from LLM responses, MyPocket integrates the Gemini API with structured JSON schemas and validates every payload in TypeScript before persisting to PostgreSQL:
-- Normalizes Brazilian currency formatting (`R$ 79,90` → `79.90`) and ISO dates (`YYYY-MM-DD`).
-- Maps merchant names to user-defined categories and credit cards.
-- Supports receipts, short voice memos, and bank statement files seamlessly.
-
-### 3. Zero-Friction 24/7 Google Drive Pipeline
-Google Apps Script watches an inbox folder in Google Drive on a schedule, picks up newly uploaded receipts or OFX/CSV files, triggers structured processing, and archives processed files automatically.
 
 ---
 
@@ -187,21 +130,11 @@ Google Apps Script watches an inbox folder in Google Drive on a schedule, picks 
 
 | Layer | Technologies |
 | :--- | :--- |
-| **Frontend & UI** | `Next.js 15` · `React` · `TypeScript` · `Tailwind CSS` · `PWA` |
-| **Backend & Database** | `PostgreSQL` · `Supabase Auth` · `Row Level Security (RLS)` |
-| **AI APIs & Automation** | `Gemini API (Structured Output)` · `Google Apps Script` · `OFX / CSV Parsers` |
-| **Deployment** | `Vercel` · `GitHub` |
-
----
-
-## 📸 Screenshots & Media
-
-To display real screenshots of MyPocket right here, add your images to the `screenshots/` directory:
-- `screenshots/dashboard.png` — Main dark-neon mobile overview
-- `screenshots/ai-ingestion.png` — Gemini API receipt & audio structured extraction flow
-- `screenshots/cards-and-splits.png` — Credit card billing cycle & expense splitting view
-
-*(In the meantime, explore the interactive dark-neon product preview on the [live GitHub Pages showcase](https://murillodejesus.github.io/mypocket-showcase/).)*
+| **Frontend & Offline PWA** | `Next.js 15` · `React 19` · `TypeScript` · `Tailwind CSS` · `Service Worker` · `IndexedDB` · `Web Share Target` |
+| **Security & Crypto** | `WebAuthn (Face ID / Fingerprint)` · `Web Crypto (PBKDF2 / AES-256-GCM / SHA-256)` · `CSP` · `Rate Limiting` |
+| **Backend & Database** | `PostgreSQL` · `Supabase Auth (JWT)` · `Row Level Security (RLS)` |
+| **AI & Automation** | `Google Gemini API (Multimodal & JSON Schema)` · `Google Apps Script (24/7 Drive)` · `OFX / CSV Parsers` |
+| **Deployment** | `Vercel` · `GitHub Actions` · `GitHub Pages` |
 
 ---
 

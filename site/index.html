@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>MyPocket — Smart Finance PWA | Architecture & Case Study</title>
+    <title>MyPocket v2.0.0 — Smart Finance PWA | Architecture & Case Study</title>
     <meta
       name="description"
-      content="Public product and engineering case study for MyPocket, a mobile-first Smart Finance PWA built with Next.js 15, TypeScript, Supabase RLS, Gemini API, and Google Apps Script."
+      content="Public product and engineering case study for MyPocket v2.0.0 — an Offline-First mobile Smart Finance PWA built with Next.js 15, TypeScript, Supabase RLS, Gemini API, WebAuthn biometrics, AES-256 backups, and Google Apps Script."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -21,9 +21,16 @@
       <div class="container header-inner">
         <a href="#" class="brand">
           <span class="brand-dot" aria-hidden="true"></span>
-          <span>MyPocket</span>
-          <span class="version-tag" data-i18n="versionTag">v1.8+ Case Study</span>
+          <span>My<span class="brand-neon">Pocket</span></span>
+          <span class="version-tag">v2.0.0</span>
         </a>
+
+        <nav class="header-nav" aria-label="Section links">
+          <a href="#screenshots" class="nav-link" data-i18n="navScreens">Screens</a>
+          <a href="#features" class="nav-link" data-i18n="navFeatures">Features</a>
+          <a href="#architecture" class="nav-link" data-i18n="navArch">Architecture</a>
+          <a href="#roadmap" class="nav-link" data-i18n="navRoadmap">Roadmap</a>
+        </nav>
 
         <div class="header-actions">
           <div class="lang-toggle" role="group" aria-label="Language switch">
@@ -35,9 +42,8 @@
             target="_blank"
             rel="noreferrer"
             class="nav-link"
-            data-i18n="githubRepo"
           >
-            GitHub Repo
+            GitHub
           </a>
           <a
             id="extractor-nav-link"
@@ -54,50 +60,72 @@
     </header>
 
     <main>
+      <!-- Hero -->
       <section class="hero">
         <div class="container hero-grid">
           <div class="hero-copy">
-            <p class="eyebrow" data-i18n="eyebrow">PERSONAL PRODUCT CASE STUDY • PRIVATE PRODUCTION REPO</p>
-            <h1 data-i18n="heroTitle">Smart Finance PWA engineered for zero-friction daily tracking</h1>
+            <p class="eyebrow" data-i18n="eyebrow">
+              VERSION 2.0.0 • OFFLINE-FIRST SMART FINANCE PWA • PRIVATE PRODUCTION REPO
+            </p>
+            <h1 data-i18n="heroTitle">
+              Smart Finance PWA engineered for zero-friction daily tracking
+            </h1>
             <p class="lead" data-i18n="heroLead">
-              MyPocket combines handcrafted full-stack engineering (Next.js 15, TypeScript, Supabase RLS) with direct Gemini API integration to extract structured financial records from receipts, voice notes, OFX, and CSV files — automatically.
+              MyPocket combines full-stack engineering (Next.js 15, TypeScript, Supabase RLS, IndexedDB offline vault, WebAuthn biometrics &amp; AES-256 backups) with direct Gemini AI integration to turn receipts, voice notes, shared Pix screenshots, OFX and CSV files into clean financial insights — even offline.
             </p>
 
             <div class="hero-metrics">
               <div class="metric">
-                <span class="metric-val">4</span>
-                <span class="metric-lbl" data-i18n="m1">Input channels (Receipts, Audio, OFX, CSV)</span>
+                <span class="metric-val">v2.0</span>
+                <span class="metric-lbl" data-i18n="m1">
+                  Offline-first PWA + Smart Alerts + AI Monthly Closing
+                </span>
               </div>
               <div class="metric">
-                <span class="metric-val">24/7</span>
-                <span class="metric-lbl" data-i18n="m2">Google Drive automation via Apps Script</span>
+                <span class="metric-val">5+</span>
+                <span class="metric-lbl" data-i18n="m2">
+                  Capture flows: Eco Camera, Voice, Share Target, OFX/CSV, Drive 24/7
+                </span>
               </div>
               <div class="metric">
-                <span class="metric-val">RLS</span>
-                <span class="metric-lbl" data-i18n="m3">PostgreSQL row-level user isolation</span>
+                <span class="metric-val">E2E</span>
+                <span class="metric-lbl" data-i18n="m3">
+                  Supabase RLS + PBKDF2 PIN + WebAuthn Biometrics + AES-256
+                </span>
               </div>
             </div>
 
+            <div class="hero-cta-row">
+              <a href="#screenshots" class="btn-primary" data-i18n="exploreScreens">
+                Explore Real Screens (11)
+              </a>
+              <a href="#architecture" class="btn-secondary" data-i18n="inspectArch">
+                Inspect Architecture &amp; Security
+              </a>
+            </div>
+
             <div class="ai-clarity-box">
-              <strong data-i18n="aiClarityTitle">How AI is used here:</strong>
+              <strong data-i18n="aiClarityTitle">Real production evolution:</strong>
               <span data-i18n="aiClarityBody">
-                AI is integrated strictly through the Gemini API as an in-app feature for structured data extraction and financial insights — the codebase is handcrafted, not AI-generated.
+                Built and refined across 10+ releases (v1.0 → v2.0.0) from real daily mobile usage — integrating Gemini API structured extraction, offline sync queues, strict CSP/rate-limiting, and PostgreSQL Row Level Security.
               </span>
             </div>
           </div>
 
-          <div class="phone-stage" aria-label="Interactive MyPocket mobile preview">
+          <!-- Interactive Mobile Phone Preview -->
+          <div class="phone-stage" aria-label="Interactive MyPocket v2.0 mobile preview">
             <div class="phone-frame">
               <div class="phone-notch"></div>
               <div class="phone-topbar">
-                <span class="phone-brand">MyPocket</span>
-                <span class="phone-month" data-i18n="phoneMonth">Apr 2026</span>
+                <span class="phone-brand">My<span>Pocket</span> <small>v2.0</small></span>
+                <span class="phone-month" data-i18n="phoneMonth">Dec 2026</span>
               </div>
 
               <div class="phone-tabs" role="tablist" aria-label="Preview screens">
-                <button type="button" role="tab" aria-selected="true" class="active" data-screen="overview" data-i18n="tabOverview">Overview</button>
-                <button type="button" role="tab" aria-selected="false" data-screen="ingestion" data-i18n="tabAi">Gemini API</button>
-                <button type="button" role="tab" aria-selected="false" data-screen="cards" data-i18n="tabCards">Cards &amp; Splits</button>
+                <button type="button" role="tab" aria-selected="true" class="active" data-screen="overview" data-i18n="tabOverview">Home</button>
+                <button type="button" role="tab" aria-selected="false" data-screen="closing" data-i18n="tabClosing">AI Closing</button>
+                <button type="button" role="tab" aria-selected="false" data-screen="cards" data-i18n="tabCards">Cards</button>
+                <button type="button" role="tab" aria-selected="false" data-screen="security" data-i18n="tabSecurity">Security</button>
               </div>
 
               <div class="phone-screen" id="phone-screen-content"></div>
@@ -106,29 +134,116 @@
         </div>
       </section>
 
+      <!-- What's New in v2.0.0 Banner -->
+      <section class="section section-highlight" id="whats-new">
+        <div class="container">
+          <div class="section-head">
+            <span class="pill-badge" data-i18n="newBadge">LATEST RELEASE • v2.0.0</span>
+            <h2 data-i18n="newTitle">What&apos;s New in v1.9 &amp; v2.0.0</h2>
+            <p data-i18n="newSubtitle">
+              Major leap in mobile intelligence, offline resilience, biometric security, and zero-friction sharing.
+            </p>
+          </div>
+
+          <div class="release-grid">
+            <article class="release-card">
+              <div class="release-icon">🔔</div>
+              <h3 data-i18n="r1Title">Smart Alerts Bar</h3>
+              <p data-i18n="r1Body">
+                Non-intrusive alerts on Home for overdue bills, bills due within 3 days, credit card closing/due dates, and category caps above 80%.
+              </p>
+            </article>
+            <article class="release-card">
+              <div class="release-icon">🧠</div>
+              <h3 data-i18n="r2Title">AI Monthly Closing &amp; Forecast</h3>
+              <p data-i18n="r2Body">
+                Executive monthly card comparing top risers &amp; drops vs. prior month, next-month fixed + installment projection, and Gemini AI insights.
+              </p>
+            </article>
+            <article class="release-card">
+              <div class="release-icon">🔍</div>
+              <h3 data-i18n="r3Title">Global Multi-Month Search</h3>
+              <p data-i18n="r3Body">
+                Instant accent-insensitive search across the entire transaction history with period/category/person filters and live accumulated totals.
+              </p>
+            </article>
+            <article class="release-card">
+              <div class="release-icon">📸</div>
+              <h3 data-i18n="r4Title">Eco-RAM Camera &amp; Web Share Target</h3>
+              <p data-i18n="r4Body">
+                In-app lightweight camera prevents Android OOM crashes (~150 KB receipts), plus native Android Share Sheet ingestion for Pix screenshots, PDFs &amp; CSVs.
+              </p>
+            </article>
+            <article class="release-card">
+              <div class="release-icon">📶</div>
+              <h3 data-i18n="r5Title">Offline-First Vault &amp; Auto Sync</h3>
+              <p data-i18n="r5Body">
+                Service Worker + Persistent IndexedDB vault lets you open the app and record/edit expenses with zero signal — auto-syncing once back online.
+              </p>
+            </article>
+            <article class="release-card">
+              <div class="release-icon">🧬</div>
+              <h3 data-i18n="r6Title">Biometrics, PIN &amp; AES-256 Backups</h3>
+              <p data-i18n="r6Body">
+                WebAuthn Fingerprint / Face ID + PBKDF2-SHA256 PIN lock (120k iterations), 1-tap Pay Card Statement, and encrypted AES-256-GCM full JSON backups.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Real App Screenshots Gallery -->
+      <section class="section" id="screenshots">
+        <div class="container">
+          <div class="section-head gallery-head">
+            <div>
+              <h2 data-i18n="galTitle">Real App Screens (Emerald Pulse Dark Neon)</h2>
+              <p data-i18n="galSubtitle">
+                Captured directly from MyPocket running in demo mode — click any screen to inspect full resolution.
+              </p>
+            </div>
+            <div class="gallery-filters" role="tablist" aria-label="Filter screenshots">
+              <button type="button" class="filter-btn active" data-filter="all" data-i18n="fltAll">All (11)</button>
+              <button type="button" class="filter-btn" data-filter="core" data-i18n="fltCore">Home &amp; Capture</button>
+              <button type="button" class="filter-btn" data-filter="cards" data-i18n="fltCards">Cards &amp; Splits</button>
+              <button type="button" class="filter-btn" data-filter="planning" data-i18n="fltPlan">Planning</button>
+            </div>
+          </div>
+
+          <div class="gallery-grid" id="gallery-grid"></div>
+        </div>
+      </section>
+
+      <!-- Architecture Explorer -->
       <section class="section" id="architecture">
         <div class="container">
           <div class="section-head">
-            <h2 data-i18n="archTitle">Interactive Architecture Explorer</h2>
-            <p data-i18n="archSubtitle">Select any stage of the production pipeline to inspect its responsibilities and real engineering patterns.</p>
+            <h2 data-i18n="archTitle">Interactive Architecture &amp; Security Explorer</h2>
+            <p data-i18n="archSubtitle">
+              Select any layer of the v2.0.0 production stack to inspect responsibilities, cryptography, and real engineering patterns.
+            </p>
           </div>
 
           <div class="pipeline-steps" role="tablist" aria-label="Architecture layers">
             <button type="button" role="tab" aria-selected="true" class="pipeline-btn active" data-stage="pwa">
               <span class="step-num">01</span>
-              <span class="step-title" data-i18n="stepPwa">Next.js 15 PWA</span>
+              <span class="step-title" data-i18n="stepPwa">Offline-First PWA</span>
             </button>
             <button type="button" role="tab" aria-selected="false" class="pipeline-btn" data-stage="gemini">
               <span class="step-num">02</span>
-              <span class="step-title" data-i18n="stepGemini">Gemini API Layer</span>
+              <span class="step-title" data-i18n="stepGemini">Gemini AI &amp; Share</span>
             </button>
             <button type="button" role="tab" aria-selected="false" class="pipeline-btn" data-stage="supabase">
               <span class="step-num">03</span>
               <span class="step-title" data-i18n="stepSupabase">Supabase Auth &amp; RLS</span>
             </button>
-            <button type="button" role="tab" aria-selected="false" class="pipeline-btn" data-stage="drive">
+            <button type="button" role="tab" aria-selected="false" class="pipeline-btn" data-stage="security">
               <span class="step-num">04</span>
-              <span class="step-title" data-i18n="stepDrive">Apps Script 24/7 Sync</span>
+              <span class="step-title" data-i18n="stepSecurity">Defense-in-Depth</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" class="pipeline-btn" data-stage="drive">
+              <span class="step-num">05</span>
+              <span class="step-title" data-i18n="stepDrive">Drive 24/7 Sync</span>
             </button>
           </div>
 
@@ -136,42 +251,73 @@
         </div>
       </section>
 
+      <!-- Core Capabilities -->
       <section class="section" id="features">
         <div class="container">
           <div class="section-head">
-            <h2 data-i18n="featTitle">Core Product Capabilities</h2>
-            <p data-i18n="featSubtitle">Designed around real daily financial workflows on mobile first.</p>
+            <h2 data-i18n="featTitle">Complete Product Ecosystem</h2>
+            <p data-i18n="featSubtitle">
+              Every module built for one-handed speed on mobile without connecting bank logins or Open Finance.
+            </p>
           </div>
 
           <div class="feature-grid">
             <article class="feature-card">
-              <h3 data-i18n="f1Title">Multimodal Structured Extraction</h3>
+              <h3 data-i18n="f1Title">Multimodal AI &amp; Zero-Friction Capture</h3>
               <p data-i18n="f1Body">
-                Sends receipts, short audio transcripts, OFX statements, and CSV exports through a Gemini API JSON schema pipeline, returning validated amounts, dates, merchants, and categories.
+                In-app Eco-RAM camera for receipts, voice-to-multiple-transactions, Android Share Target for Pix screenshots, OFX/CSV bank statement parser, and natural-language quick entry (works offline too).
               </p>
             </article>
 
             <article class="feature-card">
-              <h3 data-i18n="f2Title">Credit Cards &amp; Installment Cycles</h3>
+              <h3 data-i18n="f2Title">Credit Cards, Pay Statement &amp; 6-Month Radar</h3>
               <p data-i18n="f2Body">
-                Tracks multiple credit cards with closing/due dates, monthly statement forecasts, and automatic installment projection across upcoming billing periods.
+                Tracks multiple cards with closing/due dates, real statement total (yours + third parties), available limit bar, 1-click &ldquo;Pay Statement&rdquo; with undo, and 6-month future installments radar.
               </p>
             </article>
 
             <article class="feature-card">
               <h3 data-i18n="f3Title">Expense Splitting &amp; Third-Party Control</h3>
               <p data-i18n="f3Body">
-                Splits shared purchases cleanly and keeps running balances for third parties, separating personal net spend from reimbursable amounts.
+                Split any transaction (÷2, ÷3, custom amounts/categories/people), auto-replicate splits across future installments, copy ready-to-send WhatsApp billing messages, and mark/undo received in bulk.
               </p>
             </article>
 
             <article class="feature-card">
-              <h3 data-i18n="f4Title">24/7 Google Drive Automation</h3>
+              <h3 data-i18n="f4Title">Planning: Calendar, Recurring, Caps &amp; Goals</h3>
               <p data-i18n="f4Body">
-                Google Apps Script triggers watch an inbox folder in Google Drive, automatically pushing newly uploaded statements and receipts into MyPocket without manual uploads.
+                Multi-month interactive financial calendar, 1-tap recurring bills &amp; salaries, individual category spending caps with live alerts, savings goals with monthly pace, and automatic merchant rules.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <h3 data-i18n="f5Title">Offline-First Storage &amp; Encrypted Backups</h3>
+              <p data-i18n="f5Body">
+                Service Worker shell cache + Persistent IndexedDB vault + FIFO sync queue let you track expenses offline. Export/restore 100% of data as SHA-256 verified JSON or AES-256-GCM encrypted files.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <h3 data-i18n="f6Title">Hardened Security &amp; Privacy</h3>
+              <p data-i18n="f6Body">
+                JWT + owner-lock on all 5 API routes, sliding-window rate limiting, strict CSP &amp; HSTS headers, SHA-256 timing-safe webhook auth, CSV/URL sanitization, Privacy Mode (👁️), PIN PBKDF2 &amp; WebAuthn biometrics.
               </p>
             </article>
           </div>
+        </div>
+      </section>
+
+      <!-- Version Timeline / Roadmap -->
+      <section class="section" id="roadmap">
+        <div class="container">
+          <div class="section-head">
+            <h2 data-i18n="roadTitle">Product Evolution &amp; Roadmap</h2>
+            <p data-i18n="roadSubtitle">
+              Continuous iterative delivery driven by real everyday usage.
+            </p>
+          </div>
+
+          <div class="timeline" id="timeline-list"></div>
         </div>
       </section>
     </main>
@@ -179,7 +325,7 @@
     <footer class="site-footer">
       <div class="container footer-inner">
         <p>
-          <strong>Murillo de Jesus</strong> — <span data-i18n="footerLoc">São Bento do Sul, SC, Brazil</span> • <em>Learn by Practice!</em>
+          <strong>Murillo de Jesus</strong> — <span data-i18n="footerLoc">São Bento do Sul, SC, Brazil</span> • <em>Learn by Practice!</em> • <code>MyPocket v2.0.0</code>
         </p>
         <div class="footer-links">
           <a href="https://github.com/murillodejesus" target="_blank" rel="noreferrer" data-i18n="footerGithub">GitHub Profile</a>
@@ -188,6 +334,23 @@
         </div>
       </div>
     </footer>
+
+    <!-- Lightbox Modal for full-size screenshots -->
+    <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Screenshot preview">
+      <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+      <div class="lightbox-panel">
+        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close">✕</button>
+        <button type="button" class="lightbox-nav prev" id="lightbox-prev" aria-label="Previous">‹</button>
+        <div class="lightbox-media">
+          <img id="lightbox-img" src="" alt="" />
+          <div class="lightbox-caption">
+            <strong id="lightbox-title"></strong>
+            <span id="lightbox-desc"></span>
+          </div>
+        </div>
+        <button type="button" class="lightbox-nav next" id="lightbox-next" aria-label="Next">›</button>
+      </div>
+    </div>
 
     <script src="./script.js"></script>
   </body>

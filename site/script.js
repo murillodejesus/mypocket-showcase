@@ -1,317 +1,733 @@
 const copy = {
   en: {
-    versionTag: "v1.8+ Case Study",
-    githubRepo: "GitHub Repo",
+    navScreens: "Screens",
+    navFeatures: "Features",
+    navArch: "Architecture",
+    navRoadmap: "Roadmap",
     tryExtractor: "Try Gemini Extractor",
-    eyebrow: "PERSONAL PRODUCT CASE STUDY • PRIVATE PRODUCTION REPO",
-    heroTitle: "Smart Finance PWA engineered for zero-friction daily tracking",
-    heroLead:
-      "MyPocket combines handcrafted full-stack engineering (Next.js 15, TypeScript, Supabase RLS) with direct Gemini API integration to extract structured financial records from receipts, voice notes, OFX, and CSV files — automatically.",
-    m1: "Input channels (Receipts, Audio, OFX, CSV)",
-    m2: "Google Drive automation via Apps Script",
-    m3: "PostgreSQL row-level user isolation",
-    aiClarityTitle: "How AI is used here:",
-    aiClarityBody:
-      "AI is integrated strictly through the Gemini API as an in-app feature for structured data extraction and financial insights — the codebase is handcrafted, not AI-generated.",
-    phoneMonth: "Apr 2026",
-    tabOverview: "Overview",
-    tabAi: "Gemini API",
-    tabCards: "Cards & Splits",
-    archTitle: "Interactive Architecture Explorer",
-    archSubtitle:
-      "Select any stage of the production pipeline to inspect its responsibilities and real engineering patterns.",
-    stepPwa: "Next.js 15 PWA",
-    stepGemini: "Gemini API Layer",
+    phoneMonth: "Dec 2026",
+    stepPwa: "Offline-First PWA",
+    stepGemini: "Gemini AI & Share",
     stepSupabase: "Supabase Auth & RLS",
-    stepDrive: "Apps Script 24/7 Sync",
-    featTitle: "Core Product Capabilities",
-    featSubtitle: "Designed around real daily financial workflows on mobile first.",
-    f1Title: "Multimodal Structured Extraction",
-    f1Body:
-      "Sends receipts, short audio transcripts, OFX statements, and CSV exports through a Gemini API JSON schema pipeline, returning validated amounts, dates, merchants, and categories.",
-    f2Title: "Credit Cards & Installment Cycles",
-    f2Body:
-      "Tracks multiple credit cards with closing/due dates, monthly statement forecasts, and automatic installment projection across upcoming billing periods.",
-    f3Title: "Expense Splitting & Third-Party Control",
-    f3Body:
-      "Splits shared purchases cleanly and keeps running balances for third parties, separating personal net spend from reimbursable amounts.",
-    f4Title: "24/7 Google Drive Automation",
-    f4Body:
-      "Google Apps Script triggers watch an inbox folder in Google Drive, automatically pushing newly uploaded statements and receipts into MyPocket without manual uploads.",
+    stepSecurity: "Defense-in-Depth",
+    stepDrive: "Drive 24/7 Sync",
     footerLoc: "São Bento do Sul, SC, Brazil",
     footerGithub: "GitHub Profile",
     footerExtractor: "Gemini Extractor Demo",
+    eyebrow: "VERSION 2.0.0 • OFFLINE-FIRST SMART FINANCE PWA • PRIVATE PRODUCTION REPO",
+    heroTitle: "Smart Finance PWA engineered for zero-friction daily tracking",
+    heroLead:
+      "MyPocket combines full-stack engineering (Next.js 15, TypeScript, Supabase RLS, IndexedDB offline vault, WebAuthn biometrics & AES-256 backups) with direct Gemini AI integration to turn receipts, voice notes, shared Pix screenshots, OFX and CSV files into clean financial insights — even offline.",
+    m1: "Offline-first PWA + Smart Alerts + AI Monthly Closing",
+    m2: "Capture flows: Eco Camera, Voice, Share Target, OFX/CSV, Drive 24/7",
+    m3: "Supabase RLS + PBKDF2 PIN + WebAuthn Biometrics + AES-256",
+    exploreScreens: "Explore Real Screens (11)",
+    inspectArch: "Inspect Architecture & Security",
+    aiClarityTitle: "Real production evolution:",
+    aiClarityBody:
+      "Built and refined across 10+ releases (v1.0 → v2.0.0) from real daily mobile usage — integrating Gemini API structured extraction, offline sync queues, strict CSP/rate-limiting, and PostgreSQL Row Level Security.",
+    tabOverview: "Home",
+    tabClosing: "AI Closing",
+    tabCards: "Cards",
+    tabSecurity: "Security",
+    newBadge: "LATEST RELEASE • v2.0.0",
+    newTitle: "What's New in v1.9 & v2.0.0",
+    newSubtitle:
+      "Major leap in mobile intelligence, offline resilience, biometric security, and zero-friction sharing.",
+    r1Title: "Smart Alerts Bar",
+    r1Body:
+      "Non-intrusive alerts on Home for overdue bills, bills due within 3 days, credit card closing/due dates, and category caps above 80%.",
+    r2Title: "AI Monthly Closing & Forecast",
+    r2Body:
+      "Executive monthly card comparing top risers & drops vs. prior month, next-month fixed + installment projection, and Gemini AI insights.",
+    r3Title: "Global Multi-Month Search",
+    r3Body:
+      "Instant accent-insensitive search across the entire transaction history with period/category/person filters and live accumulated totals.",
+    r4Title: "Eco-RAM Camera & Web Share Target",
+    r4Body:
+      "In-app lightweight camera prevents Android OOM crashes (~150 KB receipts), plus native Android Share Sheet ingestion for Pix screenshots, PDFs & CSVs.",
+    r5Title: "Offline-First Vault & Auto Sync",
+    r5Body:
+      "Service Worker + Persistent IndexedDB vault lets you open the app and record/edit expenses with zero signal — auto-syncing once back online.",
+    r6Title: "Biometrics, PIN & AES-256 Backups",
+    r6Body:
+      "WebAuthn Fingerprint / Face ID + PBKDF2-SHA256 PIN lock (120k iterations), 1-tap Pay Card Statement, and encrypted AES-256-GCM full JSON backups.",
+    galTitle: "Real App Screens (Emerald Pulse Dark Neon)",
+    galSubtitle:
+      "Captured directly from MyPocket running in demo mode — click any screen to inspect full resolution.",
+    fltAll: "All (11)",
+    fltCore: "Home & Capture",
+    fltCards: "Cards & Splits",
+    fltPlan: "Planning",
+    archTitle: "Interactive Architecture & Security Explorer",
+    archSubtitle:
+      "Select any layer of the v2.0.0 production stack to inspect responsibilities, cryptography, and real engineering patterns.",
+    featTitle: "Complete Product Ecosystem",
+    featSubtitle:
+      "Every module built for one-handed speed on mobile without connecting bank logins or Open Finance.",
+    f1Title: "Multimodal AI & Zero-Friction Capture",
+    f1Body:
+      "In-app Eco-RAM camera for receipts, voice-to-multiple-transactions, Android Share Target for Pix screenshots, OFX/CSV bank statement parser, and natural-language quick entry (works offline too).",
+    f2Title: "Credit Cards, Pay Statement & 6-Month Radar",
+    f2Body:
+      "Tracks multiple cards with closing/due dates, real statement total (yours + third parties), available limit bar, 1-click Pay Statement with undo, and 6-month future installments radar.",
+    f3Title: "Expense Splitting & Third-Party Control",
+    f3Body:
+      "Split any transaction (÷2, ÷3, custom amounts/categories/people), auto-replicate splits across future installments, copy ready-to-send WhatsApp billing messages, and mark/undo received in bulk.",
+    f4Title: "Planning: Calendar, Recurring, Caps & Goals",
+    f4Body:
+      "Multi-month interactive financial calendar, 1-tap recurring bills & salaries, individual category spending caps with live alerts, savings goals with monthly pace, and automatic merchant rules.",
+    f5Title: "Offline-First Storage & Encrypted Backups",
+    f5Body:
+      "Service Worker shell cache + Persistent IndexedDB vault + FIFO sync queue let you track expenses offline. Export/restore 100% of data as SHA-256 verified JSON or AES-256-GCM encrypted files.",
+    f6Title: "Hardened Security & Privacy",
+    f6Body:
+      "JWT + owner-lock on all 5 API routes, sliding-window rate limiting, strict CSP & HSTS headers, SHA-256 timing-safe webhook auth, CSV/URL sanitization, Privacy Mode (👁️), PIN PBKDF2 & WebAuthn biometrics.",
+    roadTitle: "Product Evolution & Roadmap",
+    roadSubtitle: "Continuous iterative delivery driven by real everyday usage.",
   },
   pt: {
-    versionTag: "v1.8+ Estudo de Caso",
-    githubRepo: "Repositório GitHub",
+    navScreens: "Telas",
+    navFeatures: "Recursos",
+    navArch: "Arquitetura",
+    navRoadmap: "Roadmap",
     tryExtractor: "Testar Gemini Extractor",
-    eyebrow: "CASE STUDY DE PRODUTO AUTORAL • REPOSITÓRIO DE PRODUÇÃO PRIVADO",
-    heroTitle: "PWA de Finanças Inteligentes feito para uso diário sem atrito",
-    heroLead:
-      "O MyPocket une desenvolvimento full-stack autoral (Next.js 15, TypeScript, Supabase RLS) com integração direta da Gemini API para extrair lançamentos estruturados de notas fiscais, áudios, OFX e CSV automaticamente.",
-    m1: "Canais de entrada (Notas, Áudio, OFX, CSV)",
-    m2: "Automação 24h no Google Drive via Apps Script",
-    m3: "Isolamento por usuário no PostgreSQL (RLS)",
-    aiClarityTitle: "Como a IA é usada aqui:",
-    aiClarityBody:
-      "A IA entra exclusivamente via integração da Gemini API como funcionalidade do aplicativo (extração estruturada de dados e assistente) — o código é autoral, não gerado por IA.",
-    phoneMonth: "Abr 2026",
-    tabOverview: "Visão Geral",
-    tabAi: "Gemini API",
-    tabCards: "Cartões",
-    archTitle: "Explorador Interativo de Arquitetura",
-    archSubtitle:
-      "Clique em qualquer etapa da arquitetura para inspecionar suas responsabilidades e padrões reais de engenharia.",
-    stepPwa: "PWA Next.js 15",
-    stepGemini: "Camada Gemini API",
+    phoneMonth: "Dez 2026",
+    stepPwa: "PWA Offline-First",
+    stepGemini: "Gemini IA & Share",
     stepSupabase: "Supabase Auth & RLS",
-    stepDrive: "Sync 24h Apps Script",
-    featTitle: "Principais Funcionalidades",
-    featSubtitle: "Projetado com foco mobile-first para o controle financeiro real do dia a dia.",
-    f1Title: "Extração Estruturada Multimodal",
-    f1Body:
-      "Envia notas fiscais, transcrições de áudio, extratos OFX e arquivos CSV por um pipeline com schema JSON na Gemini API, retornando valores, datas, estabelecimentos e categorias validados.",
-    f2Title: "Cartões de Crédito e Parcelamentos",
-    f2Body:
-      "Acompanha múltiplos cartões com datas de fechamento e vencimento, previsão de fatura mensal e projeção automática de parcelas nos meses seguintes.",
-    f3Title: "Divisão de Gastos e Terceiros",
-    f3Body:
-      "Divide compras compartilhadas e mantém o saldo de terceiros organizado, separando o gasto pessoal líquido dos valores reembolsáveis.",
-    f4Title: "Automação 24h no Google Drive",
-    f4Body:
-      "Gatilhos em Google Apps Script monitoram uma pasta no Google Drive e enviam novos extratos e comprovantes automaticamente para o MyPocket.",
+    stepSecurity: "Segurança & Cripto",
+    stepDrive: "Sync 24h Drive",
     footerLoc: "São Bento do Sul, SC, Brasil",
     footerGithub: "Perfil no GitHub",
     footerExtractor: "Demo Gemini Extractor",
+    eyebrow: "VERSÃO 2.0.0 • PWA FINANCEIRO OFFLINE-FIRST • REPOSITÓRIO DE PRODUÇÃO PRIVADO",
+    heroTitle: "PWA de Finanças Inteligentes feito para uso diário sem atrito",
+    heroLead:
+      "O MyPocket une engenharia full-stack (Next.js 15, TypeScript, Supabase RLS, cofre offline IndexedDB, biometria WebAuthn e backups AES-256) com integração direta da Gemini IA para transformar notas fiscais, áudios, prints de Pix compartilhados, OFX e CSV em clareza financeira — mesmo sem internet.",
+    m1: "PWA Offline-first + Alertas Inteligentes + Fechamento IA",
+    m2: "Canais: Câmera Eco RAM, Áudio, Compartilhar, OFX/CSV e Drive 24h",
+    m3: "Supabase RLS + PIN PBKDF2 + Biometria WebAuthn + AES-256",
+    exploreScreens: "Explorar Telas Reais (11)",
+    inspectArch: "Inspecionar Arquitetura & Segurança",
+    aiClarityTitle: "Evolução real em produção:",
+    aiClarityBody:
+      "Construído e evoluído ao longo de 10+ versões (v1.0 → v2.0.0) a partir do uso real no celular — integrando extração estruturada via Gemini API, fila offline, CSP/Rate Limiting e Row Level Security no PostgreSQL.",
+    tabOverview: "Início",
+    tabClosing: "Fechamento",
+    tabCards: "Cartões",
+    tabSecurity: "Segurança",
+    newBadge: "ÚLTIMA VERSÃO • v2.0.0",
+    newTitle: "Novidades da v1.9 & v2.0.0",
+    newSubtitle:
+      "Grande salto em inteligência mobile, funcionamento offline, segurança biométrica e captura em 1 toque.",
+    r1Title: "Alertas Inteligentes",
+    r1Body:
+      "Avisos discretos na Home para contas atrasadas ou vencendo em 3 dias, fechamento/vencimento de cartões e tetos de categoria acima de 80%.",
+    r2Title: "Fechamento do Mês com IA",
+    r2Body:
+      "Cartão executivo comparando o que mais subiu e baixou vs. mês anterior, projeção de parcelas + fixas do próximo mês e insights da Gemini IA.",
+    r3Title: "Busca Global (Todos os Meses)",
+    r3Body:
+      "Pesquisa instantânea sem acentos em todo o histórico com filtros por período, categoria e pessoa, exibindo totais acumulados na hora.",
+    r4Title: "Câmera Eco RAM & Compartilhar Direto",
+    r4Body:
+      "Câmera leve integrada evita erro de memória insuficiente no Android (~150 KB), mais Web Share Target para enviar prints de Pix, PDFs e CSV direto da galeria.",
+    r5Title: "Modo Offline + Sincronização Automática",
+    r5Body:
+      "Service Worker + cofre IndexedDB persistente permitem abrir o app e lançar despesas sem sinal — sincronizando sozinho quando a internet voltar.",
+    r6Title: "Biometria, PIN & Backup AES-256",
+    r6Body:
+      "Desbloqueio por Digital / Face ID (WebAuthn) + PIN PBKDF2-SHA256 (120 mil iterações), botão Pagar Fatura em 1 clique e backup JSON criptografado AES-256-GCM.",
+    galTitle: "Telas Reais do Aplicativo (Emerald Pulse Neon)",
+    galSubtitle:
+      "Capturadas diretamente do MyPocket em modo demonstração — clique em qualquer tela para ampliar.",
+    fltAll: "Todas (11)",
+    fltCore: "Home & Captura",
+    fltCards: "Cartões & Terceiros",
+    fltPlan: "Planejamento",
+    archTitle: "Explorador Interativo de Arquitetura & Segurança",
+    archSubtitle:
+      "Selecione qualquer camada da stack v2.0.0 para inspecionar responsabilidades, criptografia e padrões reais de engenharia.",
+    featTitle: "Ecossistema Completo do Produto",
+    featSubtitle:
+      "Cada módulo foi desenhado para velocidade com uma mão no celular, sem conectar senhas bancárias nem Open Finance.",
+    f1Title: "Captura Multimodal com IA & Sem Atrito",
+    f1Body:
+      "Câmera leve Eco-RAM para notas fiscais, áudio que extrai múltiplos gastos, Web Share Target para prints de Pix, parser OFX/CSV e entrada rápida por frase (funciona offline também).",
+    f2Title: "Cartões, Pagar Fatura & Radar 6 Meses",
+    f2Body:
+      "Acompanha múltiplos cartões com fechamento/vencimento, fatura real (seus gastos + terceiros), limite livre, botão Pagar Fatura em 1 clique (com desfazer) e radar de parcelas futuras.",
+    f3Title: "Divisão de Gastos & Controle de Terceiros",
+    f3Body:
+      "Divida qualquer compra (÷2, ÷3 ou partes livres), replique a divisão automaticamente em parcelas futuras, copie cobranças prontas para WhatsApp e marque/desfaça recebidos em lote.",
+    f4Title: "Planejamento: Calendário, Fixas, Tetos & Metas",
+    f4Body:
+      "Calendário financeiro multi-meses, lançamento de contas recorrentes em 1 toque, tetos individuais por categoria com alertas, caixinhas com ritmo mensal e regras automáticas.",
+    f5Title: "Armazenamento Offline & Backups Criptografados",
+    f5Body:
+      "Service Worker + cofre IndexedDB persistente + fila FIFO de sincronização. Exporte e restaure 100% dos dados em JSON verificado com SHA-256 ou criptografado AES-256-GCM.",
+    f6Title: "Segurança & Privacidade Blindadas",
+    f6Body:
+      "JWT + trava de proprietário nas 5 APIs, Rate Limiting, headers CSP e HSTS, webhook SHA-256 timing-safe, proteção anti-CSV/URL, Modo Privacidade (👁️), PIN PBKDF2 e biometria WebAuthn.",
+    roadTitle: "Evolução do Produto & Roadmap",
+    roadSubtitle: "Entregas contínuas guiadas pelo uso real no dia a dia.",
   },
 };
+
+const screenshots = [
+  {
+    file: "./screenshots/home.png",
+    cat: "core",
+    en: {
+      title: "Interactive Emerald Pulse Home",
+      desc: "Dynamic aura hero card, income/expense/pending toggles, monthly budget bar & floating dock.",
+    },
+    pt: {
+      title: "Tela Inicial Emerald Pulse",
+      desc: "Hero interativo com aura dinâmica, receitas/despesas/a pagar, teto mensal e dock flutuante.",
+    },
+  },
+  {
+    file: "./screenshots/quick-capture.png",
+    cat: "core",
+    en: {
+      title: "Animated + Neon Quick Capture",
+      desc: "1-tap access to Eco-RAM AI Photo, Voice Note, OFX/CSV Import, and Manual Entry.",
+    },
+    pt: {
+      title: "Menu Rápido Neon (+)",
+      desc: "Acesso em 1 toque a Foto IA (Câmera Leve), Áudio, OFX/CSV e Lançamento Manual.",
+    },
+  },
+  {
+    file: "./screenshots/cards.png",
+    cat: "cards",
+    en: {
+      title: "Credit Cards & 6-Month Radar",
+      desc: "Real statement breakdown (yours vs. third parties), limit bar, 1-click Pay Invoice & installments forecast.",
+    },
+    pt: {
+      title: "Cartões & Radar de Parcelas",
+      desc: "Fatura real (seus gastos vs. terceiros), limite livre, Pagar Fatura em 1 clique e projeção de 6 meses.",
+    },
+  },
+  {
+    file: "./screenshots/splits.png",
+    cat: "cards",
+    en: {
+      title: "Smart Expense Splitting",
+      desc: "Split ÷2, ÷3 or custom shares across categories & people — auto-replicated on future installments.",
+    },
+    pt: {
+      title: "Divisão Inteligente de Gastos",
+      desc: "Divida em ÷2, ÷3 ou partes livres entre categorias e pessoas — replicado em parcelas futuras.",
+    },
+  },
+  {
+    file: "./screenshots/third-party.png",
+    cat: "cards",
+    en: {
+      title: "Third-Party Reimbursements",
+      desc: "Track what friends/family owe, copy WhatsApp billing summary, and mark/undo received in bulk.",
+    },
+    pt: {
+      title: "Terceiros & Cobrança WhatsApp",
+      desc: "Separe gastos emprestados, copie a cobrança pronta para WhatsApp e marque ou desfaça em lote.",
+    },
+  },
+  {
+    file: "./screenshots/calendar.png",
+    cat: "planning",
+    en: {
+      title: "Multi-Month Financial Calendar",
+      desc: "Navigate current and future months to visualize bill due dates, card closing days, and recurring items.",
+    },
+    pt: {
+      title: "Calendário Financeiro Multi-Meses",
+      desc: "Navegue pelos próximos meses vendo vencimentos, fechamento de cartões e contas previstas.",
+    },
+  },
+  {
+    file: "./screenshots/budgets.png",
+    cat: "planning",
+    en: {
+      title: "Category Spending Caps",
+      desc: "Individual monthly caps per category with real-time progress bars and 80%/100% smart alerts.",
+    },
+    pt: {
+      title: "Tetos por Categoria",
+      desc: "Limites individuais por categoria com barra em tempo real e alertas automáticos em 80%/100%.",
+    },
+  },
+  {
+    file: "./screenshots/goals.png",
+    cat: "planning",
+    en: {
+      title: "Savings Goals (Caixinhas)",
+      desc: "Visual goals with 1-tap deposits/withdrawals and automatic suggested monthly savings pace.",
+    },
+    pt: {
+      title: "Caixinhas & Metas de Reserva",
+      desc: "Metas visuais com aporte/retirada em 1 toque e cálculo automático de ritmo mensal.",
+    },
+  },
+  {
+    file: "./screenshots/recurring.png",
+    cat: "planning",
+    en: {
+      title: "Automatic Recurring Rules",
+      desc: "Register salary, rent, and subscriptions once — launch the entire month in 1 tap without duplicates.",
+    },
+    pt: {
+      title: "Recorrentes Automáticos",
+      desc: "Cadastre salário, aluguel e assinaturas uma vez e lance o mês todo em 1 clique sem duplicar.",
+    },
+  },
+  {
+    file: "./screenshots/dock-settings.png",
+    cat: "core",
+    en: {
+      title: "Customizable Dock, Glow & PT/EN",
+      desc: "Pick any 4 shortcuts around the centered + button, adjust neon glow intensity, and switch languages.",
+    },
+    pt: {
+      title: "Dock Personalizável, Neon & PT/EN",
+      desc: "Escolha os 4 atalhos ao redor do botão +, ajuste o brilho neon e alterne o idioma.",
+    },
+  },
+  {
+    file: "./screenshots/splash.png",
+    cat: "core",
+    en: {
+      title: "Animated Neon Splash Screen",
+      desc: "Smooth PWA launch screen with pulsing emerald rings and zero white flash on mobile.",
+    },
+    pt: {
+      title: "Splash Screen Animada Neon",
+      desc: "Tela de abertura fluida no celular com anéis verde neon pulsantes e zero flash branco.",
+    },
+  },
+];
 
 const stages = {
   pwa: {
     en: {
-      title: "01. Mobile-First Next.js 15 PWA",
-      desc: "App Router interface optimized for one-handed mobile usage, installable on Android and iOS home screens with instant visual feedback.",
+      title: "01. Offline-First Next.js 15 PWA + IndexedDB",
+      desc: "Installable mobile-first PWA powered by a custom Service Worker and persistent IndexedDB vault so you can open MyPocket and log transactions even in airplane mode.",
       bullets: [
-        "Strongly-typed TypeScript components and server actions",
-        "Responsive dark-neon UI built with Tailwind CSS",
-        "Dedicated views for overview, credit cards, splits, and third-party balances",
+        "Network-First HTML + Cache-First static bundles (/sw.js) — API routes never cached",
+        "Persistent Storage API + IndexedDB snapshot & FIFO offline sync queue",
+        "In-app Eco-RAM camera (getUserMedia 1280×960 + createImageBitmap) prevents mobile OOM",
       ],
     },
     pt: {
-      title: "01. PWA Mobile-First em Next.js 15",
-      desc: "Interface em App Router otimizada para uso diário no celular, instalável na tela inicial com navegação rápida.",
+      title: "01. PWA Offline-First em Next.js 15 + IndexedDB",
+      desc: "PWA instalável com Service Worker próprio e cofre persistente no IndexedDB para abrir o app e lançar gastos mesmo em modo avião.",
       bullets: [
-        "Componentes e fluxos de dados fortemente tipados em TypeScript",
-        "Interface dark neon responsiva construída com Tailwind CSS",
-        "Telas dedicadas para visão geral, cartões, divisão de gastos e terceiros",
+        "HTML Network-First + assets estáticos em cache (/sw.js) — rotas /api nunca em cache",
+        "Armazenamento persistente + snapshot no IndexedDB e fila FIFO de sincronização",
+        "Câmera leve integrada (1280×960 + createImageBitmap) evita falta de memória no Android",
       ],
     },
-    code: `// Normalized domain contract shared across UI & API layers
-export interface FinancialTransaction {
-  id: string;
-  userId: string;
-  merchant: string;
-  amount: number;
-  occurredAt: string; // YYYY-MM-DD
-  category: string;
-  source: "manual" | "receipt_api" | "audio_api" | "ofx" | "csv";
-  cardId?: string;
-  installment?: { current: number; total: number };
-}`,
+    code: `// Offline FIFO Queue: instant local UX + cloud sync on reconnect
+await saveOfflineSnapshot(userVault);
+await enqueueOfflineOp({
+  id: crypto.randomUUID(),
+  userId,
+  type: "insert_transactions",
+  rows: createdTransactions,
+});
+window.addEventListener("online", () => flushOfflineQueue());`,
   },
   gemini: {
     en: {
-      title: "02. Gemini API Structured Extraction Layer",
-      desc: "Calls the Gemini API with strict JSON responseSchema contracts so unstructured receipts and voice notes become reliable database rows.",
+      title: "02. Gemini AI Layer & Android Web Share Target",
+      desc: "Direct Gemini API multimodal integration with structured JSON schemas powering receipt/voice extraction, in-app financial assistant, and v2.0 AI Monthly Closing.",
       bullets: [
-        "Structured JSON output mode (responseMimeType: application/json)",
-        "Runtime TypeScript validation before any database write",
-        "Powers both ingestion (receipts/audio) and the in-app financial assistant",
+        "Web Share Target (/share-target) receives Pix screenshots, PDFs & CSVs from Android Share Sheet",
+        "Read-once ephemeral share inbox wiped immediately after capture",
+        "Strict MIME allowlist, payload size caps, and minimized client data egress",
       ],
     },
     pt: {
-      title: "02. Camada de Extração Estruturada via Gemini API",
-      desc: "Consome a Gemini API com contratos estritos de responseSchema em JSON para transformar notas e áudios em registros confiáveis.",
+      title: "02. Camada Gemini IA & Web Share Target (Android)",
+      desc: "Integração multimodal com Gemini API usando saída JSON estruturada para notas, áudios, assistente interativo e Fechamento Mensal IA da v2.0.",
       bullets: [
-        "Modo de saída estruturada (responseMimeType: application/json)",
-        "Validação em TypeScript antes de persistir no banco",
-        "Alimenta tanto a leitura automática quanto o assistente financeiro integrado",
+        "Web Share Target (/share-target) recebe prints de Pix, PDFs e CSV direto do menu Compartilhar",
+        "Caixa efêmera read-once apagada imediatamente após leitura no aparelho",
+        "Allowlist estrita de MIME, limite de payload e minimização de dados enviados",
       ],
     },
-    code: `// Gemini API request enforcing strict structured JSON output
-const requestBody = {
-  contents: [{ role: "user", parts: [receiptOrAudioPart] }],
-  generationConfig: {
-    temperature: 0.1,
-    responseMimeType: "application/json",
-    responseSchema: TRANSACTION_RESPONSE_SCHEMA,
-  },
-};`,
+    code: `// Web Share Target in public/manifest.json + /sw.js
+"share_target": {
+  "action": "/share-target",
+  "method": "POST",
+  "enctype": "multipart/form-data",
+  "params": {
+    "files": [{ "name": "media", "accept": ["image/*", "application/pdf", ".csv", ".ofx"] }]
+  }
+}`,
   },
   supabase: {
     en: {
       title: "03. Supabase Auth & PostgreSQL Row Level Security",
-      desc: "Authentication and fine-grained authorization enforced directly in PostgreSQL so every user only reads and mutates their own records.",
+      desc: "All 10 relational tables enforce PostgreSQL RLS policies plus server-side JWT verification and owner-lock on every protected API endpoint.",
       bullets: [
-        "Zero trust in client-supplied user IDs — verified via auth.uid()",
-        "Relational schema linking transactions, credit cards, and split ledgers",
-        "Predictable query performance with indexed date & card columns",
+        "Row-level isolation via auth.uid() = user_id on all 10 tables",
+        "Defense-in-depth explicit .eq('user_id', userId) on client mutations",
+        "Zero service-role or API keys exposed in client JS bundles",
       ],
     },
     pt: {
       title: "03. Supabase Auth & Row Level Security no PostgreSQL",
-      desc: "Autenticação e isolamento de dados garantidos diretamente no motor do PostgreSQL para cada usuário.",
+      desc: "Todas as 10 tabelas relacionais aplicam políticas RLS no banco somadas à validação JWT + trava de proprietário em todas as rotas de API.",
       bullets: [
-        "Políticas RLS baseadas em auth.uid() sem confiar em IDs enviados pelo cliente",
-        "Modelagem relacional entre transações, cartões, faturas e terceiros",
-        "Consultas rápidas com índices por data, usuário e cartão",
+        "Isolamento por linha via auth.uid() = user_id nas 10 tabelas do banco",
+        "Defesa em profundidade com .eq('user_id', userId) explícito nas mutações",
+        "Zero vazamento de service_role ou chaves privadas nos bundles do navegador",
       ],
     },
-    code: `-- PostgreSQL Row Level Security policy
-ALTER TABLE transactions ENABLE ROW LEVEL SECURITY;
+    code: `-- Enforced across all 10 tables in PostgreSQL
+ALTER TABLE public.transactions ENABLE ROW LEVEL SECURITY;
 
-CREATE POLICY "isolate_user_transactions"
-  ON transactions
+CREATE POLICY "transactions_owner_all"
+  ON public.transactions
   FOR ALL
   USING (auth.uid() = user_id)
   WITH CHECK (auth.uid() = user_id);`,
   },
-  drive: {
+  security: {
     en: {
-      title: "04. 24/7 Google Drive Automation (Apps Script)",
-      desc: "Time-driven Google Apps Script job monitors an inbox Drive folder and automatically ingests new receipts, OFX, and CSV files.",
+      title: "04. Defense-in-Depth Security & Client Cryptography",
+      desc: "Audited across all ingress & egress boundaries: Web Crypto PBKDF2 PIN, WebAuthn biometrics, AES-256-GCM backups, CSP, and sliding-window rate limiting.",
       bullets: [
-        "Runs continuously on Google's infrastructure at $0 hosting cost",
-        "Deduplicates files and moves processed uploads to an archive folder",
-        "Sends authenticated webhook payloads directly into the MyPocket pipeline",
+        "App Lock: PBKDF2-HMAC-SHA256 (120k iterations + random salt) + WebAuthn Fingerprint/Face ID",
+        "Encrypted Backups: Web Crypto AES-256-GCM (150k PBKDF2) + SHA-256 integrity checks",
+        "Strict CSP, HSTS, COOP/CORP, API Rate Limiting (429), CSV Formula & https:// URL guards",
       ],
     },
     pt: {
-      title: "04. Automação 24h no Google Drive (Apps Script)",
-      desc: "Rotina agendada em Google Apps Script monitora uma pasta de entrada no Drive e processa novos comprovantes, OFX e CSV automaticamente.",
+      title: "04. Segurança em Profundidade & Criptografia no Aparelho",
+      desc: "Auditado de ponta a ponta nas portas de entrada e saída: PIN PBKDF2, biometria WebAuthn, backup AES-256-GCM, CSP restritiva e Rate Limiting.",
       bullets: [
-        "Execução contínua na infraestrutura do Google com custo zero",
-        "Evita duplicidades e arquiva arquivos já importados",
-        "Envia payloads autenticados diretamente para o pipeline do MyPocket",
+        "Bloqueio do App: PBKDF2-HMAC-SHA256 (120 mil iterações + salt) + Digital/Face ID WebAuthn",
+        "Backups Criptografados: AES-256-GCM (150 mil PBKDF2) + verificação de integridade SHA-256",
+        "CSP restritiva, HSTS, COOP/CORP, Rate Limiting (429), proteção anti-CSV Formula e URLs https://",
       ],
     },
-    code: `// Google Apps Script scheduled inbox watcher
-function syncDriveInbox() {
-  const inbox = DriveApp.getFolderById(INBOX_FOLDER_ID);
-  const files = inbox.getFiles();
-  while (files.hasNext()) {
-    const file = files.next();
-    sendToMyPocketIngestionApi(file);
-    file.moveTo(DriveApp.getFolderById(PROCESSED_FOLDER_ID));
-  }
+    code: `// End-to-end encrypted backup using Web Crypto API (AES-256-GCM)
+const key = await crypto.subtle.deriveKey(
+  { name: "PBKDF2", salt, iterations: 150_000, hash: "SHA-256" },
+  keyMaterial,
+  { name: "AES-GCM", length: 256 },
+  false,
+  ["encrypt", "decrypt"]
+);
+const ciphertext = await crypto.subtle.encrypt({ name: "AES-GCM", iv }, key, bytes);`,
+  },
+  drive: {
+    en: {
+      title: "05. 24/7 Google Drive Automation (Apps Script)",
+      desc: "Time-driven Google Apps Script watcher scans an inbox Drive folder every 5 minutes, forwarding receipts, audio, OFX & CSV files over a SHA-256 timing-safe webhook.",
+      bullets: [
+        "Runs continuously on Google infrastructure at $0 hosting cost",
+        "Webhook verified via SHA-256 digest + crypto.timingSafeEqual (no length leakage)",
+        "Strict https:// URL validation and deduplication via drive_imports table",
+      ],
+    },
+    pt: {
+      title: "05. Automação 24h no Google Drive (Apps Script)",
+      desc: "Rotina em Google Apps Script monitora a pasta MeuBolso/Entrada a cada 5 minutos e envia notas, áudios, OFX e CSV via webhook com proteção timing-safe.",
+      bullets: [
+        "Execução contínua na infraestrutura do Google com custo zero",
+        "Segredo validado com digest SHA-256 + crypto.timingSafeEqual (sem vazar tamanho)",
+        "Validação obrigatória de URLs https:// e bloqueio automático de duplicatas",
+      ],
+    },
+    code: `// Timing-safe webhook validation (fixed-length SHA-256 digest)
+export function safeCompareSecret(provided: string | null, expected: string): boolean {
+  if (!provided || !expected) return false;
+  const a = crypto.createHash("sha256").update(provided, "utf8").digest();
+  const b = crypto.createHash("sha256").update(expected, "utf8").digest();
+  return crypto.timingSafeEqual(a, b);
 }`,
   },
 };
 
-function getInitialLang() {
-  const param = new URLSearchParams(window.location.search).get("lang");
-  if (param === "pt" || param === "pt-br") return "pt";
-  return "en";
-}
+const timelineData = [
+  {
+    ver: "v1.0 – v1.5",
+    state: "done",
+    en: {
+      title: "Foundation, AI & Analytics",
+      desc: "Multimodal Gemini ingestion, Google Drive 24/7 sync, AI Assistant, Dark Mode, Goals, Auto Rules & customizable Home.",
+    },
+    pt: {
+      title: "Base, IA & Análises",
+      desc: "Captura multimodal Gemini, Drive 24h, Assistente IA, Dark Mode, Caixinhas, Regras Auto e Home personalizável.",
+    },
+  },
+  {
+    ver: "v1.6 – v1.7",
+    state: "done",
+    en: {
+      title: "Cards, Splits & Planning",
+      desc: "Credit Cards + 6m Radar, Split Transactions, Third-Party WhatsApp billing, Menu Hub, Recurring, Category Caps & Calendar.",
+    },
+    pt: {
+      title: "Cartões, Divisão & Rotina",
+      desc: "Painel de Cartões + Radar 6m, Divisão de gastos, Terceiros WhatsApp, Menu Hub, Fixas, Tetos e Calendário.",
+    },
+  },
+  {
+    ver: "v1.8.0",
+    state: "done",
+    en: {
+      title: "MyPocket Emerald Pulse",
+      desc: "Full rebrand to MyPocket, adjustable neon glow, animated splash screen, customizable 4-slot floating dock & PT/EN.",
+    },
+    pt: {
+      title: "MyPocket Emerald Pulse",
+      desc: "Rebrand MyPocket, brilho neon ajustável, splash screen animada, dock flutuante personalizável e suporte PT/EN.",
+    },
+  },
+  {
+    ver: "v1.9 → v2.0.0",
+    state: "current",
+    en: {
+      title: "Offline, Biometrics & AI v2 (Live)",
+      desc: "Eco-RAM Camera, Offline Vault + Sync Queue, PBKDF2 PIN + WebAuthn Biometrics, AES-256 Backup, Smart Alerts, AI Closing, Global Search & Share Target.",
+    },
+    pt: {
+      title: "Offline, Biometria & IA v2 (Atual)",
+      desc: "Câmera Eco RAM, Modo Offline + Sync, PIN PBKDF2 + Biometria WebAuthn, Backup AES-256, Alertas, Fechamento IA, Busca Global e Share Target.",
+    },
+  },
+  {
+    ver: "v2.1.0",
+    state: "upcoming",
+    en: {
+      title: "Future Cash Flow & Net Worth",
+      desc: "3–6 month cash flow forecast, multi-wallet Net Worth, 'Can I afford it?' simulator, free project tags & shared family mode.",
+    },
+    pt: {
+      title: "Fluxo Futuro & Patrimônio",
+      desc: "Previsão de caixa 3–6 meses, Contas & Patrimônio Líquido, simulador 'Cabe no Bolso?', tags livres e modo compartilhado.",
+    },
+  },
+];
 
-let currentLang = getInitialLang();
+let currentLang = "en";
 let currentStage = "pwa";
 let currentScreen = "overview";
+let currentFilter = "all";
+let lightboxIndex = 0;
+let filteredShots = [...screenshots];
 
 function renderPhoneScreen() {
   const container = document.getElementById("phone-screen-content");
   if (!container) return;
+  const pt = currentLang === "pt";
 
   if (currentScreen === "overview") {
     container.innerHTML = `
+      <div class="alert-pill">
+        <span>🔔 ${pt ? "Nubank fecha em 2 dias (dia 15)" : "Nubank closes in 2 days (15th)"}</span>
+        <strong>${pt ? "Ver" : "View"}</strong>
+      </div>
       <div class="balance-card">
-        <div class="balance-lbl">${currentLang === "pt" ? "Saldo disponível (simulado)" : "Available balance (demo)"}</div>
-        <div class="balance-num">R$ 4.280,50</div>
+        <div class="balance-lbl">${pt ? "Saldo do mês (demo)" : "Monthly balance (demo)"}</div>
+        <div class="balance-num">R$ 2.658,45</div>
         <div class="balance-split">
-          <span>${currentLang === "pt" ? "Entradas" : "Income"}: <strong>+R$ 6.800</strong></span>
-          <span>${currentLang === "pt" ? "Saídas" : "Expenses"}: <strong>-R$ 2.519</strong></span>
+          <span>${pt ? "Receitas" : "Income"}: <strong>+R$ 5.200</strong></span>
+          <span>${pt ? "Despesas" : "Spent"}: <strong>-R$ 2.541</strong></span>
         </div>
       </div>
       <div class="tx-list">
         <div class="tx-row">
           <div>
-            <div class="tx-title">Supermercado Central</div>
-            <div class="tx-sub">${currentLang === "pt" ? "Via Gemini API • Nota fiscal" : "Via Gemini API • Receipt"}</div>
+            <div class="tx-title">Supermercado Assaí</div>
+            <div class="tx-sub">${pt ? "Câmera Eco RAM • 148 KB" : "Eco-RAM Camera • 148 KB"}</div>
           </div>
-          <span class="tx-amt">-R$ 79,90</span>
+          <span class="tx-amt">-R$ 248,90</span>
         </div>
         <div class="tx-row">
           <div>
-            <div class="tx-title">Posto Serra Verde</div>
-            <div class="tx-sub">${currentLang === "pt" ? "Via Gemini API • Áudio" : "Via Gemini API • Voice note"}</div>
+            <div class="tx-title">Farmácia Drogasil (Mãe)</div>
+            <div class="tx-sub">${pt ? "Terceiros • Cobrança WhatsApp" : "Third-party • WhatsApp billing"}</div>
           </div>
-          <span class="tx-amt">-R$ 180,00</span>
+          <span class="tx-amt" style="color:#fbbf24">R$ 142,50</span>
         </div>
         <div class="tx-row">
           <div>
-            <div class="tx-title">Nubank OFX Import</div>
-            <div class="tx-sub">${currentLang === "pt" ? "Google Drive Sync 24h" : "Google Drive 24h Sync"}</div>
+            <div class="tx-title">${pt ? "Comprovante Pix (Compartilhado)" : "Pix Receipt (Share Target)"}</div>
+            <div class="tx-sub">${pt ? "Recebido direto do Android" : "Shared from Android gallery"}</div>
           </div>
           <span class="tx-amt">-R$ 42,90</span>
         </div>
       </div>
     `;
-  } else if (currentScreen === "ingestion") {
-    container.innerHTML = `
-      <div class="tx-row">
-        <div>
-          <div class="tx-title">${currentLang === "pt" ? "Entrada: Nota NFC-e / Áudio" : "Input: Receipt / Voice Note"}</div>
-          <div class="tx-sub">gemini-2.5-flash • responseSchema</div>
-        </div>
-        <span class="tx-amt" style="color: var(--accent-bright)">JSON OK</span>
-      </div>
-      <pre class="mini-json">{
-  "merchant": "Supermercado Central",
-  "date": "2026-04-12",
-  "currency": "BRL",
-  "totalAmount": 79.9,
-  "category": "Groceries",
-  "paymentMethod": "Credit Card",
-  "validatedByRLS": true
-}</pre>
-      <div class="tx-sub" style="padding: 2px 4px;">
-        ${
-          currentLang === "pt"
-            ? "Extraído via integração da Gemini API e validado em TypeScript antes de gravar no Supabase."
-            : "Extracted via Gemini API integration and validated in TypeScript before saving to Supabase."
-        }
-      </div>
-    `;
-  } else {
+  } else if (currentScreen === "closing") {
     container.innerHTML = `
       <div class="balance-card">
-        <div class="balance-lbl">${currentLang === "pt" ? "Fatura atual • Cartão Principal" : "Current statement • Primary Card"}</div>
-        <div class="balance-num">R$ 1.420,00</div>
-        <div class="progress-track"><div class="progress-fill" style="width: 58%"></div></div>
-        <div class="balance-split" style="margin-top: 8px;">
-          <span>${currentLang === "pt" ? "Fecha dia 25" : "Closes on 25th"}</span>
-          <span>${currentLang === "pt" ? "58% do limite" : "58% of budget"}</span>
+        <div class="balance-lbl">🧠 ${pt ? "Fechamento IA • Dez 2026" : "AI Closing • Dec 2026"}</div>
+        <div class="balance-num">${pt ? "51% reservado" : "51% saved"}</div>
+        <div class="balance-split">
+          <span>${pt ? "vs mês ant." : "vs last mo."}: <strong>-11%</strong></span>
+          <span>${pt ? "Próx. mês" : "Next mo."}: <strong>R$ 1.944</strong></span>
         </div>
       </div>
       <div class="tx-list">
         <div class="tx-row">
           <div>
-            <div class="tx-title">${currentLang === "pt" ? "Jantar compartilhado (50/50)" : "Shared dinner (50/50 split)"}</div>
-            <div class="tx-sub">${currentLang === "pt" ? "Terceiros a receber: R$ 65,00" : "Third-party receivable: R$ 65.00"}</div>
+            <div class="tx-title">✅ ${pt ? "Destaque positivo" : "Highlight"}</div>
+            <div class="tx-sub">${pt ? "Alimentação caiu R$ 184 vs Nov." : "Dining dropped R$ 184 vs Nov."}</div>
           </div>
-          <span class="tx-amt">R$ 130,00</span>
+          <span class="tx-amt" style="color:var(--accent-bright)">-18%</span>
         </div>
         <div class="tx-row">
           <div>
-            <div class="tx-title">${currentLang === "pt" ? "Monitor Ultrawide (3/6)" : "Ultrawide Monitor (3/6)"}</div>
-            <div class="tx-sub">${currentLang === "pt" ? "Parcela projetada automaticamente" : "Auto-projected installment"}</div>
+            <div class="tx-title">⚠️ ${pt ? "Ponto de atenção" : "Watch out"}</div>
+            <div class="tx-sub">${pt ? "Compras passou 7% do teto." : "Shopping is 7% over cap."}</div>
           </div>
-          <span class="tx-amt">R$ 249,90</span>
+          <span class="tx-amt" style="color:#fb7185">107%</span>
+        </div>
+        <div class="tx-row">
+          <div>
+            <div class="tx-title">🔮 ${pt ? "Projeção Jan/27" : "Jan/27 Forecast"}</div>
+            <div class="tx-sub">${pt ? "Parcelas + fixas já mapeadas" : "Installments + recurring mapped"}</div>
+          </div>
+          <span class="tx-amt">R$ 1.944</span>
+        </div>
+      </div>
+    `;
+  } else if (currentScreen === "cards") {
+    container.innerHTML = `
+      <div class="balance-card" style="background:linear-gradient(145deg,#3b1d6c,#111827);border-color:rgba(167,139,250,0.4)">
+        <div class="balance-lbl" style="color:#ddd6fe">NUBANK • ${pt ? "Fatura real" : "Real statement"}</div>
+        <div class="balance-num">R$ 930,50</div>
+        <div class="progress-track"><div class="progress-fill" style="width: 21%"></div></div>
+        <div class="balance-split" style="margin-top: 8px;">
+          <span>${pt ? "Meus: R$ 723" : "Mine: R$ 723"}</span>
+          <span>${pt ? "Terceiros: R$ 207" : "Others: R$ 207"}</span>
+        </div>
+      </div>
+      <div class="tx-list">
+        <div class="tx-row" style="border-color:rgba(0,245,155,0.35);background:rgba(0,245,155,0.08)">
+          <div>
+            <div class="tx-title" style="color:var(--accent-bright)">✓ ${pt ? "Pagar fatura em 1 clique" : "1-Tap Pay Statement"}</div>
+            <div class="tx-sub">${pt ? "Marca todos os itens (com desfazer)" : "Marks all items paid (undoable)"}</div>
+          </div>
+          <span class="tx-amt" style="color:var(--accent-bright)">OK</span>
+        </div>
+        <div class="tx-row">
+          <div>
+            <div class="tx-title">${pt ? "Radar Jan/27 • Fev/27" : "Radar Jan/27 • Feb/27"}</div>
+            <div class="tx-sub">${pt ? "Parcelas futuras projetadas" : "Future installments projected"}</div>
+          </div>
+          <span class="tx-amt">R$ 639,80</span>
+        </div>
+      </div>
+    `;
+  } else {
+    container.innerHTML = `
+      <div class="balance-card">
+        <div class="balance-lbl">🛡️ ${pt ? "Blindagem v2.0.0" : "v2.0.0 Security"}</div>
+        <div class="balance-num" style="font-size:1.25rem">${pt ? "Offline + Biometria" : "Offline + Biometrics"}</div>
+        <div class="balance-split">
+          <span>WebAuthn: <strong>OK</strong></span>
+          <span>AES-256: <strong>GCM</strong></span>
+        </div>
+      </div>
+      <div class="tx-list">
+        <div class="tx-row">
+          <div>
+            <div class="tx-title">🧬 ${pt ? "Digital / Face ID + PIN" : "Fingerprint / Face ID + PIN"}</div>
+            <div class="tx-sub">PBKDF2-SHA256 • 120k iter.</div>
+          </div>
+          <span class="tx-amt" style="color:var(--accent-bright)">ON</span>
+        </div>
+        <div class="tx-row">
+          <div>
+            <div class="tx-title">📶 ${pt ? "Cofre Offline IndexedDB" : "Offline IndexedDB Vault"}</div>
+            <div class="tx-sub">${pt ? "Abre e lança sem internet" : "Opens & logs without internet"}</div>
+          </div>
+          <span class="tx-amt" style="color:var(--accent-bright)">SW v2</span>
+        </div>
+        <div class="tx-row">
+          <div>
+            <div class="tx-title">🔒 ${pt ? "5 APIs + CSP + Rate Limit" : "5 APIs + CSP + Rate Limit"}</div>
+            <div class="tx-sub">JWT + Owner Lock + RLS</div>
+          </div>
+          <span class="tx-amt" style="color:var(--accent-bright)">401 ✓</span>
         </div>
       </div>
     `;
   }
+}
+
+function renderGallery() {
+  const grid = document.getElementById("gallery-grid");
+  if (!grid) return;
+
+  filteredShots =
+    currentFilter === "all"
+      ? [...screenshots]
+      : screenshots.filter((s) => s.cat === currentFilter);
+
+  grid.innerHTML = filteredShots
+    .map((shot, idx) => {
+      const meta = shot[currentLang];
+      return `
+        <button type="button" class="shot-card" data-shot-idx="${idx}">
+          <div class="shot-bezel">
+            <img src="${shot.file}" alt="${meta.title}" loading="lazy" />
+          </div>
+          <div class="shot-meta">
+            <h3>${meta.title}</h3>
+            <p>${meta.desc}</p>
+          </div>
+        </button>
+      `;
+    })
+    .join("");
+
+  grid.querySelectorAll(".shot-card").forEach((card) => {
+    card.addEventListener("click", () => {
+      const idx = Number(card.getAttribute("data-shot-idx") || 0);
+      openLightbox(idx);
+    });
+  });
+}
+
+function openLightbox(idx) {
+  lightboxIndex = idx;
+  updateLightboxContent();
+  const lb = document.getElementById("lightbox");
+  if (lb) lb.hidden = false;
+  document.body.style.overflow = "hidden";
+}
+
+function closeLightbox() {
+  const lb = document.getElementById("lightbox");
+  if (lb) lb.hidden = true;
+  document.body.style.overflow = "";
+}
+
+function updateLightboxContent() {
+  const shot = filteredShots[lightboxIndex];
+  if (!shot) return;
+  const meta = shot[currentLang];
+  const img = document.getElementById("lightbox-img");
+  const title = document.getElementById("lightbox-title");
+  const desc = document.getElementById("lightbox-desc");
+  if (img) {
+    img.src = shot.file;
+    img.alt = meta.title;
+  }
+  if (title) title.textContent = meta.title;
+  if (desc) desc.textContent = meta.desc;
 }
 
 function renderStageDetail() {
@@ -332,13 +748,30 @@ function renderStageDetail() {
   `;
 }
 
+function renderTimeline() {
+  const container = document.getElementById("timeline-list");
+  if (!container) return;
+  container.innerHTML = timelineData
+    .map((item) => {
+      const loc = item[currentLang];
+      return `
+        <article class="tl-item ${item.state}">
+          <span class="tl-ver">${item.ver}</span>
+          <div class="tl-title">${loc.title}</div>
+          <p class="tl-desc">${loc.desc}</p>
+        </article>
+      `;
+    })
+    .join("");
+}
+
 function applyLanguage(lang) {
   currentLang = lang;
   document.documentElement.lang = lang === "pt" ? "pt-BR" : "en";
   document.title =
     lang === "pt"
-      ? "MyPocket — Smart Finance PWA | Arquitetura & Estudo de Caso"
-      : "MyPocket — Smart Finance PWA | Architecture & Case Study";
+      ? "MyPocket v2.0.0 — Smart Finance PWA | Arquitetura & Estudo de Caso"
+      : "MyPocket v2.0.0 — Smart Finance PWA | Architecture & Case Study";
 
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");
@@ -360,6 +793,8 @@ function applyLanguage(lang) {
   document.getElementById("lang-pt")?.classList.toggle("active", lang === "pt");
   renderStageDetail();
   renderPhoneScreen();
+  renderGallery();
+  renderTimeline();
 }
 
 document.querySelectorAll(".lang-toggle button").forEach((btn) => {
@@ -392,4 +827,48 @@ document.querySelectorAll(".phone-tabs button").forEach((btn) => {
   });
 });
 
-applyLanguage(currentLang);
+document.querySelectorAll(".filter-btn").forEach((btn) => {
+  btn.addEventListener("click", () => {
+    currentFilter = btn.dataset.filter || "all";
+    document.querySelectorAll(".filter-btn").forEach((b) => {
+      b.classList.toggle("active", b === btn);
+    });
+    renderGallery();
+  });
+});
+
+document.getElementById("lightbox-close")?.addEventListener("click", closeLightbox);
+document.getElementById("lightbox-backdrop")?.addEventListener("click", closeLightbox);
+document.getElementById("lightbox-prev")?.addEventListener("click", () => {
+  lightboxIndex = (lightboxIndex - 1 + filteredShots.length) % filteredShots.length;
+  updateLightboxContent();
+});
+document.getElementById("lightbox-next")?.addEventListener("click", () => {
+  lightboxIndex = (lightboxIndex + 1) % filteredShots.length;
+  updateLightboxContent();
+});
+document.addEventListener("keydown", (e) => {
+  const lb = document.getElementById("lightbox");
+  if (!lb || lb.hidden) return;
+  if (e.key === "Escape") closeLightbox();
+  if (e.key === "ArrowLeft") {
+    lightboxIndex = (lightboxIndex - 1 + filteredShots.length) % filteredShots.length;
+    updateLightboxContent();
+  }
+  if (e.key === "ArrowRight") {
+    lightboxIndex = (lightboxIndex + 1) % filteredShots.length;
+    updateLightboxContent();
+  }
+});
+
+// Respect ?lang=pt / ?lang=en URL param, fallback to browser language
+function getInitialLang() {
+  const param = new URLSearchParams(window.location.search).get("lang")?.toLowerCase();
+  if (param === "pt" || param === "pt-br") return "pt";
+  if (param === "en") return "en";
+  return typeof navigator !== "undefined" &&
+    navigator.language?.toLowerCase().startsWith("pt")
+    ? "pt"
+    : "en";
+}
+applyLanguage(getInitialLang());
