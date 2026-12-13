@@ -1,23 +1,97 @@
 <details>
-<summary>🇧🇷 <strong>Ler este Case Study em Português (PT-BR)</strong> — clique para expandir</summary>
+<summary>🇧🇷 <strong>Ler este Case Study completo em Português (PT-BR)</strong> — clique para expandir</summary>
 
 <br />
 
-## 💚 MyPocket — Smart Finance PWA (Case Study & Arquitetura)
+## 💚 MyPocket — Smart Finance PWA (Arquitetura & Estudo de Caso)
 
-Este repositório é o **showcase público de arquitetura e produto** do **MyPocket (v1.8+)** — um aplicativo pessoal **mobile-first (PWA)** de gestão financeira inteligente construído com código autoral em **Next.js 15, TypeScript, Tailwind CSS, Supabase (PostgreSQL + RLS), Gemini API e Google Apps Script**.
+Este repositório é o **showcase público de produto e engenharia** do **MyPocket (v1.8+)** — um aplicativo pessoal **mobile-first (PWA)** de gestão financeira inteligente construído com código autoral em **Next.js 15, TypeScript, Tailwind CSS, Supabase (PostgreSQL + RLS), Google Gemini API e Google Apps Script**.
 
-🌐 **Página Interativa do Showcase (GitHub Pages):** https://murillodejesus.github.io/mypocket-showcase/
+🌐 **Página Interativa do Showcase (em Português):** https://murillodejesus.github.io/mypocket-showcase/?lang=pt  
+🧪 **Demo Open-Source Complementar (Extrator Estruturado com Gemini API):** https://murillodejesus.github.io/gemini-structured-extractor/?lang=pt
 
-> 🔒 **Por que este repositório não contém o código-fonte completo?**  
-> O MyPocket é um produto pessoal em uso real e evolução contínua; o código de produção permanece privado. Este showcase documenta a arquitetura, decisões de engenharia, políticas de segurança (RLS) e o fluxo de integração da **Gemini API**.
+> 🔒 **Nota sobre o repositório:** o MyPocket é um produto pessoal ativo e em evolução contínua, por isso o código-fonte de produção permanece privado. Este showcase documenta a arquitetura, decisões de engenharia, políticas de segurança (RLS) e o fluxo de integração da **Gemini API** sem expor credenciais nem código proprietário.
 
-### O que o MyPocket resolve
-- **Leitura automática via Gemini API (extração estruturada):** notas fiscais, áudios, arquivos **OFX** e **CSV** convertidos em lançamentos normalizados com schema JSON validado.
-- **Automação 24h no Google Drive:** rotinas em **Google Apps Script** monitoram novos arquivos e alimentam o fluxo automaticamente.
-- **Controle completo de cartões e terceiros:** faturas, parcelamentos, divisão de gastos e saldos compartilhados.
-- **Segurança no nível do banco:** autenticação via Supabase Auth + **Row Level Security (RLS)** garantindo isolamento por usuário diretamente no PostgreSQL.
-- **Sobre o uso de IA:** a IA entra exclusivamente via **integração de APIs dentro do aplicativo** (extração estruturada e assistente financeiro conectado aos dados), não para gerar código.
+### 🎯 Problema & Visão do Produto
+
+Controlar finanças pessoais falha quando cada compra exige digitação manual cansativa entre notas fiscais, áudios, extratos bancários (OFX/CSV) e faturas compartilhadas.
+
+O **MyPocket** elimina a digitação manual mantendo controle total e segurança:
+- **Ingestão Multimodal via Gemini API:** converte notas fiscais, áudios, arquivos **OFX** e **CSV** em lançamentos normalizados com schema JSON validado.
+- **Automação 24h no Google Drive:** rotinas em **Google Apps Script** monitoram uma pasta dedicada no Drive e alimentam o pipeline automaticamente.
+- **Cartões, Parcelas, Divisão de Gastos e Terceiros:** controla datas de fechamento/vencimento, projeção de parcelas, despesas divididas e saldos de terceiros.
+- **PWA Mobile-First Dark Neon:** instalável na tela inicial do celular com navegação rápida para uso diário.
+
+> **Sobre o uso de IA:** o MyPocket usa IA exclusivamente via **integração de APIs dentro do produto** (Gemini API para extração estruturada de dados e assistente financeiro conectado aos dados) — o aplicativo é desenvolvido com código autoral em TypeScript/Next.js, não gerado por IA.
+
+### 🏗️ Arquitetura do Sistema
+
+```mermaid
+flowchart TB
+    User["Usuário Mobile / Desktop<br/>(PWA Instalável — Next.js 15 + TypeScript)"]
+
+    subgraph Ingestion["Ingestão Multimodal & Automatizada"]
+        Manual["Entrada Manual / Foto de Nota / Áudio"]
+        BankFiles["Extratos Bancários OFX & CSV"]
+        DriveWatch["Google Apps Script<br/>(Monitor 24h do Google Drive)"]
+    end
+
+    subgraph AI["Camada de Integração de API de IA"]
+        Gemini["Google Gemini API<br/>(Extração Estruturada via JSON Schema)"]
+        Validator["Validação de Schema em TypeScript<br/>& Normalização"]
+    end
+
+    subgraph Backend["Camada de Dados & Segurança (Supabase)"]
+        Auth["Supabase Auth (JWT)"]
+        PG["PostgreSQL + Row Level Security (RLS)"]
+    end
+
+    User --> Manual
+    User --> BankFiles
+    DriveWatch --> Gemini
+    Manual --> Gemini
+    BankFiles --> Validator
+    Gemini --> Validator
+    Validator --> Auth
+    Auth --> PG
+    PG --> User
+```
+
+### 🔐 Principais Decisões de Engenharia
+
+1. **Isolamento no nível do banco com Supabase Row Level Security (RLS):**
+   Todas as tabelas financeiras (`transactions`, `cards`, `installments`, `third_party_balances`) aplicam políticas RLS diretamente no PostgreSQL:
+
+   ```sql
+   ALTER TABLE transactions ENABLE ROW LEVEL SECURITY;
+
+   CREATE POLICY "Users can only access their own transactions"
+     ON transactions
+     FOR ALL
+     USING (auth.uid() = user_id)
+     WITH CHECK (auth.uid() = user_id);
+   ```
+
+2. **Extração Estruturada Determinística via Gemini API:**
+   Em vez de depender de texto livre, o MyPocket envia um contrato `responseSchema` em JSON e valida todo payload em TypeScript antes de gravar no banco (normalizando valores em `R$`, datas `YYYY-MM-DD`, estabelecimentos e categorias).
+3. **Pipeline 24h sem custo no Google Drive:**
+   Um script agendado no Google Apps Script monitora novos comprovantes/OFX/CSV, envia para a ingestão e arquiva arquivos já processados.
+
+### 🛠️ Tech Stack
+
+| Camada | Tecnologias |
+| :--- | :--- |
+| **Frontend & UI** | `Next.js 15` · `React` · `TypeScript` · `Tailwind CSS` · `PWA` |
+| **Backend & Database** | `PostgreSQL` · `Supabase Auth` · `Row Level Security (RLS)` |
+| **AI APIs & Automation** | `Gemini API (Structured Output)` · `Google Apps Script` · `Parsers OFX / CSV` |
+| **Deploy** | `Vercel` · `GitHub` |
+
+### 📸 Screenshots & Mídia
+
+Para exibir prints reais do MyPocket aqui, adicione as imagens na pasta `screenshots/`:
+- `screenshots/dashboard.png` — Visão geral mobile dark neon
+- `screenshots/ai-ingestion.png` — Fluxo de extração estruturada via Gemini API
+- `screenshots/cards-and-splits.png` — Painel de cartões e divisão de gastos
 
 ---
 
@@ -27,7 +101,7 @@ Este repositório é o **showcase público de arquitetura e produto** do **MyPoc
 
 Public product & engineering showcase for **MyPocket (v1.8+)** — a personal, handcrafted **mobile-first Progressive Web App (PWA)** for smart financial management built with **Next.js 15, TypeScript, Tailwind CSS, Supabase (PostgreSQL + RLS), Google Gemini API, and Google Apps Script**.
 
-🌐 **Interactive Showcase (GitHub Pages):** https://murillodejesus.github.io/mypocket-showcase/  
+🌐 **Interactive Showcase (GitHub Pages):** https://murillodejesus.github.io/mypocket-showcase/ (EN & PT-BR toggle in the header, or direct PT-BR link via `?lang=pt`)  
 🧪 **Live Companion Demo (Open-Source Gemini Extraction Workbench):** https://github.com/murillodejesus/gemini-structured-extractor
 
 > 🔒 **Repository Note:** MyPocket is an active personal product in continuous evolution, so its production source code remains private. This public showcase documents its system architecture, security model, and AI API integration patterns without exposing private credentials or proprietary business code.

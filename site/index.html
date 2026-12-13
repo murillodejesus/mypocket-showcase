@@ -22,7 +22,7 @@
         <a href="#" class="brand">
           <span class="brand-dot" aria-hidden="true"></span>
           <span>MyPocket</span>
-          <span class="version-tag">v1.8+ Case Study</span>
+          <span class="version-tag" data-i18n="versionTag">v1.8+ Case Study</span>
         </a>
 
         <div class="header-actions">
@@ -35,10 +35,12 @@
             target="_blank"
             rel="noreferrer"
             class="nav-link"
+            data-i18n="githubRepo"
           >
             GitHub Repo
           </a>
           <a
+            id="extractor-nav-link"
             href="https://murillodejesus.github.io/gemini-structured-extractor/"
             target="_blank"
             rel="noreferrer"
@@ -89,7 +91,7 @@
               <div class="phone-notch"></div>
               <div class="phone-topbar">
                 <span class="phone-brand">MyPocket</span>
-                <span class="phone-month">Apr 2026</span>
+                <span class="phone-month" data-i18n="phoneMonth">Apr 2026</span>
               </div>
 
               <div class="phone-tabs" role="tablist" aria-label="Preview screens">
@@ -114,19 +116,19 @@
           <div class="pipeline-steps" role="tablist" aria-label="Architecture layers">
             <button type="button" role="tab" aria-selected="true" class="pipeline-btn active" data-stage="pwa">
               <span class="step-num">01</span>
-              <span class="step-title">Next.js 15 PWA</span>
+              <span class="step-title" data-i18n="stepPwa">Next.js 15 PWA</span>
             </button>
             <button type="button" role="tab" aria-selected="false" class="pipeline-btn" data-stage="gemini">
               <span class="step-num">02</span>
-              <span class="step-title">Gemini API Layer</span>
+              <span class="step-title" data-i18n="stepGemini">Gemini API Layer</span>
             </button>
             <button type="button" role="tab" aria-selected="false" class="pipeline-btn" data-stage="supabase">
               <span class="step-num">03</span>
-              <span class="step-title">Supabase Auth &amp; RLS</span>
+              <span class="step-title" data-i18n="stepSupabase">Supabase Auth &amp; RLS</span>
             </button>
             <button type="button" role="tab" aria-selected="false" class="pipeline-btn" data-stage="drive">
               <span class="step-num">04</span>
-              <span class="step-title">Apps Script 24/7 Sync</span>
+              <span class="step-title" data-i18n="stepDrive">Apps Script 24/7 Sync</span>
             </button>
           </div>
 
@@ -177,12 +179,12 @@
     <footer class="site-footer">
       <div class="container footer-inner">
         <p>
-          <strong>Murillo de Jesus</strong> — São Bento do Sul, SC, Brazil • <em>Learn by Practice!</em>
+          <strong>Murillo de Jesus</strong> — <span data-i18n="footerLoc">São Bento do Sul, SC, Brazil</span> • <em>Learn by Practice!</em>
         </p>
         <div class="footer-links">
-          <a href="https://github.com/murillodejesus" target="_blank" rel="noreferrer">GitHub Profile</a>
+          <a href="https://github.com/murillodejesus" target="_blank" rel="noreferrer" data-i18n="footerGithub">GitHub Profile</a>
           <a href="https://www.linkedin.com/in/murillo-de-jesus" target="_blank" rel="noreferrer">LinkedIn</a>
-          <a href="https://murillodejesus.github.io/gemini-structured-extractor/" target="_blank" rel="noreferrer">Gemini Extractor Demo</a>
+          <a id="extractor-footer-link" href="https://murillodejesus.github.io/gemini-structured-extractor/" target="_blank" rel="noreferrer" data-i18n="footerExtractor">Gemini Extractor Demo</a>
         </div>
       </div>
     </footer>

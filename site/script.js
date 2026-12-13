@@ -1,5 +1,7 @@
 const copy = {
   en: {
+    versionTag: "v1.8+ Case Study",
+    githubRepo: "GitHub Repo",
     tryExtractor: "Try Gemini Extractor",
     eyebrow: "PERSONAL PRODUCT CASE STUDY • PRIVATE PRODUCTION REPO",
     heroTitle: "Smart Finance PWA engineered for zero-friction daily tracking",
@@ -11,12 +13,17 @@ const copy = {
     aiClarityTitle: "How AI is used here:",
     aiClarityBody:
       "AI is integrated strictly through the Gemini API as an in-app feature for structured data extraction and financial insights — the codebase is handcrafted, not AI-generated.",
+    phoneMonth: "Apr 2026",
     tabOverview: "Overview",
     tabAi: "Gemini API",
     tabCards: "Cards & Splits",
     archTitle: "Interactive Architecture Explorer",
     archSubtitle:
       "Select any stage of the production pipeline to inspect its responsibilities and real engineering patterns.",
+    stepPwa: "Next.js 15 PWA",
+    stepGemini: "Gemini API Layer",
+    stepSupabase: "Supabase Auth & RLS",
+    stepDrive: "Apps Script 24/7 Sync",
     featTitle: "Core Product Capabilities",
     featSubtitle: "Designed around real daily financial workflows on mobile first.",
     f1Title: "Multimodal Structured Extraction",
@@ -31,8 +38,13 @@ const copy = {
     f4Title: "24/7 Google Drive Automation",
     f4Body:
       "Google Apps Script triggers watch an inbox folder in Google Drive, automatically pushing newly uploaded statements and receipts into MyPocket without manual uploads.",
+    footerLoc: "São Bento do Sul, SC, Brazil",
+    footerGithub: "GitHub Profile",
+    footerExtractor: "Gemini Extractor Demo",
   },
   pt: {
+    versionTag: "v1.8+ Estudo de Caso",
+    githubRepo: "Repositório GitHub",
     tryExtractor: "Testar Gemini Extractor",
     eyebrow: "CASE STUDY DE PRODUTO AUTORAL • REPOSITÓRIO DE PRODUÇÃO PRIVADO",
     heroTitle: "PWA de Finanças Inteligentes feito para uso diário sem atrito",
@@ -44,12 +56,17 @@ const copy = {
     aiClarityTitle: "Como a IA é usada aqui:",
     aiClarityBody:
       "A IA entra exclusivamente via integração da Gemini API como funcionalidade do aplicativo (extração estruturada de dados e assistente) — o código é autoral, não gerado por IA.",
+    phoneMonth: "Abr 2026",
     tabOverview: "Visão Geral",
     tabAi: "Gemini API",
     tabCards: "Cartões",
     archTitle: "Explorador Interativo de Arquitetura",
     archSubtitle:
       "Clique em qualquer etapa da arquitetura para inspecionar suas responsabilidades e padrões reais de engenharia.",
+    stepPwa: "PWA Next.js 15",
+    stepGemini: "Camada Gemini API",
+    stepSupabase: "Supabase Auth & RLS",
+    stepDrive: "Sync 24h Apps Script",
     featTitle: "Principais Funcionalidades",
     featSubtitle: "Projetado com foco mobile-first para o controle financeiro real do dia a dia.",
     f1Title: "Extração Estruturada Multimodal",
@@ -64,6 +81,9 @@ const copy = {
     f4Title: "Automação 24h no Google Drive",
     f4Body:
       "Gatilhos em Google Apps Script monitoram uma pasta no Google Drive e enviam novos extratos e comprovantes automaticamente para o MyPocket.",
+    footerLoc: "São Bento do Sul, SC, Brasil",
+    footerGithub: "Perfil no GitHub",
+    footerExtractor: "Demo Gemini Extractor",
   },
 };
 
@@ -189,7 +209,13 @@ function syncDriveInbox() {
   },
 };
 
-let currentLang = "en";
+function getInitialLang() {
+  const param = new URLSearchParams(window.location.search).get("lang");
+  if (param === "pt" || param === "pt-br") return "pt";
+  return "en";
+}
+
+let currentLang = getInitialLang();
 let currentStage = "pwa";
 let currentScreen = "overview";
 
@@ -225,7 +251,7 @@ function renderPhoneScreen() {
         <div class="tx-row">
           <div>
             <div class="tx-title">Nubank OFX Import</div>
-            <div class="tx-sub">${currentLang === "pt" ? "Google Drive 24h Sync" : "Google Drive 24h Sync"}</div>
+            <div class="tx-sub">${currentLang === "pt" ? "Google Drive Sync 24h" : "Google Drive 24h Sync"}</div>
           </div>
           <span class="tx-amt">-R$ 42,90</span>
         </div>
@@ -309,12 +335,27 @@ function renderStageDetail() {
 function applyLanguage(lang) {
   currentLang = lang;
   document.documentElement.lang = lang === "pt" ? "pt-BR" : "en";
+  document.title =
+    lang === "pt"
+      ? "MyPocket — Smart Finance PWA | Arquitetura & Estudo de Caso"
+      : "MyPocket — Smart Finance PWA | Architecture & Case Study";
+
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");
     if (key && copy[lang][key]) {
       el.textContent = copy[lang][key];
     }
   });
+
+  const extractorUrl =
+    lang === "pt"
+      ? "https://murillodejesus.github.io/gemini-structured-extractor/?lang=pt"
+      : "https://murillodejesus.github.io/gemini-structured-extractor/";
+  const navLink = document.getElementById("extractor-nav-link");
+  const footerLink = document.getElementById("extractor-footer-link");
+  if (navLink) navLink.setAttribute("href", extractorUrl);
+  if (footerLink) footerLink.setAttribute("href", extractorUrl);
+
   document.getElementById("lang-en")?.classList.toggle("active", lang === "en");
   document.getElementById("lang-pt")?.classList.toggle("active", lang === "pt");
   renderStageDetail();
@@ -351,4 +392,4 @@ document.querySelectorAll(".phone-tabs button").forEach((btn) => {
   });
 });
 
-applyLanguage("en");
+applyLanguage(currentLang);
