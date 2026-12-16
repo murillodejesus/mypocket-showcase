@@ -3,21 +3,21 @@
 
 <br />
 
-## 💚 MyPocket `v2.0.0` — Smart Finance PWA (Case Study & Arquitetura)
+## 💚 MyPocket `v2.0.1` — Smart Finance PWA (Case Study & Arquitetura)
 
-Este repositório é o **showcase público de arquitetura, segurança e produto** do **MyPocket (`v2.0.0`)** — um aplicativo pessoal **Offline-First e Mobile-First (PWA)** de controle financeiro inteligente construído em **Next.js 15, TypeScript, Tailwind CSS, Supabase (PostgreSQL + RLS), Gemini API, WebAuthn e Google Apps Script**.
+Este repositório é o **showcase público de arquitetura, segurança e produto** do **MyPocket (`v2.0.1`)** — um aplicativo pessoal **Offline-First e Mobile-First (PWA)** de controle financeiro inteligente construído em **Next.js 15, TypeScript, Tailwind CSS, Supabase (PostgreSQL + RLS), Gemini API, WebAuthn, Vitest e Google Apps Script**.
 
 🌐 **Página Interativa do Showcase (GitHub Pages):** https://murillodejesus.github.io/mypocket-showcase/
 
 > 🔒 **Por que este repositório não contém o código-fonte completo?**  
 > O MyPocket é um produto pessoal em uso real e evolução contínua; o código de produção permanece privado. Este showcase documenta a arquitetura, decisões de engenharia, políticas de segurança (RLS + criptografia), galeria real de telas e o fluxo de integração da **Gemini API**.
 
-### O que há de mais recente na `v2.0.0`
-- **🔔 Alertas Inteligentes:** avisos discretos de contas atrasadas/vencendo em 3 dias, fechamento/vencimento de cartões e tetos de categoria ≥ 80%.
-- **🧠 Fechamento Mensal com IA:** comparativo automático do que mais subiu e baixou vs. mês anterior, projeção do próximo mês (parcelas + fixas) e diagnóstico personalizado via Gemini API.
-- **🔍 Busca Global Multi-Meses:** pesquisa instantânea em todo o histórico com filtros avançados e totais acumulados.
+### O que há de mais recente na `v2.0.1`
+- **💳 Gerador Automático de Parcelas Futuras (Novo na `v2.0.1`):** no lançamento manual, cria automaticamente as parcelas restantes nos próximos meses com escolha entre valor *Da parcela* ou *Total da compra* (centavos exatos) e datas deslocadas com segurança.
+- **📶 Fila Offline 100% nas Entidades Secundárias (Novo na `v2.0.1`):** 19 operações FIFO no IndexedDB cobrindo lançamentos, orçamento mensal, cartões, pessoas, reembolsos de terceiros, caixinhas/metas, regras automáticas, recorrentes e tetos de categoria.
+- **🧱 Arquitetura Modular + Suíte Vitest (Novo na `v2.0.1`):** hooks dedicados (`useAppLock`, `useVersionGuard`) + **24 testes automatizados** validando parcelas, parsers OFX/CSV/texto, fuso horário, anti-CSV/URL injection, backups AES-256-GCM, PIN PBKDF2 e alertas inteligentes.
+- **🔔 Alertas Inteligentes, Fechamento IA & Busca Global (`v2.0.0`):** avisos de vencimentos/cartões/tetos ≥ 80%, fechamento mensal com Gemini IA + projeção do próximo mês e busca instantânea em todo o histórico.
 - **📸 Câmera Leve Eco-RAM & Web Share Target:** câmera integrada no PWA (elimina falta de memória no Android) + compartilhamento direto de prints de Pix, PDFs e CSV pelo menu Compartilhar do celular.
-- **📶 Modo Offline Completo:** Service Worker + cofre persistente no IndexedDB + fila FIFO de sincronização automática ao reconectar.
 - **🧬 Biometria WebAuthn, PIN PBKDF2 & Backup AES-256-GCM:** desbloqueio por Digital/Face ID + PIN criptografado (120 mil iterações), botão **Pagar Fatura** em 1 clique e backups completos criptografados.
 - **🛡️ Blindagem de Segurança E/S:** CSP restritiva, Rate Limiting em todas as APIs, JWT + trava de proprietário, webhook SHA-256 `timingSafeEqual`, proteção anti-CSV Formula Injection e 10 tabelas com **Row Level Security (RLS)**.
 
@@ -25,20 +25,20 @@ Este repositório é o **showcase público de arquitetura, segurança e produto*
 
 </details>
 
-# 💚 MyPocket `v2.0.0` — Smart Finance PWA (Architecture & Case Study)
+# 💚 MyPocket `v2.0.1` — Smart Finance PWA (Architecture & Case Study)
 
-![Version](https://img.shields.io/badge/version-v2.0.0-00f59b?style=for-the-badge&labelColor=0b1322)
+![Version](https://img.shields.io/badge/version-v2.0.1-00f59b?style=for-the-badge&labelColor=0b1322)
 ![Next.js](https://img.shields.io/badge/Next.js-15-000000?style=for-the-badge&logo=nextdotjs)
 ![Supabase](https://img.shields.io/badge/Supabase-PostgreSQL%20%2B%20RLS-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Gemini AI](https://img.shields.io/badge/Gemini-Multimodal%20API-4285F4?style=for-the-badge&logo=google)
 ![Offline PWA](https://img.shields.io/badge/PWA-Offline--First-065f46?style=for-the-badge)
 
-Public product & engineering showcase for **MyPocket (`v2.0.0`)** — an **Offline-First, mobile-first Progressive Web App (PWA)** for smart financial management built with **Next.js 15, TypeScript, Tailwind CSS, Supabase (PostgreSQL + RLS), IndexedDB, WebAuthn, Google Gemini API, and Google Apps Script**.
+Public product & engineering showcase for **MyPocket (`v2.0.1`)** — an **Offline-First, mobile-first Progressive Web App (PWA)** for smart financial management built with **Next.js 15, TypeScript, Tailwind CSS, Supabase (PostgreSQL + RLS), IndexedDB, WebAuthn, Vitest, Google Gemini API, and Google Apps Script**.
 
 🌐 **Interactive Showcase & Screenshot Gallery (GitHub Pages):** https://murillodejesus.github.io/mypocket-showcase/  
 🧪 **Live Companion Demo (Open-Source Gemini Extraction Workbench):** https://github.com/murillodejesus/gemini-structured-extractor
 
-> 🔒 **Repository Note:** MyPocket is an active personal product in continuous evolution (`v1.0` → `v2.0.0`), so its production source code remains private. This showcase documents its system architecture, security engineering, real demo screenshots, and AI integration patterns.
+> 🔒 **Repository Note:** MyPocket is an active personal product in continuous evolution (`v1.0` → `v2.0.1`), so its production source code remains private. This showcase documents its system architecture, security engineering, real demo screenshots, and AI integration patterns.
 
 ---
 
@@ -77,18 +77,18 @@ Public product & engineering showcase for **MyPocket (`v2.0.0`)** — an **Offli
 
 ---
 
-## ✨ Highlights (`v1.9` & `v2.0.0`)
+## ✨ Highlights (`v2.0` & `v2.0.1`)
 
-- **🔔 Smart Alerts Bar:** Actionable alerts on Home for overdue/upcoming bills (≤ 3 days), credit card closing/due dates, and category caps ≥ 80%.
-- **🧠 AI Monthly Closing & Next-Month Forecast:** Executive monthly breakdown (top risers & drops vs. prior month, fixed + installments projection, and Gemini AI insights with offline fallback).
-- **🔍 Global Multi-Month Search:** Accent-insensitive search across the entire transaction history with period, category, and person filters plus live accumulated totals.
-- **📸 Eco-RAM In-App Camera & Android Web Share Target:** Lightweight `getUserMedia` camera (`1280×960` → ~150 KB via `createImageBitmap`) prevents Android OOM crashes, plus native Share Sheet ingestion for Pix screenshots, receipts, PDFs, `.OFX` and `.CSV`.
-- **📶 Offline-First PWA + IndexedDB Sync Queue:** Service Worker shell caching + Persistent IndexedDB vault + FIFO sync queue let you open the app and log/edit expenses with zero signal — auto-syncing once back online.
+- **💳 Automatic Future Installments Generator (New in `v2.0.1`):** Manual installment capture auto-generates remaining monthly entries with *Per-Installment* vs. *Total Purchase* exact cent rounding and safe end-of-month date shifting.
+- **📶 100% Offline-First Queue Across All Entities (Upgraded in `v2.0.1`):** Service Worker shell caching + Persistent IndexedDB vault + 19 FIFO queue ops cover transactions, budgets, credit cards, people, third-party reimbursements, savings goals, auto rules, recurring rules, and category caps — auto-syncing once back online.
+- **🧱 Modular Architecture & Vitest Suite (New in `v2.0.1`):** Dedicated hooks (`useAppLock`, `useVersionGuard`) and shared pure modules backed by **24 automated Vitest unit tests** covering installments, OFX/CSV/text parsers, timezone billing month, CSV/URL guards, AES-256-GCM backups, PBKDF2 PIN lockout, and smart alerts.
+- **🔔 Smart Alerts Bar & AI Monthly Closing:** Actionable alerts on Home (overdue bills, cards closing/due, caps ≥ 80%) plus executive monthly breakdown and next-month forecast via Gemini AI.
+- **🔍 Global Multi-Month Search & Android Web Share Target:** Accent-insensitive search across the entire history plus native Share Sheet ingestion for Pix screenshots, receipts, PDFs, `.OFX` and `.CSV` alongside Eco-RAM in-app camera.
 - **🧬 WebAuthn Biometrics, PBKDF2 PIN & AES-256-GCM Backups:** Native Fingerprint/Face ID + PBKDF2-HMAC-SHA256 PIN lock (120k iterations), 1-tap **Pay Card Statement**, and SHA-256 / AES-256-GCM encrypted full backups.
 
 ---
 
-## 🏗️ System Architecture (`v2.0.0`)
+## 🏗️ System Architecture (`v2.0.1`)
 
 ```mermaid
 flowchart TB
@@ -134,7 +134,7 @@ flowchart TB
 | **Security & Crypto** | `WebAuthn (Face ID / Fingerprint)` · `Web Crypto (PBKDF2 / AES-256-GCM / SHA-256)` · `CSP` · `Rate Limiting` |
 | **Backend & Database** | `PostgreSQL` · `Supabase Auth (JWT)` · `Row Level Security (RLS)` |
 | **AI & Automation** | `Google Gemini API (Multimodal & JSON Schema)` · `Google Apps Script (24/7 Drive)` · `OFX / CSV Parsers` |
-| **Deployment** | `Vercel` · `GitHub Actions` · `GitHub Pages` |
+| **Quality & Deployment** | `Vitest (24 Unit Tests)` · `Vercel` · `GitHub Actions` · `GitHub Pages` |
 
 ---
 
