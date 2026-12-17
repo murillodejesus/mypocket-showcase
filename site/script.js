@@ -14,26 +14,26 @@ const copy = {
     footerLoc: "São Bento do Sul, SC, Brazil",
     footerGithub: "GitHub Profile",
     footerExtractor: "Gemini Extractor Demo",
-    eyebrow: "VERSION 2.0.2 • OFFLINE-FIRST SMART FINANCE PWA • PRIVATE PRODUCTION REPO",
+    eyebrow: "VERSION 2.0.3 • OFFLINE-FIRST SMART FINANCE PWA • PRIVATE PRODUCTION REPO",
     heroTitle: "Smart Finance PWA engineered for zero-friction daily tracking",
     heroLead:
-      "MyPocket combines full-stack engineering (Next.js 15, TypeScript, Supabase RLS, 1-click OFX/CSV import rollback, 100% IndexedDB offline queue, WebAuthn biometrics, AES-256 backups & Vitest) with direct Gemini AI integration to turn receipts, voice notes, shared Pix screenshots, OFX and CSV files into clean financial insights — even offline.",
-    m1: "Import History & Rollback + 100% Offline Queue + 29 Vitest Tests",
+      "MyPocket combines full-stack engineering (Next.js 15, TypeScript, Supabase RLS, biometrics-only WebAuthn lock, 1-click OFX/CSV import rollback, 100% IndexedDB offline queue, AES-256 backups & Vitest) with direct Gemini AI integration to turn receipts, voice notes, shared Pix screenshots, OFX and CSV files into clean financial insights — even offline.",
+    m1: "Biometrics-Only Lock + Import Rollback + 30 Vitest Tests",
     m2: "Capture flows: Eco Camera, Voice, Share Target, OFX/CSV, Drive 24/7",
-    m3: "Supabase RLS + PBKDF2 PIN + WebAuthn Biometrics + AES-256",
+    m3: "Supabase RLS + WebAuthn Biometrics + PBKDF2 PIN + AES-256",
     exploreScreens: "Explore Real Screens (11)",
     inspectArch: "Inspect Architecture & Security",
     aiClarityTitle: "Real production evolution:",
     aiClarityBody:
-      "Built and refined across 12+ releases (v1.0 → v2.0.2) from real daily mobile usage — integrating Gemini API structured extraction, 1-click OFX/CSV import rollback, 100% offline sync queues, Vitest tests, strict CSP/rate-limiting, and PostgreSQL Row Level Security.",
+      "Built and refined across 13+ releases (v1.0 → v2.0.3) from real daily mobile usage — integrating Gemini API structured extraction, biometrics-only WebAuthn lock, 1-click OFX/CSV import rollback, 100% offline sync queues, Vitest tests, strict CSP/rate-limiting, and PostgreSQL Row Level Security.",
     tabOverview: "Home",
     tabClosing: "AI Closing",
     tabCards: "Cards",
     tabSecurity: "Security",
-    newBadge: "LATEST RELEASE • v2.0.2",
-    newTitle: "What's New in v2.0 → v2.0.2",
+    newBadge: "LATEST RELEASE • v2.0.3",
+    newTitle: "What's New in v2.0 → v2.0.3",
     newSubtitle:
-      "1-click import history & attachment rollback, auto future installments, 100% offline sync, Vitest suite, AI closing & biometrics.",
+      "Biometrics-only WebAuthn unlock, 1-click import rollback, auto future installments, 100% offline sync, AI closing & 30 Vitest tests.",
     r1Title: "Smart Alerts Bar",
     r1Body:
       "Non-intrusive alerts on Home for overdue bills, bills due within 3 days, credit card closing/due dates, and category caps above 80%.",
@@ -49,9 +49,9 @@ const copy = {
     r5Title: "100% Offline Queue & Auto Installments",
     r5Body:
       "Auto-generate future monthly installments with exact cent rounding, plus 21 FIFO IndexedDB queue ops covering cards, people, goals, rules, recurring, caps & import batches offline.",
-    r6Title: "Biometrics, AES-256 & Vitest Suite",
+    r6Title: "Biometrics-Only Lock, AES-256 & Vitest",
     r6Body:
-      "WebAuthn Fingerprint/Face ID + PBKDF2 PIN + AES-256-GCM backups, backed by modular hooks and 29 automated Vitest tests covering finance, import history, parsers & security.",
+      "Standalone WebAuthn Fingerprint/Face ID (no PIN required, Android-hardened) with file-picker lock guard, AES-256-GCM backups & 30 Vitest tests.",
     galTitle: "Real App Screens (Emerald Pulse Dark Neon)",
     galSubtitle:
       "Captured directly from MyPocket running in demo mode — click any screen to inspect full resolution.",
@@ -61,7 +61,7 @@ const copy = {
     fltPlan: "Planning",
     archTitle: "Interactive Architecture & Security Explorer",
     archSubtitle:
-      "Select any layer of the v2.0.2 production stack to inspect responsibilities, cryptography, and real engineering patterns.",
+      "Select any layer of the v2.0.3 production stack to inspect responsibilities, cryptography, and real engineering patterns.",
     featTitle: "Complete Product Ecosystem",
     featSubtitle:
       "Every module built for one-handed speed on mobile without connecting bank logins or Open Finance.",
@@ -101,26 +101,26 @@ const copy = {
     footerLoc: "São Bento do Sul, SC, Brasil",
     footerGithub: "Perfil no GitHub",
     footerExtractor: "Demo Gemini Extractor",
-    eyebrow: "VERSÃO 2.0.2 • PWA FINANCEIRO OFFLINE-FIRST • REPOSITÓRIO DE PRODUÇÃO PRIVADO",
+    eyebrow: "VERSÃO 2.0.3 • PWA FINANCEIRO OFFLINE-FIRST • REPOSITÓRIO DE PRODUÇÃO PRIVADO",
     heroTitle: "PWA de Finanças Inteligentes feito para uso diário sem atrito",
     heroLead:
-      "O MyPocket une engenharia full-stack (Next.js 15, TypeScript, Supabase RLS, histórico e reversão de anexos OFX/CSV, fila offline 100% IndexedDB, biometria WebAuthn, backups AES-256 e Vitest) com integração direta da Gemini IA para transformar notas fiscais, áudios, prints de Pix compartilhados, OFX e CSV em clareza financeira — mesmo sem internet.",
-    m1: "Histórico & Reversão de Anexos + Fila Offline 100% + 29 testes Vitest",
+      "O MyPocket une engenharia full-stack (Next.js 15, TypeScript, Supabase RLS, modo Só Impressão Digital WebAuthn, histórico e reversão de anexos OFX/CSV, fila offline 100% IndexedDB, backups AES-256 e Vitest) com integração direta da Gemini IA para transformar notas fiscais, áudios, prints de Pix compartilhados, OFX e CSV em clareza financeira — mesmo sem internet.",
+    m1: "Só Digital WebAuthn + Reversão de Anexos + 30 testes Vitest",
     m2: "Canais: Câmera Eco RAM, Áudio, Compartilhar, OFX/CSV e Drive 24h",
-    m3: "Supabase RLS + PIN PBKDF2 + Biometria WebAuthn + AES-256",
+    m3: "Supabase RLS + Biometria WebAuthn + PIN PBKDF2 + AES-256",
     exploreScreens: "Explorar Telas Reais (11)",
     inspectArch: "Inspecionar Arquitetura & Segurança",
     aiClarityTitle: "Evolução real em produção:",
     aiClarityBody:
-      "Construído e evoluído ao longo de 12+ versões (v1.0 → v2.0.2) a partir do uso real no celular — integrando extração estruturada via Gemini API, reversão de importações em 1 clique, fila offline completa, testes Vitest, CSP/Rate Limiting e Row Level Security no PostgreSQL.",
+      "Construído e evoluído ao longo de 13+ versões (v1.0 → v2.0.3) a partir do uso real no celular — integrando extração estruturada via Gemini API, desbloqueio Só Digital, reversão de importações em 1 clique, fila offline completa, testes Vitest, CSP/Rate Limiting e Row Level Security no PostgreSQL.",
     tabOverview: "Início",
     tabClosing: "Fechamento",
     tabCards: "Cartões",
     tabSecurity: "Segurança",
-    newBadge: "ÚLTIMA VERSÃO • v2.0.2",
-    newTitle: "Novidades da v2.0 → v2.0.2",
+    newBadge: "ÚLTIMA VERSÃO • v2.0.3",
+    newTitle: "Novidades da v2.0 → v2.0.3",
     newSubtitle:
-      "Histórico de importações com reversão em 1 clique, parcelas futuras automáticas, fila offline 100%, Vitest, fechamento IA e biometria.",
+      "Modo Só Impressão Digital (WebAuthn Android), reversão de anexos em 1 clique, parcelas automáticas, fila offline 100% e 30 testes Vitest.",
     r1Title: "Alertas Inteligentes",
     r1Body:
       "Avisos discretos na Home para contas atrasadas ou vencendo em 3 dias, fechamento/vencimento de cartões e tetos de categoria acima de 80%.",
@@ -136,9 +136,9 @@ const copy = {
     r5Title: "Fila Offline 100% & Parcelas Automáticas",
     r5Body:
       "Criação automática de parcelas futuras com centavos exatos + 21 operações FIFO no IndexedDB cobrindo cartões, pessoas, metas, regras, fixas, tetos e lotes de importação offline.",
-    r6Title: "Biometria, AES-256 & Suíte Vitest",
+    r6Title: "Só Digital, AES-256 & Suíte Vitest",
     r6Body:
-      "Digital / Face ID (WebAuthn) + PIN PBKDF2 + backup AES-256-GCM, sustentados por hooks modulares e 29 testes automatizados Vitest de finanças, histórico de importações, parsers e segurança.",
+      "Modo Só Impressão Digital / Face ID (WebAuthn otimizado para Android, sem exigir PIN), guarda de bloqueio ao importar arquivos, backup AES-256-GCM e 30 testes Vitest.",
     galTitle: "Telas Reais do Aplicativo (Emerald Pulse Neon)",
     galSubtitle:
       "Capturadas diretamente do MyPocket em modo demonstração — clique em qualquer tela para ampliar.",
@@ -148,7 +148,7 @@ const copy = {
     fltPlan: "Planejamento",
     archTitle: "Explorador Interativo de Arquitetura & Segurança",
     archSubtitle:
-      "Selecione qualquer camada da stack v2.0.2 para inspecionar responsabilidades, criptografia e padrões reais de engenharia.",
+      "Selecione qualquer camada da stack v2.0.3 para inspecionar responsabilidades, criptografia e padrões reais de engenharia.",
     featTitle: "Ecossistema Completo do Produto",
     featSubtitle:
       "Cada módulo foi desenhado para velocidade com uma mão no celular, sem conectar senhas bancárias nem Open Finance.",
@@ -318,7 +318,7 @@ const stages = {
       bullets: [
         "Network-First HTML + Cache-First static bundles (/sw.js) — API routes never cached",
         "Persistent Storage API + IndexedDB snapshot & 21-op FIFO queue across every entity",
-        "Import History & 1-click rollback + modular hooks + Eco-RAM camera + 29 Vitest tests",
+        "Import History & 1-click rollback + modular hooks + Eco-RAM camera + 30 Vitest tests",
       ],
     },
     pt: {
@@ -327,7 +327,7 @@ const stages = {
       bullets: [
         "HTML Network-First + assets estáticos em cache (/sw.js) — rotas /api nunca em cache",
         "Armazenamento persistente + snapshot no IndexedDB e fila FIFO de 21 operações em todas as entidades",
-        "Histórico & reversão de anexos em 1 clique + hooks modulares + câmera Eco RAM + 29 testes Vitest",
+        "Histórico & reversão de anexos em 1 clique + hooks modulares + câmera Eco RAM + 30 testes Vitest",
       ],
     },
     code: `// Offline FIFO Queue: instant local UX + cloud sync on reconnect
@@ -493,15 +493,15 @@ const timelineData = [
     },
   },
   {
-    ver: "v1.9 → v2.0.2",
+    ver: "v1.9 → v2.0.3",
     state: "current",
     en: {
-      title: "Import Rollback, Offline 100%, Biometrics & Vitest (Live)",
-      desc: "Import History & 1-Click Rollback, Auto Future Installments, 100% Offline Queue (21 ops), Eco-RAM Camera, PBKDF2 PIN + WebAuthn Biometrics, AES-256 Backup, Smart Alerts, AI Closing, Global Search & 29 Vitest tests.",
+      title: "Biometrics-Only, Import Rollback, Offline 100% & Vitest (Live)",
+      desc: "Biometrics-Only WebAuthn lock + file-picker guard, Import History & 1-Click Rollback, Auto Future Installments, 100% Offline Queue (21 ops), Eco-RAM Camera, AES-256 Backup, Smart Alerts, AI Closing, Global Search & 30 Vitest tests.",
     },
     pt: {
-      title: "Reversão de Anexos, Offline 100%, Biometria & Vitest (Atual)",
-      desc: "Histórico & Reversão de Anexos em 1 clique, Parcelas Futuras Automáticas, Fila Offline 100% (21 ops), Câmera Eco RAM, PIN PBKDF2 + Biometria WebAuthn, Backup AES-256, Alertas, Fechamento IA, Busca Global e 29 testes Vitest.",
+      title: "Só Digital, Reversão de Anexos, Offline 100% & Vitest (Atual)",
+      desc: "Modo Só Digital WebAuthn + proteção no seletor de arquivos, Histórico & Reversão de Anexos em 1 clique, Parcelas Futuras Automáticas, Fila Offline 100% (21 ops), Câmera Eco RAM, Backup AES-256, Alertas, Fechamento IA, Busca Global e 30 testes Vitest.",
     },
   },
   {
@@ -633,7 +633,7 @@ function renderPhoneScreen() {
   } else {
     container.innerHTML = `
       <div class="balance-card">
-        <div class="balance-lbl">🛡️ ${pt ? "Blindagem v2.0.2" : "v2.0.2 Security"}</div>
+        <div class="balance-lbl">🛡️ ${pt ? "Blindagem v2.0.3" : "v2.0.3 Security"}</div>
         <div class="balance-num" style="font-size:1.25rem">${pt ? "Offline + Biometria" : "Offline + Biometrics"}</div>
         <div class="balance-split">
           <span>WebAuthn: <strong>OK</strong></span>
@@ -770,8 +770,8 @@ function applyLanguage(lang) {
   document.documentElement.lang = lang === "pt" ? "pt-BR" : "en";
   document.title =
     lang === "pt"
-      ? "MyPocket v2.0.2 — Smart Finance PWA | Arquitetura & Estudo de Caso"
-      : "MyPocket v2.0.2 — Smart Finance PWA | Architecture & Case Study";
+      ? "MyPocket v2.0.3 — Smart Finance PWA | Arquitetura & Estudo de Caso"
+      : "MyPocket v2.0.3 — Smart Finance PWA | Architecture & Case Study";
 
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");

@@ -3,20 +3,21 @@
 
 <br />
 
-## 💚 MyPocket `v2.0.2` — Smart Finance PWA (Case Study & Arquitetura)
+## 💚 MyPocket `v2.0.3` — Smart Finance PWA (Case Study & Arquitetura)
 
-Este repositório é o **showcase público de arquitetura, segurança e produto** do **MyPocket (`v2.0.2`)** — um aplicativo pessoal **Offline-First e Mobile-First (PWA)** de controle financeiro inteligente construído em **Next.js 15, TypeScript, Tailwind CSS, Supabase (PostgreSQL + RLS), Gemini API, WebAuthn, Vitest e Google Apps Script**.
+Este repositório é o **showcase público de arquitetura, segurança e produto** do **MyPocket (`v2.0.3`)** — um aplicativo pessoal **Offline-First e Mobile-First (PWA)** de controle financeiro inteligente construído em **Next.js 15, TypeScript, Tailwind CSS, Supabase (PostgreSQL + RLS), Gemini API, WebAuthn, Vitest e Google Apps Script**.
 
 🌐 **Página Interativa do Showcase (GitHub Pages):** https://murillodejesus.github.io/mypocket-showcase/
 
 > 🔒 **Por que este repositório não contém o código-fonte completo?**  
 > O MyPocket é um produto pessoal em uso real e evolução contínua; o código de produção permanece privado. Este showcase documenta a arquitetura, decisões de engenharia, políticas de segurança (RLS + criptografia), galeria real de telas e o fluxo de integração da **Gemini API**.
 
-### O que há de mais recente na `v2.0.2`
-- **↺ Histórico de Importações & Reversão em 1 Clique (Novo na `v2.0.2`):** registra cada `.OFX`, `.CSV`, foto ou áudio importado com prévia dos itens, toast imediato **Desfazer**, reversão segura do lote inteiro (liberando duplicatas), detecção automática de lotes anteriores e botão **Restaurar** na sessão.
+### O que há de mais recente na `v2.0.3`
+- **🧬 Modo Só Impressão Digital / Face ID + Proteção no Seletor de Arquivos (Novo na `v2.0.3`):** ative a biometria WebAuthn em 1 toque sem precisar criar PIN (otimizada para Android com `residentKey: "discouraged"`), com tela dedicada de desbloqueio direto pela digital e guarda de auto-bloqueio para nunca perder arquivos ao importar `.OFX`, `.CSV` ou fotos.
+- **↺ Histórico de Importações & Reversão em 1 Clique (`v2.0.2`):** registra cada `.OFX`, `.CSV`, foto ou áudio importado com prévia dos itens, toast imediato **Desfazer**, reversão segura do lote inteiro (liberando duplicatas), detecção automática de lotes anteriores e botão **Restaurar** na sessão.
 - **💳 Gerador Automático de Parcelas Futuras (`v2.0.1`):** no lançamento manual, cria automaticamente as parcelas restantes nos próximos meses com escolha entre valor *Da parcela* ou *Total da compra* (centavos exatos) e datas deslocadas com segurança.
 - **📶 Fila Offline 100% nas Entidades Secundárias:** 21 operações FIFO no IndexedDB cobrindo lançamentos, orçamento mensal, cartões, pessoas, reembolsos de terceiros, caixinhas/metas, regras automáticas, recorrentes, tetos de categoria e lotes de importação.
-- **🧱 Arquitetura Modular + Suíte Vitest:** hooks dedicados (`useAppLock`, `useVersionGuard`) + **29 testes automatizados** validando histórico de importações, parcelas, parsers OFX/CSV/texto, fuso horário, anti-CSV/URL injection, backups AES-256-GCM, PIN PBKDF2 e alertas inteligentes.
+- **🧱 Arquitetura Modular + Suíte Vitest:** hooks dedicados (`useAppLock`, `useVersionGuard`) + **30 testes automatizados** validando histórico de importações, parcelas, parsers OFX/CSV/texto, fuso horário, auto-bloqueio seguro, anti-CSV/URL injection, backups AES-256-GCM, PIN PBKDF2 e alertas inteligentes.
 - **🔔 Alertas Inteligentes, Fechamento IA & Busca Global (`v2.0.0`):** avisos de vencimentos/cartões/tetos ≥ 80%, fechamento mensal com Gemini IA + projeção do próximo mês e busca instantânea em todo o histórico.
 - **📸 Câmera Leve Eco-RAM & Web Share Target:** câmera integrada no PWA (elimina falta de memória no Android) + compartilhamento direto de prints de Pix, PDFs e CSV pelo menu Compartilhar do celular.
 - **🧬 Biometria WebAuthn, PIN PBKDF2 & Backup AES-256-GCM:** desbloqueio por Digital/Face ID + PIN criptografado (120 mil iterações), botão **Pagar Fatura** em 1 clique e backups completos criptografados.
@@ -26,20 +27,20 @@ Este repositório é o **showcase público de arquitetura, segurança e produto*
 
 </details>
 
-# 💚 MyPocket `v2.0.2` — Smart Finance PWA (Architecture & Case Study)
+# 💚 MyPocket `v2.0.3` — Smart Finance PWA (Architecture & Case Study)
 
-![Version](https://img.shields.io/badge/version-v2.0.2-00f59b?style=for-the-badge&labelColor=0b1322)
+![Version](https://img.shields.io/badge/version-v2.0.3-00f59b?style=for-the-badge&labelColor=0b1322)
 ![Next.js](https://img.shields.io/badge/Next.js-15-000000?style=for-the-badge&logo=nextdotjs)
 ![Supabase](https://img.shields.io/badge/Supabase-PostgreSQL%20%2B%20RLS-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Gemini AI](https://img.shields.io/badge/Gemini-Multimodal%20API-4285F4?style=for-the-badge&logo=google)
 ![Offline PWA](https://img.shields.io/badge/PWA-Offline--First-065f46?style=for-the-badge)
 
-Public product & engineering showcase for **MyPocket (`v2.0.2`)** — an **Offline-First, mobile-first Progressive Web App (PWA)** for smart financial management built with **Next.js 15, TypeScript, Tailwind CSS, Supabase (PostgreSQL + RLS), IndexedDB, WebAuthn, Vitest, Google Gemini API, and Google Apps Script**.
+Public product & engineering showcase for **MyPocket (`v2.0.3`)** — an **Offline-First, mobile-first Progressive Web App (PWA)** for smart financial management built with **Next.js 15, TypeScript, Tailwind CSS, Supabase (PostgreSQL + RLS), IndexedDB, WebAuthn, Vitest, Google Gemini API, and Google Apps Script**.
 
 🌐 **Interactive Showcase & Screenshot Gallery (GitHub Pages):** https://murillodejesus.github.io/mypocket-showcase/  
 🧪 **Live Companion Demo (Open-Source Gemini Extraction Workbench):** https://github.com/murillodejesus/gemini-structured-extractor
 
-> 🔒 **Repository Note:** MyPocket is an active personal product in continuous evolution (`v1.0` → `v2.0.2`), so its production source code remains private. This showcase documents its system architecture, security engineering, real demo screenshots, and AI integration patterns.
+> 🔒 **Repository Note:** MyPocket is an active personal product in continuous evolution (`v1.0` → `v2.0.3`), so its production source code remains private. This showcase documents its system architecture, security engineering, real demo screenshots, and AI integration patterns.
 
 ---
 
@@ -78,19 +79,20 @@ Public product & engineering showcase for **MyPocket (`v2.0.2`)** — an **Offli
 
 ---
 
-## ✨ Highlights (`v2.0` → `v2.0.2`)
+## ✨ Highlights (`v2.0` → `v2.0.3`)
 
-- **↺ Import History & 1-Click Attachment Rollback (New in `v2.0.2`):** Tracks every `.OFX`, `.CSV`, receipt photo & audio import with item preview, instant Undo toast, safe batch rollback (freeing duplicate IDs), legacy batch detection, session restore, offline support & optional `import_batches` RLS table.
+- **🧬 Biometrics-Only WebAuthn Lock & File-Picker Guard (New in `v2.0.3`):** Standalone Fingerprint/Face ID unlock (no PIN required, Android-hardened with `residentKey: "discouraged"`), dedicated biometric unlock screen, and automatic lock suspension during native file pickers so `.OFX`/`.CSV`/photo imports are never interrupted.
+- **↺ Import History & 1-Click Attachment Rollback (`v2.0.2`):** Tracks every `.OFX`, `.CSV`, receipt photo & audio import with item preview, instant Undo toast, safe batch rollback (freeing duplicate IDs), legacy batch detection, session restore, offline support & optional `import_batches` RLS table.
 - **💳 Automatic Future Installments Generator (`v2.0.1`):** Manual installment capture auto-generates remaining monthly entries with *Per-Installment* vs. *Total Purchase* exact cent rounding and safe end-of-month date shifting.
 - **📶 100% Offline-First Queue Across All Entities:** Service Worker shell caching + Persistent IndexedDB vault + 21 FIFO queue ops cover transactions, budgets, credit cards, people, third-party reimbursements, savings goals, auto rules, recurring rules, category caps, and import batches — auto-syncing once back online.
-- **🧱 Modular Architecture & Vitest Suite:** Dedicated hooks (`useAppLock`, `useVersionGuard`) and shared pure modules backed by **29 automated Vitest unit tests** covering import history, installments, OFX/CSV/text parsers, timezone billing month, CSV/URL guards, AES-256-GCM backups, PBKDF2 PIN lockout, and smart alerts.
+- **🧱 Modular Architecture & Vitest Suite:** Dedicated hooks (`useAppLock`, `useVersionGuard`) and shared pure modules backed by **30 automated Vitest unit tests** covering import history, installments, OFX/CSV/text parsers, timezone billing month, file-picker lock guard, CSV/URL guards, AES-256-GCM backups, PBKDF2 PIN lockout, and smart alerts.
 - **🔔 Smart Alerts Bar & AI Monthly Closing:** Actionable alerts on Home (overdue bills, cards closing/due, caps ≥ 80%) plus executive monthly breakdown and next-month forecast via Gemini AI.
 - **🔍 Global Multi-Month Search & Android Web Share Target:** Accent-insensitive search across the entire history plus native Share Sheet ingestion for Pix screenshots, receipts, PDFs, `.OFX` and `.CSV` alongside Eco-RAM in-app camera.
-- **🧬 WebAuthn Biometrics, PBKDF2 PIN & AES-256-GCM Backups:** Native Fingerprint/Face ID + PBKDF2-HMAC-SHA256 PIN lock (120k iterations), 1-tap **Pay Card Statement**, and SHA-256 / AES-256-GCM encrypted full backups.
+- **🔒 PBKDF2 PIN & AES-256-GCM Backups:** Optional PBKDF2-HMAC-SHA256 PIN lock (120k iterations), 1-tap **Pay Card Statement**, and SHA-256 / AES-256-GCM encrypted full backups.
 
 ---
 
-## 🏗️ System Architecture (`v2.0.2`)
+## 🏗️ System Architecture (`v2.0.3`)
 
 ```mermaid
 flowchart TB
@@ -136,7 +138,7 @@ flowchart TB
 | **Security & Crypto** | `WebAuthn (Face ID / Fingerprint)` · `Web Crypto (PBKDF2 / AES-256-GCM / SHA-256)` · `CSP` · `Rate Limiting` |
 | **Backend & Database** | `PostgreSQL` · `Supabase Auth (JWT)` · `Row Level Security (RLS)` |
 | **AI & Automation** | `Google Gemini API (Multimodal & JSON Schema)` · `Google Apps Script (24/7 Drive)` · `OFX / CSV Parsers` |
-| **Quality & Deployment** | `Vitest (29 Unit Tests)` · `Vercel` · `GitHub Actions` · `GitHub Pages` |
+| **Quality & Deployment** | `Vitest (30 Unit Tests)` · `Vercel` · `GitHub Actions` · `GitHub Pages` |
 
 ---
 
