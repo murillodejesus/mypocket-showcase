@@ -14,44 +14,44 @@ const copy = {
     footerLoc: "São Bento do Sul, SC, Brazil",
     footerGithub: "GitHub Profile",
     footerExtractor: "Gemini Extractor Demo",
-    eyebrow: "VERSION 2.0.1 • OFFLINE-FIRST SMART FINANCE PWA • PRIVATE PRODUCTION REPO",
+    eyebrow: "VERSION 2.0.2 • OFFLINE-FIRST SMART FINANCE PWA • PRIVATE PRODUCTION REPO",
     heroTitle: "Smart Finance PWA engineered for zero-friction daily tracking",
     heroLead:
-      "MyPocket combines full-stack engineering (Next.js 15, TypeScript, Supabase RLS, 100% IndexedDB offline queue, WebAuthn biometrics, AES-256 backups & Vitest) with direct Gemini AI integration to turn receipts, voice notes, shared Pix screenshots, OFX and CSV files into clean financial insights — even offline.",
-    m1: "100% Offline Queue + Auto Installments + Vitest Suite (24 tests)",
+      "MyPocket combines full-stack engineering (Next.js 15, TypeScript, Supabase RLS, 1-click OFX/CSV import rollback, 100% IndexedDB offline queue, WebAuthn biometrics, AES-256 backups & Vitest) with direct Gemini AI integration to turn receipts, voice notes, shared Pix screenshots, OFX and CSV files into clean financial insights — even offline.",
+    m1: "Import History & Rollback + 100% Offline Queue + 29 Vitest Tests",
     m2: "Capture flows: Eco Camera, Voice, Share Target, OFX/CSV, Drive 24/7",
     m3: "Supabase RLS + PBKDF2 PIN + WebAuthn Biometrics + AES-256",
     exploreScreens: "Explore Real Screens (11)",
     inspectArch: "Inspect Architecture & Security",
     aiClarityTitle: "Real production evolution:",
     aiClarityBody:
-      "Built and refined across 11+ releases (v1.0 → v2.0.1) from real daily mobile usage — integrating Gemini API structured extraction, 100% offline sync queues, modular hooks + Vitest tests, strict CSP/rate-limiting, and PostgreSQL Row Level Security.",
+      "Built and refined across 12+ releases (v1.0 → v2.0.2) from real daily mobile usage — integrating Gemini API structured extraction, 1-click OFX/CSV import rollback, 100% offline sync queues, Vitest tests, strict CSP/rate-limiting, and PostgreSQL Row Level Security.",
     tabOverview: "Home",
     tabClosing: "AI Closing",
     tabCards: "Cards",
     tabSecurity: "Security",
-    newBadge: "LATEST RELEASE • v2.0.1",
-    newTitle: "What's New in v2.0 & v2.0.1",
+    newBadge: "LATEST RELEASE • v2.0.2",
+    newTitle: "What's New in v2.0 → v2.0.2",
     newSubtitle:
-      "Automatic future installments, 100% offline sync across all entities, Vitest engineering suite, plus AI closing & biometrics.",
+      "1-click import history & attachment rollback, auto future installments, 100% offline sync, Vitest suite, AI closing & biometrics.",
     r1Title: "Smart Alerts Bar",
     r1Body:
       "Non-intrusive alerts on Home for overdue bills, bills due within 3 days, credit card closing/due dates, and category caps above 80%.",
     r2Title: "AI Monthly Closing & Forecast",
     r2Body:
       "Executive monthly card comparing top risers & drops vs. prior month, next-month fixed + installment projection, and Gemini AI insights.",
-    r3Title: "Global Multi-Month Search",
+    r3Title: "Import History & 1-Click Rollback",
     r3Body:
-      "Instant accent-insensitive search across the entire transaction history with period/category/person filters and live accumulated totals.",
+      "Track every OFX, CSV, receipt photo & audio import with item preview, instant Undo toast, safe batch rollback (freeing duplicate IDs), legacy batch detection & session restore.",
     r4Title: "Eco-RAM Camera & Web Share Target",
     r4Body:
       "In-app lightweight camera prevents Android OOM crashes (~150 KB receipts), plus native Android Share Sheet ingestion for Pix screenshots, PDFs & CSVs.",
     r5Title: "100% Offline Queue & Auto Installments",
     r5Body:
-      "Auto-generate future monthly installments with exact cent rounding, plus 19 FIFO IndexedDB queue ops covering cards, people, goals, rules, recurring & caps offline.",
+      "Auto-generate future monthly installments with exact cent rounding, plus 21 FIFO IndexedDB queue ops covering cards, people, goals, rules, recurring, caps & import batches offline.",
     r6Title: "Biometrics, AES-256 & Vitest Suite",
     r6Body:
-      "WebAuthn Fingerprint/Face ID + PBKDF2 PIN + AES-256-GCM backups, backed by modular hooks and 24 automated Vitest tests covering finance, parsers & security.",
+      "WebAuthn Fingerprint/Face ID + PBKDF2 PIN + AES-256-GCM backups, backed by modular hooks and 29 automated Vitest tests covering finance, import history, parsers & security.",
     galTitle: "Real App Screens (Emerald Pulse Dark Neon)",
     galSubtitle:
       "Captured directly from MyPocket running in demo mode — click any screen to inspect full resolution.",
@@ -61,7 +61,7 @@ const copy = {
     fltPlan: "Planning",
     archTitle: "Interactive Architecture & Security Explorer",
     archSubtitle:
-      "Select any layer of the v2.0.1 production stack to inspect responsibilities, cryptography, and real engineering patterns.",
+      "Select any layer of the v2.0.2 production stack to inspect responsibilities, cryptography, and real engineering patterns.",
     featTitle: "Complete Product Ecosystem",
     featSubtitle:
       "Every module built for one-handed speed on mobile without connecting bank logins or Open Finance.",
@@ -101,44 +101,44 @@ const copy = {
     footerLoc: "São Bento do Sul, SC, Brasil",
     footerGithub: "Perfil no GitHub",
     footerExtractor: "Demo Gemini Extractor",
-    eyebrow: "VERSÃO 2.0.1 • PWA FINANCEIRO OFFLINE-FIRST • REPOSITÓRIO DE PRODUÇÃO PRIVADO",
+    eyebrow: "VERSÃO 2.0.2 • PWA FINANCEIRO OFFLINE-FIRST • REPOSITÓRIO DE PRODUÇÃO PRIVADO",
     heroTitle: "PWA de Finanças Inteligentes feito para uso diário sem atrito",
     heroLead:
-      "O MyPocket une engenharia full-stack (Next.js 15, TypeScript, Supabase RLS, fila offline 100% IndexedDB, biometria WebAuthn, backups AES-256 e Vitest) com integração direta da Gemini IA para transformar notas fiscais, áudios, prints de Pix compartilhados, OFX e CSV em clareza financeira — mesmo sem internet.",
-    m1: "Fila Offline 100% + Parcelas Automáticas + Suíte Vitest (24 testes)",
+      "O MyPocket une engenharia full-stack (Next.js 15, TypeScript, Supabase RLS, histórico e reversão de anexos OFX/CSV, fila offline 100% IndexedDB, biometria WebAuthn, backups AES-256 e Vitest) com integração direta da Gemini IA para transformar notas fiscais, áudios, prints de Pix compartilhados, OFX e CSV em clareza financeira — mesmo sem internet.",
+    m1: "Histórico & Reversão de Anexos + Fila Offline 100% + 29 testes Vitest",
     m2: "Canais: Câmera Eco RAM, Áudio, Compartilhar, OFX/CSV e Drive 24h",
     m3: "Supabase RLS + PIN PBKDF2 + Biometria WebAuthn + AES-256",
     exploreScreens: "Explorar Telas Reais (11)",
     inspectArch: "Inspecionar Arquitetura & Segurança",
     aiClarityTitle: "Evolução real em produção:",
     aiClarityBody:
-      "Construído e evoluído ao longo de 11+ versões (v1.0 → v2.0.1) a partir do uso real no celular — integrando extração estruturada via Gemini API, fila offline completa, hooks modulares + testes Vitest, CSP/Rate Limiting e Row Level Security no PostgreSQL.",
+      "Construído e evoluído ao longo de 12+ versões (v1.0 → v2.0.2) a partir do uso real no celular — integrando extração estruturada via Gemini API, reversão de importações em 1 clique, fila offline completa, testes Vitest, CSP/Rate Limiting e Row Level Security no PostgreSQL.",
     tabOverview: "Início",
     tabClosing: "Fechamento",
     tabCards: "Cartões",
     tabSecurity: "Segurança",
-    newBadge: "ÚLTIMA VERSÃO • v2.0.1",
-    newTitle: "Novidades da v2.0 & v2.0.1",
+    newBadge: "ÚLTIMA VERSÃO • v2.0.2",
+    newTitle: "Novidades da v2.0 → v2.0.2",
     newSubtitle:
-      "Gerador automático de parcelas futuras, fila offline em 100% das entidades, suíte Vitest, fechamento IA e biometria.",
+      "Histórico de importações com reversão em 1 clique, parcelas futuras automáticas, fila offline 100%, Vitest, fechamento IA e biometria.",
     r1Title: "Alertas Inteligentes",
     r1Body:
       "Avisos discretos na Home para contas atrasadas ou vencendo em 3 dias, fechamento/vencimento de cartões e tetos de categoria acima de 80%.",
     r2Title: "Fechamento do Mês com IA",
     r2Body:
       "Cartão executivo comparando o que mais subiu e baixou vs. mês anterior, projeção de parcelas + fixas do próximo mês e insights da Gemini IA.",
-    r3Title: "Busca Global (Todos os Meses)",
+    r3Title: "Histórico & Reversão de Anexos (1 Clique)",
     r3Body:
-      "Pesquisa instantânea sem acentos em todo o histórico com filtros por período, categoria e pessoa, exibindo totais acumulados na hora.",
+      "Registra cada arquivo OFX, CSV, foto ou áudio importado com prévia dos itens, botão Desfazer imediato, reversão segura do lote (liberando duplicatas), detecção de lotes anteriores e restaurar.",
     r4Title: "Câmera Eco RAM & Compartilhar Direto",
     r4Body:
       "Câmera leve integrada evita erro de memória insuficiente no Android (~150 KB), mais Web Share Target para enviar prints de Pix, PDFs e CSV direto da galeria.",
     r5Title: "Fila Offline 100% & Parcelas Automáticas",
     r5Body:
-      "Criação automática de parcelas futuras com centavos exatos + 19 operações FIFO no IndexedDB cobrindo cartões, pessoas, metas, regras, fixas e tetos offline.",
+      "Criação automática de parcelas futuras com centavos exatos + 21 operações FIFO no IndexedDB cobrindo cartões, pessoas, metas, regras, fixas, tetos e lotes de importação offline.",
     r6Title: "Biometria, AES-256 & Suíte Vitest",
     r6Body:
-      "Digital / Face ID (WebAuthn) + PIN PBKDF2 + backup AES-256-GCM, sustentados por hooks modulares e 24 testes automatizados Vitest de finanças, parsers e segurança.",
+      "Digital / Face ID (WebAuthn) + PIN PBKDF2 + backup AES-256-GCM, sustentados por hooks modulares e 29 testes automatizados Vitest de finanças, histórico de importações, parsers e segurança.",
     galTitle: "Telas Reais do Aplicativo (Emerald Pulse Neon)",
     galSubtitle:
       "Capturadas diretamente do MyPocket em modo demonstração — clique em qualquer tela para ampliar.",
@@ -148,7 +148,7 @@ const copy = {
     fltPlan: "Planejamento",
     archTitle: "Explorador Interativo de Arquitetura & Segurança",
     archSubtitle:
-      "Selecione qualquer camada da stack v2.0.1 para inspecionar responsabilidades, criptografia e padrões reais de engenharia.",
+      "Selecione qualquer camada da stack v2.0.2 para inspecionar responsabilidades, criptografia e padrões reais de engenharia.",
     featTitle: "Ecossistema Completo do Produto",
     featSubtitle:
       "Cada módulo foi desenhado para velocidade com uma mão no celular, sem conectar senhas bancárias nem Open Finance.",
@@ -317,8 +317,8 @@ const stages = {
       desc: "Installable mobile-first PWA powered by a custom Service Worker and persistent IndexedDB vault so you can open MyPocket and log transactions even in airplane mode.",
       bullets: [
         "Network-First HTML + Cache-First static bundles (/sw.js) — API routes never cached",
-        "Persistent Storage API + IndexedDB snapshot & 19-op FIFO queue across every entity",
-        "Modular hooks (useAppLock, useVersionGuard) + Eco-RAM camera (1280×960) + 24 Vitest tests",
+        "Persistent Storage API + IndexedDB snapshot & 21-op FIFO queue across every entity",
+        "Import History & 1-click rollback + modular hooks + Eco-RAM camera + 29 Vitest tests",
       ],
     },
     pt: {
@@ -326,8 +326,8 @@ const stages = {
       desc: "PWA instalável com Service Worker próprio e cofre persistente no IndexedDB para abrir o app e lançar gastos mesmo em modo avião.",
       bullets: [
         "HTML Network-First + assets estáticos em cache (/sw.js) — rotas /api nunca em cache",
-        "Armazenamento persistente + snapshot no IndexedDB e fila FIFO de 19 operações em todas as entidades",
-        "Hooks modulares (useAppLock, useVersionGuard) + câmera Eco RAM (1280×960) + 24 testes Vitest",
+        "Armazenamento persistente + snapshot no IndexedDB e fila FIFO de 21 operações em todas as entidades",
+        "Histórico & reversão de anexos em 1 clique + hooks modulares + câmera Eco RAM + 29 testes Vitest",
       ],
     },
     code: `// Offline FIFO Queue: instant local UX + cloud sync on reconnect
@@ -372,18 +372,18 @@ window.addEventListener("online", () => flushOfflineQueue());`,
   supabase: {
     en: {
       title: "03. Supabase Auth & PostgreSQL Row Level Security",
-      desc: "All 10 relational tables enforce PostgreSQL RLS policies plus server-side JWT verification and owner-lock on every protected API endpoint.",
+      desc: "All 11 relational tables enforce PostgreSQL RLS policies plus server-side JWT verification and owner-lock on every protected API endpoint.",
       bullets: [
-        "Row-level isolation via auth.uid() = user_id on all 10 tables",
+        "Row-level isolation via auth.uid() = user_id on all 11 tables (including import_batches)",
         "Defense-in-depth explicit .eq('user_id', userId) on client mutations",
         "Zero service-role or API keys exposed in client JS bundles",
       ],
     },
     pt: {
       title: "03. Supabase Auth & Row Level Security no PostgreSQL",
-      desc: "Todas as 10 tabelas relacionais aplicam políticas RLS no banco somadas à validação JWT + trava de proprietário em todas as rotas de API.",
+      desc: "Todas as 11 tabelas relacionais aplicam políticas RLS no banco somadas à validação JWT + trava de proprietário em todas as rotas de API.",
       bullets: [
-        "Isolamento por linha via auth.uid() = user_id nas 10 tabelas do banco",
+        "Isolamento por linha via auth.uid() = user_id nas 11 tabelas (incluindo import_batches)",
         "Defesa em profundidade com .eq('user_id', userId) explícito nas mutações",
         "Zero vazamento de service_role ou chaves privadas nos bundles do navegador",
       ],
@@ -493,15 +493,15 @@ const timelineData = [
     },
   },
   {
-    ver: "v1.9 → v2.0.1",
+    ver: "v1.9 → v2.0.2",
     state: "current",
     en: {
-      title: "Offline 100%, Biometrics, AI v2 & Vitest (Live)",
-      desc: "Eco-RAM Camera, 100% Offline Queue (19 ops), Auto Future Installments, PBKDF2 PIN + WebAuthn Biometrics, AES-256 Backup, Smart Alerts, AI Closing, Global Search, Share Target & 24 Vitest tests.",
+      title: "Import Rollback, Offline 100%, Biometrics & Vitest (Live)",
+      desc: "Import History & 1-Click Rollback, Auto Future Installments, 100% Offline Queue (21 ops), Eco-RAM Camera, PBKDF2 PIN + WebAuthn Biometrics, AES-256 Backup, Smart Alerts, AI Closing, Global Search & 29 Vitest tests.",
     },
     pt: {
-      title: "Offline 100%, Biometria, IA v2 & Vitest (Atual)",
-      desc: "Câmera Eco RAM, Fila Offline 100% (19 ops), Parcelas Futuras Automáticas, PIN PBKDF2 + Biometria WebAuthn, Backup AES-256, Alertas, Fechamento IA, Busca Global, Share Target e 24 testes Vitest.",
+      title: "Reversão de Anexos, Offline 100%, Biometria & Vitest (Atual)",
+      desc: "Histórico & Reversão de Anexos em 1 clique, Parcelas Futuras Automáticas, Fila Offline 100% (21 ops), Câmera Eco RAM, PIN PBKDF2 + Biometria WebAuthn, Backup AES-256, Alertas, Fechamento IA, Busca Global e 29 testes Vitest.",
     },
   },
   {
@@ -633,7 +633,7 @@ function renderPhoneScreen() {
   } else {
     container.innerHTML = `
       <div class="balance-card">
-        <div class="balance-lbl">🛡️ ${pt ? "Blindagem v2.0.1" : "v2.0.1 Security"}</div>
+        <div class="balance-lbl">🛡️ ${pt ? "Blindagem v2.0.2" : "v2.0.2 Security"}</div>
         <div class="balance-num" style="font-size:1.25rem">${pt ? "Offline + Biometria" : "Offline + Biometrics"}</div>
         <div class="balance-split">
           <span>WebAuthn: <strong>OK</strong></span>
@@ -770,8 +770,8 @@ function applyLanguage(lang) {
   document.documentElement.lang = lang === "pt" ? "pt-BR" : "en";
   document.title =
     lang === "pt"
-      ? "MyPocket v2.0.1 — Smart Finance PWA | Arquitetura & Estudo de Caso"
-      : "MyPocket v2.0.1 — Smart Finance PWA | Architecture & Case Study";
+      ? "MyPocket v2.0.2 — Smart Finance PWA | Arquitetura & Estudo de Caso"
+      : "MyPocket v2.0.2 — Smart Finance PWA | Architecture & Case Study";
 
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");

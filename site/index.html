@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>MyPocket v2.0.1 — Smart Finance PWA | Architecture & Case Study</title>
+    <title>MyPocket v2.0.2 — Smart Finance PWA | Architecture & Case Study</title>
     <meta
       name="description"
-      content="Public product and engineering case study for MyPocket v2.0.1 — an Offline-First mobile Smart Finance PWA built with Next.js 15, TypeScript, Supabase RLS, Gemini API, WebAuthn biometrics, AES-256 backups, automated Vitest suite, and Google Apps Script."
+      content="Public product and engineering case study for MyPocket v2.0.2 — an Offline-First mobile Smart Finance PWA with 1-click OFX/CSV import rollback, Next.js 15, TypeScript, Supabase RLS, Gemini API, WebAuthn biometrics, AES-256 backups, automated Vitest suite, and Google Apps Script."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -22,7 +22,7 @@
         <a href="#" class="brand">
           <span class="brand-dot" aria-hidden="true"></span>
           <span>My<span class="brand-neon">Pocket</span></span>
-          <span class="version-tag">v2.0.1</span>
+          <span class="version-tag">v2.0.2</span>
         </a>
 
         <nav class="header-nav" aria-label="Section links">
@@ -65,7 +65,7 @@
         <div class="container hero-grid">
           <div class="hero-copy">
             <p class="eyebrow" data-i18n="eyebrow">
-              VERSION 2.0.1 • OFFLINE-FIRST SMART FINANCE PWA • PRIVATE PRODUCTION REPO
+              VERSION 2.0.2 • OFFLINE-FIRST SMART FINANCE PWA • PRIVATE PRODUCTION REPO
             </p>
             <h1 data-i18n="heroTitle">
               Smart Finance PWA engineered for zero-friction daily tracking
@@ -76,9 +76,9 @@
 
             <div class="hero-metrics">
               <div class="metric">
-                <span class="metric-val">v2.0.1</span>
+                <span class="metric-val">v2.0.2</span>
                 <span class="metric-lbl" data-i18n="m1">
-                  100% Offline Queue + Auto Installments + Vitest Suite (24 tests)
+                  Import History &amp; Rollback + 100% Offline Queue + 29 Vitest Tests
                 </span>
               </div>
               <div class="metric">
@@ -107,17 +107,17 @@
             <div class="ai-clarity-box">
               <strong data-i18n="aiClarityTitle">Real production evolution:</strong>
               <span data-i18n="aiClarityBody">
-                Built and refined across 11+ releases (v1.0 → v2.0.1) from real daily mobile usage — integrating Gemini API structured extraction, 100% offline sync queues, modular hooks + Vitest tests, strict CSP/rate-limiting, and PostgreSQL Row Level Security.
+                Built and refined across 12+ releases (v1.0 → v2.0.2) from real daily mobile usage — integrating Gemini API structured extraction, 1-click OFX/CSV import rollback, 100% offline sync queues, Vitest tests, strict CSP/rate-limiting, and PostgreSQL Row Level Security.
               </span>
             </div>
           </div>
 
           <!-- Interactive Mobile Phone Preview -->
-          <div class="phone-stage" aria-label="Interactive MyPocket v2.0.1 mobile preview">
+          <div class="phone-stage" aria-label="Interactive MyPocket v2.0.2 mobile preview">
             <div class="phone-frame">
               <div class="phone-notch"></div>
               <div class="phone-topbar">
-                <span class="phone-brand">My<span>Pocket</span> <small>v2.0.1</small></span>
+                <span class="phone-brand">My<span>Pocket</span> <small>v2.0.2</small></span>
                 <span class="phone-month" data-i18n="phoneMonth">Dec 2026</span>
               </div>
 
@@ -134,14 +134,14 @@
         </div>
       </section>
 
-      <!-- What's New in v2.0.1 Banner -->
+      <!-- What's New in v2.0.2 Banner -->
       <section class="section section-highlight" id="whats-new">
         <div class="container">
           <div class="section-head">
-            <span class="pill-badge" data-i18n="newBadge">LATEST RELEASE • v2.0.1</span>
-            <h2 data-i18n="newTitle">What&apos;s New in v2.0 &amp; v2.0.1</h2>
+            <span class="pill-badge" data-i18n="newBadge">LATEST RELEASE • v2.0.2</span>
+            <h2 data-i18n="newTitle">What&apos;s New in v2.0 → v2.0.2</h2>
             <p data-i18n="newSubtitle">
-              Automatic future installments, 100% offline sync across all entities, Vitest engineering suite, plus AI closing &amp; biometrics.
+              1-click import history &amp; attachment rollback, auto future installments, 100% offline sync, Vitest suite, AI closing &amp; biometrics.
             </p>
           </div>
 
@@ -161,10 +161,10 @@
               </p>
             </article>
             <article class="release-card">
-              <div class="release-icon">🔍</div>
-              <h3 data-i18n="r3Title">Global Multi-Month Search</h3>
+              <div class="release-icon">↺</div>
+              <h3 data-i18n="r3Title">Import History &amp; 1-Click Rollback</h3>
               <p data-i18n="r3Body">
-                Instant accent-insensitive search across the entire transaction history with period/category/person filters and live accumulated totals.
+                Track every OFX, CSV, receipt photo &amp; audio import with item preview, instant Undo toast, safe batch rollback (freeing duplicate IDs), legacy batch detection &amp; session restore.
               </p>
             </article>
             <article class="release-card">
@@ -178,14 +178,14 @@
               <div class="release-icon">📶</div>
               <h3 data-i18n="r5Title">100% Offline Queue &amp; Auto Installments</h3>
               <p data-i18n="r5Body">
-                Auto-generate future monthly installments with exact cent rounding, plus 19 FIFO IndexedDB queue ops covering cards, people, goals, rules, recurring &amp; caps offline.
+                Auto-generate future monthly installments with exact cent rounding, plus 21 FIFO IndexedDB queue ops covering cards, people, goals, rules, recurring, caps &amp; import batches offline.
               </p>
             </article>
             <article class="release-card">
               <div class="release-icon">🧪</div>
               <h3 data-i18n="r6Title">Biometrics, AES-256 &amp; Vitest Suite</h3>
               <p data-i18n="r6Body">
-                WebAuthn Fingerprint/Face ID + PBKDF2 PIN + AES-256-GCM backups, backed by modular hooks and 24 automated Vitest tests covering finance, parsers &amp; security.
+                WebAuthn Fingerprint/Face ID + PBKDF2 PIN + AES-256-GCM backups, backed by modular hooks and 29 automated Vitest tests covering finance, import history, parsers &amp; security.
               </p>
             </article>
           </div>
@@ -220,7 +220,7 @@
           <div class="section-head">
             <h2 data-i18n="archTitle">Interactive Architecture &amp; Security Explorer</h2>
             <p data-i18n="archSubtitle">
-              Select any layer of the v2.0.1 production stack to inspect responsibilities, cryptography, and real engineering patterns.
+              Select any layer of the v2.0.2 production stack to inspect responsibilities, cryptography, and real engineering patterns.
             </p>
           </div>
 
@@ -325,7 +325,7 @@
     <footer class="site-footer">
       <div class="container footer-inner">
         <p>
-          <strong>Murillo de Jesus</strong> — <span data-i18n="footerLoc">São Bento do Sul, SC, Brazil</span> • <em>Learn by Practice!</em> • <code>MyPocket v2.0.1</code>
+          <strong>Murillo de Jesus</strong> — <span data-i18n="footerLoc">São Bento do Sul, SC, Brazil</span> • <em>Learn by Practice!</em> • <code>MyPocket v2.0.2</code>
         </p>
         <div class="footer-links">
           <a href="https://github.com/murillodejesus" target="_blank" rel="noreferrer" data-i18n="footerGithub">GitHub Profile</a>
