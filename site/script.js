@@ -14,26 +14,26 @@ const copy = {
     footerLoc: "São Bento do Sul, SC, Brazil",
     footerGithub: "GitHub Profile",
     footerExtractor: "Gemini Extractor Demo",
-    eyebrow: "VERSION 2.0.4 • OFFLINE-FIRST SMART FINANCE PWA • PRIVATE PRODUCTION REPO",
+    eyebrow: "VERSION 2.0.5 • OFFLINE-FIRST SMART FINANCE PWA • PRIVATE PRODUCTION REPO",
     heroTitle: "Smart Finance PWA engineered for zero-friction daily tracking",
     heroLead:
-      "MyPocket combines full-stack engineering (Next.js 15, TypeScript, Supabase RLS, LGPD & WCAG 2.1 AA compliance, biometrics-only WebAuthn lock, 1-click OFX/CSV import rollback, IndexedDB offline queue, AES-256 backups & Vitest) with direct Gemini AI integration to turn receipts, voice notes, shared Pix screenshots, OFX and CSV files into clean financial insights — even offline.",
-    m1: "LGPD + WCAG AA + Biometrics Lock + 33 Vitest Tests",
+      "MyPocket combines full-stack engineering (Next.js 15, TypeScript, Supabase RLS, CSRF/CORS middleware, magic-bytes upload validation, LGPD & WCAG 2.1 AA compliance, biometrics-only WebAuthn lock, 1-click OFX/CSV rollback, IndexedDB offline queue & Vitest) with direct Gemini AI integration to turn receipts, voice notes, shared Pix screenshots, OFX and CSV files into clean financial insights — even offline.",
+    m1: "DevSecOps Hardened + LGPD/WCAG AA + 37 Vitest Tests",
     m2: "Capture flows: Eco Camera, Voice, Share Target, OFX/CSV, Drive 24/7",
-    m3: "Supabase RLS + WebAuthn Biometrics + PBKDF2 PIN + AES-256",
+    m3: "Supabase RLS + CSRF/CORS + WebAuthn + 0 npm audit vulns",
     exploreScreens: "Explore Real Screens (11)",
     inspectArch: "Inspect Architecture & Security",
     aiClarityTitle: "Real production evolution:",
     aiClarityBody:
-      "Built and refined across 14+ releases (v1.0 → v2.0.4) from real daily mobile usage — integrating Gemini API structured extraction, LGPD privacy/terms/cookies, WCAG 2.1 AA keyboard accessibility, biometrics-only WebAuthn lock, 1-click OFX/CSV rollback, offline sync queues, Vitest tests, and PostgreSQL Row Level Security.",
+      "Built and refined across 15+ releases (v1.0 → v2.0.5) from real daily mobile usage — integrating Gemini API structured extraction, CSRF/CORS middleware, magic-bytes upload validation, LGPD & WCAG 2.1 AA compliance, biometrics-only WebAuthn lock, 1-click OFX/CSV rollback, 0 npm audit vulnerabilities, and PostgreSQL Row Level Security.",
     tabOverview: "Home",
     tabClosing: "AI Closing",
     tabCards: "Cards",
     tabSecurity: "Security",
-    newBadge: "LATEST RELEASE • v2.0.4",
-    newTitle: "What's New in v2.0 → v2.0.4",
+    newBadge: "LATEST RELEASE • v2.0.5",
+    newTitle: "What's New in v2.0 → v2.0.5",
     newSubtitle:
-      "LGPD privacy/terms/cookies & WCAG 2.1 AA accessibility, biometrics-only unlock, 1-click import rollback, auto installments & 33 Vitest tests.",
+      "DevSecOps hardening (CSRF/CORS/magic bytes, 0 audit vulns), LGPD & WCAG 2.1 AA, biometrics-only lock, 1-click import rollback & 37 Vitest tests.",
     r1Title: "Smart Alerts Bar",
     r1Body:
       "Non-intrusive alerts on Home for overdue bills, bills due within 3 days, credit card closing/due dates, and category caps above 80%.",
@@ -49,9 +49,9 @@ const copy = {
     r5Title: "100% Offline Queue & Auto Installments",
     r5Body:
       "Auto-generate future monthly installments with exact cent rounding, plus 21 FIFO IndexedDB queue ops covering cards, people, goals, rules, recurring, caps & import batches offline.",
-    r6Title: "LGPD, WCAG AA, Biometrics & Vitest",
+    r6Title: "DevSecOps, LGPD, WCAG AA & Vitest",
     r6Body:
-      "Dedicated Privacy/Terms/Cookies/Licenses pages, Cookie consent banner, WCAG 2.1 AA contrast & keyboard navigation, standalone WebAuthn biometrics & 33 Vitest tests.",
+      "HTTPS/CSRF/CORS middleware, magic-bytes upload verification, security logs, LGPD & WCAG 2.1 AA, standalone WebAuthn biometrics, 0 npm audit vulns & 37 Vitest tests.",
     galTitle: "Real App Screens (Emerald Pulse Dark Neon)",
     galSubtitle:
       "Captured directly from MyPocket running in demo mode — click any screen to inspect full resolution.",
@@ -61,7 +61,7 @@ const copy = {
     fltPlan: "Planning",
     archTitle: "Interactive Architecture & Security Explorer",
     archSubtitle:
-      "Select any layer of the v2.0.4 production stack to inspect responsibilities, cryptography, and real engineering patterns.",
+      "Select any layer of the v2.0.5 production stack to inspect responsibilities, cryptography, and real engineering patterns.",
     featTitle: "Complete Product Ecosystem",
     featSubtitle:
       "Every module built for one-handed speed on mobile without connecting bank logins or Open Finance.",
@@ -101,26 +101,26 @@ const copy = {
     footerLoc: "São Bento do Sul, SC, Brasil",
     footerGithub: "Perfil no GitHub",
     footerExtractor: "Demo Gemini Extractor",
-    eyebrow: "VERSÃO 2.0.4 • PWA FINANCEIRO OFFLINE-FIRST • REPOSITÓRIO DE PRODUÇÃO PRIVADO",
+    eyebrow: "VERSÃO 2.0.5 • PWA FINANCEIRO OFFLINE-FIRST • REPOSITÓRIO DE PRODUÇÃO PRIVADO",
     heroTitle: "PWA de Finanças Inteligentes feito para uso diário sem atrito",
     heroLead:
-      "O MyPocket une engenharia full-stack (Next.js 15, TypeScript, Supabase RLS, conformidade LGPD e WCAG 2.1 AA, modo Só Impressão Digital WebAuthn, histórico e reversão de anexos OFX/CSV, fila offline IndexedDB, backups AES-256 e Vitest) com integração direta da Gemini IA para transformar notas fiscais, áudios, prints de Pix compartilhados, OFX e CSV em clareza financeira — mesmo sem internet.",
-    m1: "LGPD + WCAG AA + Só Digital + 33 testes Vitest",
+      "O MyPocket une engenharia full-stack (Next.js 15, TypeScript, Supabase RLS, middleware HTTPS/CSRF/CORS, validação de magic bytes em uploads, conformidade LGPD e WCAG 2.1 AA, modo Só Digital WebAuthn, reversão de anexos OFX/CSV e Vitest) com integração direta da Gemini IA para transformar notas fiscais, áudios, prints de Pix compartilhados, OFX e CSV em clareza financeira — mesmo sem internet.",
+    m1: "DevSecOps + LGPD/WCAG AA + 0 Vulns + 37 testes Vitest",
     m2: "Canais: Câmera Eco RAM, Áudio, Compartilhar, OFX/CSV e Drive 24h",
-    m3: "Supabase RLS + Biometria WebAuthn + PIN PBKDF2 + AES-256",
+    m3: "Supabase RLS + CSRF/CORS + WebAuthn + AES-256",
     exploreScreens: "Explorar Telas Reais (11)",
     inspectArch: "Inspecionar Arquitetura & Segurança",
     aiClarityTitle: "Evolução real em produção:",
     aiClarityBody:
-      "Construído e evoluído ao longo de 14+ versões (v1.0 → v2.0.4) a partir do uso real no celular — integrando extração estruturada via Gemini API, conformidade LGPD/Termos/Cookies, acessibilidade WCAG 2.1 AA, desbloqueio Só Digital, reversão de importações em 1 clique, fila offline completa, testes Vitest e Row Level Security no PostgreSQL.",
+      "Construído e evoluído ao longo de 15+ versões (v1.0 → v2.0.5) a partir do uso real no celular — integrando extração estruturada via Gemini API, middleware HTTPS/CSRF/CORS, validação de magic bytes, conformidade LGPD/WCAG 2.1 AA, modo Só Digital, reversão de importações em 1 clique, 0 vulnerabilidades no npm audit e Row Level Security no PostgreSQL.",
     tabOverview: "Início",
     tabClosing: "Fechamento",
     tabCards: "Cartões",
     tabSecurity: "Segurança",
-    newBadge: "ÚLTIMA VERSÃO • v2.0.4",
-    newTitle: "Novidades da v2.0 → v2.0.4",
+    newBadge: "ÚLTIMA VERSÃO • v2.0.5",
+    newTitle: "Novidades da v2.0 → v2.0.5",
     newSubtitle:
-      "Conformidade LGPD, Termos, Cookies & WCAG 2.1 AA, modo Só Digital, reversão de anexos em 1 clique, parcelas automáticas e 33 testes Vitest.",
+      "Hardening DevSecOps (CSRF/CORS/magic bytes, 0 vulns), LGPD & WCAG 2.1 AA, modo Só Digital, reversão de anexos e 37 testes Vitest.",
     r1Title: "Alertas Inteligentes",
     r1Body:
       "Avisos discretos na Home para contas atrasadas ou vencendo em 3 dias, fechamento/vencimento de cartões e tetos de categoria acima de 80%.",
@@ -136,9 +136,9 @@ const copy = {
     r5Title: "Fila Offline 100% & Parcelas Automáticas",
     r5Body:
       "Criação automática de parcelas futuras com centavos exatos + 21 operações FIFO no IndexedDB cobrindo cartões, pessoas, metas, regras, fixas, tetos e lotes de importação offline.",
-    r6Title: "LGPD, WCAG AA, Só Digital & Vitest",
+    r6Title: "DevSecOps, LGPD, WCAG AA & Vitest",
     r6Body:
-      "Páginas dedicadas de Privacidade (LGPD), Termos, Cookies e Licenças, banner de cookies, contraste WCAG 2.1 AA e teclado, modo Só Digital WebAuthn e 33 testes Vitest.",
+      "Middleware HTTPS/CSRF/CORS, validação real de magic bytes em uploads, logs de segurança, LGPD & WCAG 2.1 AA, modo Só Digital WebAuthn, 0 vulns no npm audit e 37 testes Vitest.",
     galTitle: "Telas Reais do Aplicativo (Emerald Pulse Neon)",
     galSubtitle:
       "Capturadas diretamente do MyPocket em modo demonstração — clique em qualquer tela para ampliar.",
@@ -148,7 +148,7 @@ const copy = {
     fltPlan: "Planejamento",
     archTitle: "Explorador Interativo de Arquitetura & Segurança",
     archSubtitle:
-      "Selecione qualquer camada da stack v2.0.4 para inspecionar responsabilidades, criptografia e padrões reais de engenharia.",
+      "Selecione qualquer camada da stack v2.0.5 para inspecionar responsabilidades, criptografia e padrões reais de engenharia.",
     featTitle: "Ecossistema Completo do Produto",
     featSubtitle:
       "Cada módulo foi desenhado para velocidade com uma mão no celular, sem conectar senhas bancárias nem Open Finance.",
@@ -318,7 +318,7 @@ const stages = {
       bullets: [
         "Network-First HTML + Cache-First static bundles (/sw.js) — API routes never cached",
         "Persistent Storage API + IndexedDB snapshot & 21-op FIFO queue across every entity",
-        "LGPD/WCAG AA compliance + Import rollback + Eco-RAM camera + 33 Vitest tests",
+        "DevSecOps (CSRF/CORS/magic bytes) + LGPD/WCAG AA + 37 Vitest tests",
       ],
     },
     pt: {
@@ -327,7 +327,7 @@ const stages = {
       bullets: [
         "HTML Network-First + assets estáticos em cache (/sw.js) — rotas /api nunca em cache",
         "Armazenamento persistente + snapshot no IndexedDB e fila FIFO de 21 operações em todas as entidades",
-        "Conformidade LGPD/WCAG AA + reversão de anexos + câmera Eco RAM + 33 testes Vitest",
+        "DevSecOps (CSRF/CORS/magic bytes) + LGPD/WCAG AA + 37 testes Vitest",
       ],
     },
     code: `// Offline FIFO Queue: instant local UX + cloud sync on reconnect
@@ -493,15 +493,15 @@ const timelineData = [
     },
   },
   {
-    ver: "v1.9 → v2.0.4",
+    ver: "v1.9 → v2.0.5",
     state: "current",
     en: {
-      title: "LGPD/WCAG AA, Biometrics, Import Rollback & Vitest (Live)",
-      desc: "LGPD Privacy/Terms/Cookies/Licenses + WCAG 2.1 AA, Biometrics-Only WebAuthn + file-picker guard, 1-Click Import Rollback, Auto Installments, Offline Queue (21 ops), AES-256 Backup, Smart Alerts, AI Closing & 33 Vitest tests.",
+      title: "DevSecOps, LGPD/WCAG AA, Biometrics & Vitest (Live)",
+      desc: "HTTPS/CSRF/CORS middleware, magic-bytes upload validation, 0 npm audit vulns, LGPD & WCAG 2.1 AA, Biometrics-Only WebAuthn, 1-Click Import Rollback, Auto Installments, Offline Queue (21 ops) & 37 Vitest tests.",
     },
     pt: {
-      title: "LGPD/WCAG AA, Só Digital, Reversão & Vitest (Atual)",
-      desc: "Páginas LGPD/Termos/Cookies/Licenças + WCAG 2.1 AA, Modo Só Digital WebAuthn + proteção em arquivos, Reversão de Anexos em 1 clique, Parcelas Automáticas, Fila Offline (21 ops), Backup AES-256, Alertas, Fechamento IA e 33 testes Vitest.",
+      title: "DevSecOps, LGPD/WCAG AA, Só Digital & Vitest (Atual)",
+      desc: "Middleware HTTPS/CSRF/CORS, magic bytes em uploads, 0 vulns npm audit, LGPD & WCAG 2.1 AA, Só Digital WebAuthn, Reversão de Anexos em 1 clique, Parcelas Automáticas, Fila Offline (21 ops) e 37 testes Vitest.",
     },
   },
   {
@@ -633,7 +633,7 @@ function renderPhoneScreen() {
   } else {
     container.innerHTML = `
       <div class="balance-card">
-        <div class="balance-lbl">🛡️ ${pt ? "Segurança v2.0.4" : "v2.0.4 Security"}</div>
+        <div class="balance-lbl">🛡️ ${pt ? "Segurança v2.0.5" : "v2.0.5 Security"}</div>
         <div class="balance-num" style="font-size:1.25rem">${pt ? "Offline + Biometria" : "Offline + Biometrics"}</div>
         <div class="balance-split">
           <span>WebAuthn: <strong>OK</strong></span>
@@ -770,8 +770,8 @@ function applyLanguage(lang) {
   document.documentElement.lang = lang === "pt" ? "pt-BR" : "en";
   document.title =
     lang === "pt"
-      ? "MyPocket v2.0.4 — Smart Finance PWA | Arquitetura & Estudo de Caso"
-      : "MyPocket v2.0.4 — Smart Finance PWA | Architecture & Case Study";
+      ? "MyPocket v2.0.5 — Smart Finance PWA | Arquitetura & Estudo de Caso"
+      : "MyPocket v2.0.5 — Smart Finance PWA | Architecture & Case Study";
 
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");

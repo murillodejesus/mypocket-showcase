@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>MyPocket v2.0.4 — Smart Finance PWA | Architecture & Case Study</title>
+    <title>MyPocket v2.0.5 — Smart Finance PWA | Architecture & Case Study</title>
     <meta
       name="description"
-      content="Public product and engineering case study for MyPocket v2.0.4 — an Offline-First mobile Smart Finance PWA with LGPD compliance, WCAG 2.1 AA accessibility, biometrics-only WebAuthn lock, 1-click OFX/CSV import rollback, Next.js 15, TypeScript, Supabase RLS, Gemini API, AES-256 backups, and 33 Vitest tests."
+      content="Public product and engineering case study for MyPocket v2.0.5 — an Offline-First mobile Smart Finance PWA with DevSecOps hardening (CSRF/CORS middleware, magic-bytes upload validation, 0 npm audit vulns), LGPD & WCAG 2.1 AA compliance, biometrics-only WebAuthn lock, 1-click OFX/CSV rollback, Supabase RLS, Gemini API, and 37 Vitest tests."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -22,7 +22,7 @@
         <a href="#" class="brand">
           <span class="brand-dot" aria-hidden="true"></span>
           <span>My<span class="brand-neon">Pocket</span></span>
-          <span class="version-tag">v2.0.4</span>
+          <span class="version-tag">v2.0.5</span>
         </a>
 
         <nav class="header-nav" aria-label="Section links">
@@ -65,7 +65,7 @@
         <div class="container hero-grid">
           <div class="hero-copy">
             <p class="eyebrow" data-i18n="eyebrow">
-              VERSION 2.0.4 • OFFLINE-FIRST SMART FINANCE PWA • PRIVATE PRODUCTION REPO
+              VERSION 2.0.5 • OFFLINE-FIRST SMART FINANCE PWA • PRIVATE PRODUCTION REPO
             </p>
             <h1 data-i18n="heroTitle">
               Smart Finance PWA engineered for zero-friction daily tracking
@@ -76,9 +76,9 @@
 
             <div class="hero-metrics">
               <div class="metric">
-                <span class="metric-val">v2.0.4</span>
+                <span class="metric-val">v2.0.5</span>
                 <span class="metric-lbl" data-i18n="m1">
-                  LGPD + WCAG AA + Biometrics Lock + 33 Vitest Tests
+                  DevSecOps Hardened + LGPD/WCAG AA + 37 Vitest Tests
                 </span>
               </div>
               <div class="metric">
@@ -107,17 +107,17 @@
             <div class="ai-clarity-box">
               <strong data-i18n="aiClarityTitle">Real production evolution:</strong>
               <span data-i18n="aiClarityBody">
-                Built and refined across 14+ releases (v1.0 → v2.0.4) from real daily mobile usage — integrating Gemini API structured extraction, LGPD privacy/terms/cookies, WCAG 2.1 AA keyboard accessibility, biometrics-only WebAuthn lock, 1-click OFX/CSV rollback, offline sync queues, Vitest tests, and PostgreSQL Row Level Security.
+                Built and refined across 15+ releases (v1.0 → v2.0.5) from real daily mobile usage — integrating Gemini API structured extraction, CSRF/CORS middleware, magic-bytes upload validation, LGPD &amp; WCAG 2.1 AA compliance, biometrics-only WebAuthn lock, 1-click OFX/CSV rollback, 0 npm audit vulnerabilities, and PostgreSQL Row Level Security.
               </span>
             </div>
           </div>
 
           <!-- Interactive Mobile Phone Preview -->
-          <div class="phone-stage" aria-label="Interactive MyPocket v2.0.4 mobile preview">
+          <div class="phone-stage" aria-label="Interactive MyPocket v2.0.5 mobile preview">
             <div class="phone-frame">
               <div class="phone-notch"></div>
               <div class="phone-topbar">
-                <span class="phone-brand">My<span>Pocket</span> <small>v2.0.4</small></span>
+                <span class="phone-brand">My<span>Pocket</span> <small>v2.0.5</small></span>
                 <span class="phone-month" data-i18n="phoneMonth">Dec 2026</span>
               </div>
 
@@ -134,14 +134,14 @@
         </div>
       </section>
 
-      <!-- What's New in v2.0.4 Banner -->
+      <!-- What's New in v2.0.5 Banner -->
       <section class="section section-highlight" id="whats-new">
         <div class="container">
           <div class="section-head">
-            <span class="pill-badge" data-i18n="newBadge">LATEST RELEASE • v2.0.4</span>
-            <h2 data-i18n="newTitle">What&apos;s New in v2.0 → v2.0.4</h2>
+            <span class="pill-badge" data-i18n="newBadge">LATEST RELEASE • v2.0.5</span>
+            <h2 data-i18n="newTitle">What&apos;s New in v2.0 → v2.0.5</h2>
             <p data-i18n="newSubtitle">
-              LGPD privacy/terms/cookies &amp; WCAG 2.1 AA accessibility, biometrics-only unlock, 1-click import rollback, auto installments &amp; 33 Vitest tests.
+              DevSecOps hardening (CSRF/CORS/magic bytes, 0 audit vulns), LGPD &amp; WCAG 2.1 AA, biometrics-only lock, 1-click import rollback &amp; 37 Vitest tests.
             </p>
           </div>
 
@@ -182,10 +182,10 @@
               </p>
             </article>
             <article class="release-card">
-              <div class="release-icon">⚖️</div>
-              <h3 data-i18n="r6Title">LGPD, WCAG AA, Biometrics &amp; Vitest</h3>
+              <div class="release-icon">🛡️</div>
+              <h3 data-i18n="r6Title">DevSecOps, LGPD, WCAG AA &amp; Vitest</h3>
               <p data-i18n="r6Body">
-                Dedicated Privacy/Terms/Cookies/Licenses pages, Cookie consent banner, WCAG 2.1 AA contrast &amp; keyboard navigation, standalone WebAuthn biometrics &amp; 33 Vitest tests.
+                HTTPS/CSRF/CORS middleware, magic-bytes upload verification, security logs, LGPD &amp; WCAG 2.1 AA, standalone WebAuthn biometrics, 0 npm audit vulns &amp; 37 Vitest tests.
               </p>
             </article>
           </div>
@@ -220,7 +220,7 @@
           <div class="section-head">
             <h2 data-i18n="archTitle">Interactive Architecture &amp; Security Explorer</h2>
             <p data-i18n="archSubtitle">
-              Select any layer of the v2.0.4 production stack to inspect responsibilities, cryptography, and real engineering patterns.
+              Select any layer of the v2.0.5 production stack to inspect responsibilities, cryptography, and real engineering patterns.
             </p>
           </div>
 
@@ -325,7 +325,7 @@
     <footer class="site-footer">
       <div class="container footer-inner">
         <p>
-          <strong>Murillo de Jesus</strong> — <span data-i18n="footerLoc">São Bento do Sul, SC, Brazil</span> • <em>Learn by Practice!</em> • <code>MyPocket v2.0.4</code>
+          <strong>Murillo de Jesus</strong> — <span data-i18n="footerLoc">São Bento do Sul, SC, Brazil</span> • <em>Learn by Practice!</em> • <code>MyPocket v2.0.5</code>
         </p>
         <div class="footer-links">
           <a href="https://github.com/murillodejesus" target="_blank" rel="noreferrer" data-i18n="footerGithub">GitHub Profile</a>
