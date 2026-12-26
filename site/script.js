@@ -14,44 +14,44 @@ const copy = {
     footerLoc: "São Bento do Sul, SC, Brazil",
     footerGithub: "GitHub Profile",
     footerExtractor: "Gemini Extractor Demo",
-    eyebrow: "VERSION 2.0.5 • OFFLINE-FIRST SMART FINANCE PWA • PRIVATE PRODUCTION REPO",
+    eyebrow: "VERSION 2.1.0 • OFFLINE-FIRST SMART FINANCE PWA • PRIVATE PRODUCTION REPO",
     heroTitle: "Smart Finance PWA engineered for zero-friction daily tracking",
     heroLead:
-      "MyPocket combines full-stack engineering (Next.js 15, TypeScript, Supabase RLS, CSRF/CORS middleware, magic-bytes upload validation, LGPD & WCAG 2.1 AA compliance, biometrics-only WebAuthn lock, 1-click OFX/CSV rollback, IndexedDB offline queue & Vitest) with direct Gemini AI integration to turn receipts, voice notes, shared Pix screenshots, OFX and CSV files into clean financial insights — even offline.",
-    m1: "DevSecOps Hardened + LGPD/WCAG AA + 37 Vitest Tests",
-    m2: "Capture flows: Eco Camera, Voice, Share Target, OFX/CSV, Drive 24/7",
+      "MyPocket combines full-stack engineering (Next.js 15, TypeScript, Supabase RLS, smart credit-card closing-day billing, in-app camera with preview & zoom, 6-month cashflow forecast & simulator, free #tags, DevSecOps hardening & 46 Vitest tests) with direct Gemini AI integration to turn receipts, voice notes, shared Pix screenshots, OFX and CSV files into clean financial insights — even offline.",
+    m1: "Smart Card Closing + Cashflow Forecast + 46 Vitest Tests",
+    m2: "Capture flows: In-App Camera, Voice, Share Target, OFX/CSV, Drive 24/7",
     m3: "Supabase RLS + CSRF/CORS + WebAuthn + 0 npm audit vulns",
     exploreScreens: "Explore Real Screens (11)",
     inspectArch: "Inspect Architecture & Security",
     aiClarityTitle: "Real production evolution:",
     aiClarityBody:
-      "Built and refined across 15+ releases (v1.0 → v2.0.5) from real daily mobile usage — integrating Gemini API structured extraction, CSRF/CORS middleware, magic-bytes upload validation, LGPD & WCAG 2.1 AA compliance, biometrics-only WebAuthn lock, 1-click OFX/CSV rollback, 0 npm audit vulnerabilities, and PostgreSQL Row Level Security.",
+      "Built and refined across 16+ releases (v1.0 → v2.1.0) from real daily mobile usage — integrating Gemini API structured extraction, credit-card closing-day billing, in-app camera with preview/zoom, 6-month cashflow forecast & simulator, #tags, CSRF/CORS/magic-bytes hardening, LGPD & WCAG 2.1 AA, and PostgreSQL Row Level Security.",
     tabOverview: "Home",
     tabClosing: "AI Closing",
     tabCards: "Cards",
     tabSecurity: "Security",
-    newBadge: "LATEST RELEASE • v2.0.5",
-    newTitle: "What's New in v2.0 → v2.0.5",
+    newBadge: "LATEST RELEASE • v2.1.0",
+    newTitle: "What's New in v2.1.0",
     newSubtitle:
-      "DevSecOps hardening (CSRF/CORS/magic bytes, 0 audit vulns), LGPD & WCAG 2.1 AA, biometrics-only lock, 1-click import rollback & 37 Vitest tests.",
-    r1Title: "Smart Alerts Bar",
+      "Smart credit-card closing-day billing on photo/audio/edit, in-app camera preview & zoom, 6-month cashflow forecast & simulator, free #tags & 46 Vitest tests.",
+    r1Title: "Smart Card Closing-Day Billing",
     r1Body:
-      "Non-intrusive alerts on Home for overdue bills, bills due within 3 days, credit card closing/due dates, and category caps above 80%.",
-    r2Title: "AI Monthly Closing & Forecast",
+      "Photo, audio, text, manual & Drive credit entries ask which registered card was used and auto-route purchases on/after closing day into next month's statement.",
+    r2Title: "In-App Camera w/ Preview & Zoom",
     r2Body:
-      "Executive monthly card comparing top risers & drops vs. prior month, next-month fixed + installment projection, and Gemini AI insights.",
-    r3Title: "Import History & 1-Click Rollback",
+      "100% in-app capture (no mobile PWA reloads), smart Main 1x lens switcher, pinch & preset zoom, Eco-RAM compression (~90 KB), and review preview before AI upload.",
+    r3Title: "Cashflow Forecast & Simulator",
     r3Body:
-      "Track every OFX, CSV, receipt photo & audio import with item preview, instant Undo toast, safe batch rollback (freeing duplicate IDs), legacy batch detection & session restore.",
-    r4Title: "Eco-RAM Camera & Web Share Target",
+      "Projects 3–6 months of income, recurring bills & card installments — plus an interactive 'Can I Afford It?' purchase simulator with safer installment suggestions.",
+    r4Title: "Free Project & Trip Tags (#tag)",
     r4Body:
-      "In-app lightweight camera prevents Android OOM crashes (~150 KB receipts), plus native Android Share Sheet ingestion for Pix screenshots, PDFs & CSVs.",
-    r5Title: "100% Offline Queue & Auto Installments",
+      "Tag any transaction (#viagem, #reforma, #trabalho) to cross categories & months in Activity, 1-tap Global Search chips, and Analytics breakdowns.",
+    r5Title: "1-Click Rollback & 100% Offline Queue",
     r5Body:
-      "Auto-generate future monthly installments with exact cent rounding, plus 21 FIFO IndexedDB queue ops covering cards, people, goals, rules, recurring, caps & import batches offline.",
+      "Track and undo any OFX/CSV/photo/audio import batch, auto-generate future installments, and sync 21 FIFO IndexedDB queue ops automatically once back online.",
     r6Title: "DevSecOps, LGPD, WCAG AA & Vitest",
     r6Body:
-      "HTTPS/CSRF/CORS middleware, magic-bytes upload verification, security logs, LGPD & WCAG 2.1 AA, standalone WebAuthn biometrics, 0 npm audit vulns & 37 Vitest tests.",
+      "HTTPS/CSRF/CORS middleware, magic-bytes upload verification, security logs, LGPD & WCAG 2.1 AA, standalone WebAuthn biometrics, 0 npm audit vulns & 46 Vitest tests.",
     galTitle: "Real App Screens (Emerald Pulse Dark Neon)",
     galSubtitle:
       "Captured directly from MyPocket running in demo mode — click any screen to inspect full resolution.",
@@ -61,7 +61,7 @@ const copy = {
     fltPlan: "Planning",
     archTitle: "Interactive Architecture & Security Explorer",
     archSubtitle:
-      "Select any layer of the v2.0.5 production stack to inspect responsibilities, cryptography, and real engineering patterns.",
+      "Select any layer of the v2.1.0 production stack to inspect responsibilities, cryptography, and real engineering patterns.",
     featTitle: "Complete Product Ecosystem",
     featSubtitle:
       "Every module built for one-handed speed on mobile without connecting bank logins or Open Finance.",
@@ -101,44 +101,44 @@ const copy = {
     footerLoc: "São Bento do Sul, SC, Brasil",
     footerGithub: "Perfil no GitHub",
     footerExtractor: "Demo Gemini Extractor",
-    eyebrow: "VERSÃO 2.0.5 • PWA FINANCEIRO OFFLINE-FIRST • REPOSITÓRIO DE PRODUÇÃO PRIVADO",
+    eyebrow: "VERSÃO 2.1.0 • PWA FINANCEIRO OFFLINE-FIRST • REPOSITÓRIO DE PRODUÇÃO PRIVADO",
     heroTitle: "PWA de Finanças Inteligentes feito para uso diário sem atrito",
     heroLead:
-      "O MyPocket une engenharia full-stack (Next.js 15, TypeScript, Supabase RLS, middleware HTTPS/CSRF/CORS, validação de magic bytes em uploads, conformidade LGPD e WCAG 2.1 AA, modo Só Digital WebAuthn, reversão de anexos OFX/CSV e Vitest) com integração direta da Gemini IA para transformar notas fiscais, áudios, prints de Pix compartilhados, OFX e CSV em clareza financeira — mesmo sem internet.",
-    m1: "DevSecOps + LGPD/WCAG AA + 0 Vulns + 37 testes Vitest",
-    m2: "Canais: Câmera Eco RAM, Áudio, Compartilhar, OFX/CSV e Drive 24h",
-    m3: "Supabase RLS + CSRF/CORS + WebAuthn + AES-256",
+      "O MyPocket une engenharia full-stack (Next.js 15, TypeScript, Supabase RLS, virada inteligente de fatura na foto/áudio, câmera interna com prévia e zoom, previsão de fluxo 6m + simulador Cabe no Bolso?, #tags livres, DevSecOps e 46 testes Vitest) com integração direta da Gemini IA para transformar notas fiscais, áudios, prints de Pix compartilhados, OFX e CSV em clareza financeira — mesmo sem internet.",
+    m1: "Virada de Fatura + Fluxo 6m + 46 testes Vitest",
+    m2: "Canais: Câmera Interna, Áudio, Compartilhar, OFX/CSV e Drive 24h",
+    m3: "Supabase RLS + CSRF/CORS + WebAuthn + 0 vulns npm",
     exploreScreens: "Explorar Telas Reais (11)",
     inspectArch: "Inspecionar Arquitetura & Segurança",
     aiClarityTitle: "Evolução real em produção:",
     aiClarityBody:
-      "Construído e evoluído ao longo de 15+ versões (v1.0 → v2.0.5) a partir do uso real no celular — integrando extração estruturada via Gemini API, middleware HTTPS/CSRF/CORS, validação de magic bytes, conformidade LGPD/WCAG 2.1 AA, modo Só Digital, reversão de importações em 1 clique, 0 vulnerabilidades no npm audit e Row Level Security no PostgreSQL.",
+      "Construído e evoluído ao longo de 16+ versões (v1.0 → v2.1.0) a partir do uso real no celular — integrando extração estruturada Gemini API, virada de fatura de cartão, câmera interna com prévia/zoom, previsão de caixa 6m + simulador Cabe no Bolso?, #tags, middleware HTTPS/CSRF/CORS, LGPD/WCAG 2.1 AA e Row Level Security.",
     tabOverview: "Início",
     tabClosing: "Fechamento",
     tabCards: "Cartões",
     tabSecurity: "Segurança",
-    newBadge: "ÚLTIMA VERSÃO • v2.0.5",
-    newTitle: "Novidades da v2.0 → v2.0.5",
+    newBadge: "ÚLTIMA VERSÃO • v2.1.0",
+    newTitle: "Novidades da v2.1.0",
     newSubtitle:
-      "Hardening DevSecOps (CSRF/CORS/magic bytes, 0 vulns), LGPD & WCAG 2.1 AA, modo Só Digital, reversão de anexos e 37 testes Vitest.",
-    r1Title: "Alertas Inteligentes",
+      "Virada de fatura na foto/áudio/edição, câmera interna com prévia e zoom, previsão de fluxo 6m + simulador Cabe no Bolso?, #tags livres e 46 testes Vitest.",
+    r1Title: "Cartão & Virada de Fatura Automática",
     r1Body:
-      "Avisos discretos na Home para contas atrasadas ou vencendo em 3 dias, fechamento/vencimento de cartões e tetos de categoria acima de 80%.",
-    r2Title: "Fechamento do Mês com IA",
+      "Ao lançar por Foto, Áudio, Texto, Manual ou Drive no Crédito, o app solicita o cartão cadastrado e joga compras a partir do dia de fechamento para a fatura do mês seguinte.",
+    r2Title: "Câmera Interna c/ Prévia & Zoom",
     r2Body:
-      "Cartão executivo comparando o que mais subiu e baixou vs. mês anterior, projeção de parcelas + fixas do próximo mês e insights da Gemini IA.",
-    r3Title: "Histórico & Reversão de Anexos (1 Clique)",
+      "Captura 100% dentro do app (sem recarregar o PWA), lente Principal 1x + seletor de lentes, zoom por pinça/atalhos, Eco RAM (~90 KB) e prévia antes de enviar.",
+    r3Title: "Previsão 6m & Simulador Cabe no Bolso?",
     r3Body:
-      "Registra cada arquivo OFX, CSV, foto ou áudio importado com prévia dos itens, botão Desfazer imediato, reversão segura do lote (liberando duplicatas), detecção de lotes anteriores e restaurar.",
-    r4Title: "Câmera Eco RAM & Compartilhar Direto",
+      "Projeta entradas, contas fixas e parcelas futuras nos próximos 3–6 meses, com simulador interativo de compras parceladas e sugestão de parcelamento seguro.",
+    r4Title: "Tags & Projetos Livres (#tag)",
     r4Body:
-      "Câmera leve integrada evita erro de memória insuficiente no Android (~150 KB), mais Web Share Target para enviar prints de Pix, PDFs e CSV direto da galeria.",
-    r5Title: "Fila Offline 100% & Parcelas Automáticas",
+      "Marque lançamentos (#viagem, #reforma, #trabalho) para cruzar categorias e meses no Extrato, chips de 1 toque na Busca Global e resumo em Análises.",
+    r5Title: "Reversão em 1 Clique & Fila Offline 100%",
     r5Body:
-      "Criação automática de parcelas futuras com centavos exatos + 21 operações FIFO no IndexedDB cobrindo cartões, pessoas, metas, regras, fixas, tetos e lotes de importação offline.",
+      "Histórico de importações OFX/CSV/foto/áudio com botão Desfazer, gerador de parcelas futuras e fila IndexedDB (21 ops) sincronizando tudo ao reconectar.",
     r6Title: "DevSecOps, LGPD, WCAG AA & Vitest",
     r6Body:
-      "Middleware HTTPS/CSRF/CORS, validação real de magic bytes em uploads, logs de segurança, LGPD & WCAG 2.1 AA, modo Só Digital WebAuthn, 0 vulns no npm audit e 37 testes Vitest.",
+      "Middleware HTTPS/CSRF/CORS, validação real de magic bytes em uploads, logs de segurança, LGPD & WCAG 2.1 AA, modo Só Digital WebAuthn, 0 vulns npm e 46 testes Vitest.",
     galTitle: "Telas Reais do Aplicativo (Emerald Pulse Neon)",
     galSubtitle:
       "Capturadas diretamente do MyPocket em modo demonstração — clique em qualquer tela para ampliar.",
@@ -148,7 +148,7 @@ const copy = {
     fltPlan: "Planejamento",
     archTitle: "Explorador Interativo de Arquitetura & Segurança",
     archSubtitle:
-      "Selecione qualquer camada da stack v2.0.5 para inspecionar responsabilidades, criptografia e padrões reais de engenharia.",
+      "Selecione qualquer camada da stack v2.1.0 para inspecionar responsabilidades, criptografia e padrões reais de engenharia.",
     featTitle: "Ecossistema Completo do Produto",
     featSubtitle:
       "Cada módulo foi desenhado para velocidade com uma mão no celular, sem conectar senhas bancárias nem Open Finance.",
@@ -318,7 +318,7 @@ const stages = {
       bullets: [
         "Network-First HTML + Cache-First static bundles (/sw.js) — API routes never cached",
         "Persistent Storage API + IndexedDB snapshot & 21-op FIFO queue across every entity",
-        "DevSecOps (CSRF/CORS/magic bytes) + LGPD/WCAG AA + 37 Vitest tests",
+        "DevSecOps (CSRF/CORS/magic bytes) + LGPD/WCAG AA + 46 Vitest tests",
       ],
     },
     pt: {
@@ -327,7 +327,7 @@ const stages = {
       bullets: [
         "HTML Network-First + assets estáticos em cache (/sw.js) — rotas /api nunca em cache",
         "Armazenamento persistente + snapshot no IndexedDB e fila FIFO de 21 operações em todas as entidades",
-        "DevSecOps (CSRF/CORS/magic bytes) + LGPD/WCAG AA + 37 testes Vitest",
+        "DevSecOps (CSRF/CORS/magic bytes) + LGPD/WCAG AA + 46 testes Vitest",
       ],
     },
     code: `// Offline FIFO Queue: instant local UX + cloud sync on reconnect
@@ -494,26 +494,38 @@ const timelineData = [
   },
   {
     ver: "v1.9 → v2.0.5",
-    state: "current",
+    state: "done",
     en: {
-      title: "DevSecOps, LGPD/WCAG AA, Biometrics & Vitest (Live)",
-      desc: "HTTPS/CSRF/CORS middleware, magic-bytes upload validation, 0 npm audit vulns, LGPD & WCAG 2.1 AA, Biometrics-Only WebAuthn, 1-Click Import Rollback, Auto Installments, Offline Queue (21 ops) & 37 Vitest tests.",
+      title: "Offline-First, DevSecOps, LGPD & Biometrics",
+      desc: "IndexedDB offline queue (21 ops), HTTPS/CSRF/CORS middleware, magic-bytes upload validation, 0 npm audit vulns, LGPD & WCAG 2.1 AA, Biometrics-Only WebAuthn & 1-Click Import Rollback.",
     },
     pt: {
-      title: "DevSecOps, LGPD/WCAG AA, Só Digital & Vitest (Atual)",
-      desc: "Middleware HTTPS/CSRF/CORS, magic bytes em uploads, 0 vulns npm audit, LGPD & WCAG 2.1 AA, Só Digital WebAuthn, Reversão de Anexos em 1 clique, Parcelas Automáticas, Fila Offline (21 ops) e 37 testes Vitest.",
+      title: "Offline-First, DevSecOps, LGPD & Biometria",
+      desc: "Fila Offline IndexedDB (21 ops), middleware HTTPS/CSRF/CORS, magic bytes em uploads, 0 vulns npm, LGPD & WCAG 2.1 AA, Só Digital WebAuthn e Reversão de Anexos em 1 clique.",
     },
   },
   {
     ver: "v2.1.0",
-    state: "upcoming",
+    state: "current",
     en: {
-      title: "Future Cash Flow & Net Worth",
-      desc: "3–6 month cash flow forecast, multi-wallet Net Worth, 'Can I afford it?' simulator, free project tags & shared family mode.",
+      title: "Smart Card Closing, In-App Camera, Forecast & #Tags (Live)",
+      desc: "Card prompt & auto closing-day billing in photo/audio/edit, in-app camera w/ review preview & zoom, 3–6m cashflow forecast + 'Can I Afford It?' simulator, free #tags & 46 Vitest tests.",
     },
     pt: {
-      title: "Fluxo Futuro & Patrimônio",
-      desc: "Previsão de caixa 3–6 meses, Contas & Patrimônio Líquido, simulador 'Cabe no Bolso?', tags livres e modo compartilhado.",
+      title: "Virada de Fatura, Câmera Interna, Fluxo 6m & #Tags (Atual)",
+      desc: "Cartão e virada automática de fatura na foto/áudio/edição, câmera interna com prévia e zoom, previsão 3–6m + simulador 'Cabe no Bolso?', #tags livres e 46 testes Vitest.",
+    },
+  },
+  {
+    ver: "v2.2.0",
+    state: "upcoming",
+    en: {
+      title: "Multi-Wallet Net Worth & Shared Family Mode",
+      desc: "Real balances across checking, cash, savings & investments with Net Worth tracking, plus shared spaces for couples/families.",
+    },
+    pt: {
+      title: "Patrimônio Líquido & Modo Compartilhado",
+      desc: "Saldos reais em contas, dinheiro, caixinhas e investimentos com evolução de patrimônio líquido, mais modo compartilhado para casal/família.",
     },
   },
 ];
@@ -633,7 +645,7 @@ function renderPhoneScreen() {
   } else {
     container.innerHTML = `
       <div class="balance-card">
-        <div class="balance-lbl">🛡️ ${pt ? "Segurança v2.0.5" : "v2.0.5 Security"}</div>
+        <div class="balance-lbl">🛡️ ${pt ? "Segurança v2.1.0" : "v2.1.0 Security"}</div>
         <div class="balance-num" style="font-size:1.25rem">${pt ? "Offline + Biometria" : "Offline + Biometrics"}</div>
         <div class="balance-split">
           <span>WebAuthn: <strong>OK</strong></span>
@@ -770,8 +782,8 @@ function applyLanguage(lang) {
   document.documentElement.lang = lang === "pt" ? "pt-BR" : "en";
   document.title =
     lang === "pt"
-      ? "MyPocket v2.0.5 — Smart Finance PWA | Arquitetura & Estudo de Caso"
-      : "MyPocket v2.0.5 — Smart Finance PWA | Architecture & Case Study";
+      ? "MyPocket v2.1.0 — Smart Finance PWA | Arquitetura & Estudo de Caso"
+      : "MyPocket v2.1.0 — Smart Finance PWA | Architecture & Case Study";
 
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");
