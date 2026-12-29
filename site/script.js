@@ -14,44 +14,44 @@ const copy = {
     footerLoc: "São Bento do Sul, SC, Brazil",
     footerGithub: "GitHub Profile",
     footerExtractor: "Gemini Extractor Demo",
-    eyebrow: "VERSION 2.1.0 • OFFLINE-FIRST SMART FINANCE PWA • PRIVATE PRODUCTION REPO",
+    eyebrow: "VERSION 2.2.0 • OFFLINE-FIRST SMART FINANCE PWA • PRIVATE PRODUCTION REPO",
     heroTitle: "Smart Finance PWA engineered for zero-friction daily tracking",
     heroLead:
-      "MyPocket combines full-stack engineering (Next.js 15, TypeScript, Supabase RLS, smart credit-card closing-day billing, in-app camera with preview & zoom, 6-month cashflow forecast & simulator, free #tags, DevSecOps hardening & 46 Vitest tests) with direct Gemini AI integration to turn receipts, voice notes, shared Pix screenshots, OFX and CSV files into clean financial insights — even offline.",
-    m1: "Smart Card Closing + Cashflow Forecast + 46 Vitest Tests",
-    m2: "Capture flows: In-App Camera, Voice, Share Target, OFX/CSV, Drive 24/7",
-    m3: "Supabase RLS + CSRF/CORS + WebAuthn + 0 npm audit vulns",
+      "MyPocket combines full-stack engineering (Next.js 15, TypeScript, Supabase RLS, multi-user admin approval, 1-click personal Google Drive OAuth, pt-BR currency mask, smart credit-card closing-day billing, in-app camera preview & zoom, 6-month cashflow forecast & simulator, #tags, DevSecOps & 51 Vitest tests) with direct Gemini AI integration to turn receipts, voice notes, shared Pix screenshots, OFX and CSV files into clean financial insights — even offline.",
+    m1: "Multi-User + Drive OAuth + pt-BR Mask + 51 Vitest Tests",
+    m2: "Capture flows: In-App Camera, Voice, Share Target, OFX/CSV, Drive OAuth",
+    m3: "Supabase RLS + AES-256 Drive Tokens + WebAuthn + 0 vulns",
     exploreScreens: "Explore Real Screens (11)",
     inspectArch: "Inspect Architecture & Security",
     aiClarityTitle: "Real production evolution:",
     aiClarityBody:
-      "Built and refined across 16+ releases (v1.0 → v2.1.0) from real daily mobile usage — integrating Gemini API structured extraction, credit-card closing-day billing, in-app camera with preview/zoom, 6-month cashflow forecast & simulator, #tags, CSRF/CORS/magic-bytes hardening, LGPD & WCAG 2.1 AA, and PostgreSQL Row Level Security.",
+      "Built and refined across 17+ releases (v1.0 → v2.2.0) from real daily mobile usage — integrating multi-user admin approval, 1-click personal Google Drive OAuth (AES-256-GCM tokens), pt-BR currency mask, Gemini API structured extraction, credit-card closing-day billing, in-app camera preview/zoom, 6-month cashflow forecast & simulator, #tags, and PostgreSQL Row Level Security.",
     tabOverview: "Home",
     tabClosing: "AI Closing",
     tabCards: "Cards",
     tabSecurity: "Security",
-    newBadge: "LATEST RELEASE • v2.1.0",
-    newTitle: "What's New in v2.1.0",
+    newBadge: "LATEST RELEASE • v2.2.0",
+    newTitle: "What's New in v2.2.0 (Phase 1)",
     newSubtitle:
-      "Smart credit-card closing-day billing on photo/audio/edit, in-app camera preview & zoom, 6-month cashflow forecast & simulator, free #tags & 46 Vitest tests.",
-    r1Title: "Smart Card Closing-Day Billing",
+      "Brazilian pt-BR currency mask across all inputs, self-signup + 1-tap admin approval panel, mandatory 1-click per-user Google Drive OAuth onboarding & 51 Vitest tests.",
+    r1Title: "Brazilian pt-BR Currency Mask",
     r1Body:
-      "Photo, audio, text, manual & Drive credit entries ask which registered card was used and auto-route purchases on/after closing day into next month's statement.",
-    r2Title: "In-App Camera w/ Preview & Zoom",
+      "Dedicated CurrencyInput across all 11 monetary fields with live thousands dot and decimal comma (e.g., 1.522,59), eliminating Android keyboard comma blocking.",
+    r2Title: "Self-Signup & Admin Approval Panel",
     r2Body:
-      "100% in-app capture (no mobile PWA reloads), smart Main 1x lens switcher, pinch & preset zoom, Eco-RAM compression (~90 KB), and review preview before AI upload.",
-    r3Title: "Cashflow Forecast & Simulator",
+      "New users request access directly on the login screen (user_profiles + RLS) and are approved or blocked in 1 tap from the admin-only management modal.",
+    r3Title: "1-Click Personal Google Drive OAuth",
     r3Body:
-      "Projects 3–6 months of income, recurring bills & card installments — plus an interactive 'Can I Afford It?' purchase simulator with safer installment suggestions.",
-    r4Title: "Free Project & Trip Tags (#tag)",
+      "Mandatory onboarding for approved users: connects their own Drive with restricted drive.file scope, auto-creates MyPocket folders & stores AES-256-GCM encrypted tokens.",
+    r4Title: "Smart Card Closing & In-App Camera",
     r4Body:
-      "Tag any transaction (#viagem, #reforma, #trabalho) to cross categories & months in Activity, 1-tap Global Search chips, and Analytics breakdowns.",
-    r5Title: "1-Click Rollback & 100% Offline Queue",
+      "Card prompt & closing-day billing shift on photo/audio/edit, plus 100% in-app camera with lens switcher, pinch zoom, Eco-RAM compression & review preview.",
+    r5Title: "Cashflow Forecast, Simulator & #Tags",
     r5Body:
-      "Track and undo any OFX/CSV/photo/audio import batch, auto-generate future installments, and sync 21 FIFO IndexedDB queue ops automatically once back online.",
+      "3–6 month cashflow forecast, interactive 'Can I Afford It?' installment simulator, free project #tags across Search/Analytics & 1-click import rollback.",
     r6Title: "DevSecOps, LGPD, WCAG AA & Vitest",
     r6Body:
-      "HTTPS/CSRF/CORS middleware, magic-bytes upload verification, security logs, LGPD & WCAG 2.1 AA, standalone WebAuthn biometrics, 0 npm audit vulns & 46 Vitest tests.",
+      "HTTPS/CSRF/CORS middleware, magic-bytes upload verification, HMAC OAuth state, LGPD & WCAG 2.1 AA, standalone WebAuthn biometrics, 0 npm audit vulns & 51 Vitest tests.",
     galTitle: "Real App Screens (Emerald Pulse Dark Neon)",
     galSubtitle:
       "Captured directly from MyPocket running in demo mode — click any screen to inspect full resolution.",
@@ -61,7 +61,7 @@ const copy = {
     fltPlan: "Planning",
     archTitle: "Interactive Architecture & Security Explorer",
     archSubtitle:
-      "Select any layer of the v2.1.0 production stack to inspect responsibilities, cryptography, and real engineering patterns.",
+      "Select any layer of the v2.2.0 production stack to inspect responsibilities, cryptography, and real engineering patterns.",
     featTitle: "Complete Product Ecosystem",
     featSubtitle:
       "Every module built for one-handed speed on mobile without connecting bank logins or Open Finance.",
@@ -101,44 +101,44 @@ const copy = {
     footerLoc: "São Bento do Sul, SC, Brasil",
     footerGithub: "Perfil no GitHub",
     footerExtractor: "Demo Gemini Extractor",
-    eyebrow: "VERSÃO 2.1.0 • PWA FINANCEIRO OFFLINE-FIRST • REPOSITÓRIO DE PRODUÇÃO PRIVADO",
+    eyebrow: "VERSÃO 2.2.0 • PWA FINANCEIRO OFFLINE-FIRST • REPOSITÓRIO DE PRODUÇÃO PRIVADO",
     heroTitle: "PWA de Finanças Inteligentes feito para uso diário sem atrito",
     heroLead:
-      "O MyPocket une engenharia full-stack (Next.js 15, TypeScript, Supabase RLS, virada inteligente de fatura na foto/áudio, câmera interna com prévia e zoom, previsão de fluxo 6m + simulador Cabe no Bolso?, #tags livres, DevSecOps e 46 testes Vitest) com integração direta da Gemini IA para transformar notas fiscais, áudios, prints de Pix compartilhados, OFX e CSV em clareza financeira — mesmo sem internet.",
-    m1: "Virada de Fatura + Fluxo 6m + 46 testes Vitest",
-    m2: "Canais: Câmera Interna, Áudio, Compartilhar, OFX/CSV e Drive 24h",
-    m3: "Supabase RLS + CSRF/CORS + WebAuthn + 0 vulns npm",
+      "O MyPocket une engenharia full-stack (Next.js 15, TypeScript, Supabase RLS, cadastro com aprovação admin, Google Drive individual via OAuth em 1 clique, máscara monetária pt-BR, virada inteligente de fatura, câmera interna com prévia e zoom, previsão 6m + simulador, #tags e 51 testes Vitest) com integração direta da Gemini IA para transformar notas fiscais, áudios, prints de Pix, OFX e CSV em clareza financeira — mesmo sem internet.",
+    m1: "Multi-usuário + Drive OAuth + Máscara BR + 51 testes",
+    m2: "Canais: Câmera Interna, Áudio, Compartilhar, OFX/CSV e Drive OAuth",
+    m3: "Supabase RLS + Tokens AES-256 + WebAuthn + 0 vulns",
     exploreScreens: "Explorar Telas Reais (11)",
     inspectArch: "Inspecionar Arquitetura & Segurança",
     aiClarityTitle: "Evolução real em produção:",
     aiClarityBody:
-      "Construído e evoluído ao longo de 16+ versões (v1.0 → v2.1.0) a partir do uso real no celular — integrando extração estruturada Gemini API, virada de fatura de cartão, câmera interna com prévia/zoom, previsão de caixa 6m + simulador Cabe no Bolso?, #tags, middleware HTTPS/CSRF/CORS, LGPD/WCAG 2.1 AA e Row Level Security.",
+      "Construído e evoluído ao longo de 17+ versões (v1.0 → v2.2.0) a partir do uso real no celular — integrando cadastro com aprovação admin, Google Drive próprio em 1 clique (AES-256-GCM), máscara monetária pt-BR, extração Gemini API, virada de fatura, câmera interna com prévia/zoom, previsão 6m + simulador, #tags e Row Level Security.",
     tabOverview: "Início",
     tabClosing: "Fechamento",
     tabCards: "Cartões",
     tabSecurity: "Segurança",
-    newBadge: "ÚLTIMA VERSÃO • v2.1.0",
-    newTitle: "Novidades da v2.1.0",
+    newBadge: "ÚLTIMA VERSÃO • v2.2.0",
+    newTitle: "Novidades da v2.2.0 (Fase 1)",
     newSubtitle:
-      "Virada de fatura na foto/áudio/edição, câmera interna com prévia e zoom, previsão de fluxo 6m + simulador Cabe no Bolso?, #tags livres e 46 testes Vitest.",
-    r1Title: "Cartão & Virada de Fatura Automática",
+      "Máscara monetária pt-BR em todos os campos, cadastro com aprovação admin em 1 toque, onboarding obrigatório com Google Drive próprio via OAuth e 51 testes Vitest.",
+    r1Title: "Máscara Monetária Brasileira (pt-BR)",
     r1Body:
-      "Ao lançar por Foto, Áudio, Texto, Manual ou Drive no Crédito, o app solicita o cartão cadastrado e joga compras a partir do dia de fechamento para a fatura do mês seguinte.",
-    r2Title: "Câmera Interna c/ Prévia & Zoom",
+      "Componente CurrencyInput em todos os 11 campos de valor com ponto de milhar automático e vírgula livre para centavos (ex.: 1.522,59), eliminando o bloqueio no Android.",
+    r2Title: "Cadastro & Aprovação pelo Admin",
     r2Body:
-      "Captura 100% dentro do app (sem recarregar o PWA), lente Principal 1x + seletor de lentes, zoom por pinça/atalhos, Eco RAM (~90 KB) e prévia antes de enviar.",
-    r3Title: "Previsão 6m & Simulador Cabe no Bolso?",
+      "Novos usuários criam conta na tela de login (user_profiles + RLS) e são aprovados ou bloqueados em 1 toque no painel exclusivo do administrador.",
+    r3Title: "Google Drive Próprio via OAuth (1 Clique)",
     r3Body:
-      "Projeta entradas, contas fixas e parcelas futuras nos próximos 3–6 meses, com simulador interativo de compras parceladas e sugestão de parcelamento seguro.",
-    r4Title: "Tags & Projetos Livres (#tag)",
+      "Onboarding obrigatório para usuários aprovados: conecta o próprio Drive (escopo drive.file), cria pastas MyPocket automaticamente e guarda tokens em AES-256-GCM.",
+    r4Title: "Virada de Fatura & Câmera Interna",
     r4Body:
-      "Marque lançamentos (#viagem, #reforma, #trabalho) para cruzar categorias e meses no Extrato, chips de 1 toque na Busca Global e resumo em Análises.",
-    r5Title: "Reversão em 1 Clique & Fila Offline 100%",
+      "Escolha de cartão + virada automática de fatura na foto/áudio/edição, mais câmera 100% interna com troca de lentes, zoom por pinça, Eco RAM e prévia antes de enviar.",
+    r5Title: "Fluxo 6m, Simulador & #Tags Livres",
     r5Body:
-      "Histórico de importações OFX/CSV/foto/áudio com botão Desfazer, gerador de parcelas futuras e fila IndexedDB (21 ops) sincronizando tudo ao reconectar.",
+      "Previsão de fluxo de caixa 3–6 meses, simulador interativo 'Cabe no Bolso?', etiquetas #tag integradas à Busca Global e Análises e reversão de anexos em 1 clique.",
     r6Title: "DevSecOps, LGPD, WCAG AA & Vitest",
     r6Body:
-      "Middleware HTTPS/CSRF/CORS, validação real de magic bytes em uploads, logs de segurança, LGPD & WCAG 2.1 AA, modo Só Digital WebAuthn, 0 vulns npm e 46 testes Vitest.",
+      "Middleware HTTPS/CSRF/CORS, validação real de magic bytes, OAuth state HMAC, LGPD & WCAG 2.1 AA, Só Digital WebAuthn, 0 vulns npm e 51 testes Vitest.",
     galTitle: "Telas Reais do Aplicativo (Emerald Pulse Neon)",
     galSubtitle:
       "Capturadas diretamente do MyPocket em modo demonstração — clique em qualquer tela para ampliar.",
@@ -148,7 +148,7 @@ const copy = {
     fltPlan: "Planejamento",
     archTitle: "Explorador Interativo de Arquitetura & Segurança",
     archSubtitle:
-      "Selecione qualquer camada da stack v2.1.0 para inspecionar responsabilidades, criptografia e padrões reais de engenharia.",
+      "Selecione qualquer camada da stack v2.2.0 para inspecionar responsabilidades, criptografia e padrões reais de engenharia.",
     featTitle: "Ecossistema Completo do Produto",
     featSubtitle:
       "Cada módulo foi desenhado para velocidade com uma mão no celular, sem conectar senhas bancárias nem Open Finance.",
@@ -318,7 +318,7 @@ const stages = {
       bullets: [
         "Network-First HTML + Cache-First static bundles (/sw.js) — API routes never cached",
         "Persistent Storage API + IndexedDB snapshot & 21-op FIFO queue across every entity",
-        "DevSecOps (CSRF/CORS/magic bytes) + LGPD/WCAG AA + 46 Vitest tests",
+        "DevSecOps (CSRF/CORS/magic bytes/HMAC OAuth) + LGPD/WCAG AA + 51 Vitest tests",
       ],
     },
     pt: {
@@ -327,7 +327,7 @@ const stages = {
       bullets: [
         "HTML Network-First + assets estáticos em cache (/sw.js) — rotas /api nunca em cache",
         "Armazenamento persistente + snapshot no IndexedDB e fila FIFO de 21 operações em todas as entidades",
-        "DevSecOps (CSRF/CORS/magic bytes) + LGPD/WCAG AA + 46 testes Vitest",
+        "DevSecOps (CSRF/CORS/magic bytes/OAuth HMAC) + LGPD/WCAG AA + 51 testes Vitest",
       ],
     },
     code: `// Offline FIFO Queue: instant local UX + cloud sync on reconnect
@@ -506,26 +506,62 @@ const timelineData = [
   },
   {
     ver: "v2.1.0",
-    state: "current",
+    state: "done",
     en: {
-      title: "Smart Card Closing, In-App Camera, Forecast & #Tags (Live)",
-      desc: "Card prompt & auto closing-day billing in photo/audio/edit, in-app camera w/ review preview & zoom, 3–6m cashflow forecast + 'Can I Afford It?' simulator, free #tags & 46 Vitest tests.",
+      title: "Smart Card Closing, In-App Camera, Forecast & #Tags",
+      desc: "Card prompt & auto closing-day billing in photo/audio/edit, in-app camera w/ review preview & zoom, 3–6m cashflow forecast + 'Can I Afford It?' simulator & free #tags.",
     },
     pt: {
-      title: "Virada de Fatura, Câmera Interna, Fluxo 6m & #Tags (Atual)",
-      desc: "Cartão e virada automática de fatura na foto/áudio/edição, câmera interna com prévia e zoom, previsão 3–6m + simulador 'Cabe no Bolso?', #tags livres e 46 testes Vitest.",
+      title: "Virada de Fatura, Câmera Interna, Fluxo 6m & #Tags",
+      desc: "Cartão e virada automática de fatura na foto/áudio/edição, câmera interna com prévia e zoom, previsão 3–6m + simulador 'Cabe no Bolso?' e #tags livres.",
     },
   },
   {
     ver: "v2.2.0",
-    state: "upcoming",
+    state: "current",
     en: {
-      title: "Multi-Wallet Net Worth & Shared Family Mode",
-      desc: "Real balances across checking, cash, savings & investments with Net Worth tracking, plus shared spaces for couples/families.",
+      title: "Phase 1 — Multi-User Approval, Drive OAuth & pt-BR Mask (Live)",
+      desc: "Brazilian pt-BR currency mask across all 11 fields, self-signup + 1-tap admin approval queue, mandatory 1-click personal Google Drive OAuth (AES-256-GCM tokens) & 51 Vitest tests.",
     },
     pt: {
-      title: "Patrimônio Líquido & Modo Compartilhado",
-      desc: "Saldos reais em contas, dinheiro, caixinhas e investimentos com evolução de patrimônio líquido, mais modo compartilhado para casal/família.",
+      title: "Fase 1 — Multi-usuário, Drive OAuth & Máscara pt-BR (Atual)",
+      desc: "Máscara monetária pt-BR (1.522,59) em todos os 11 campos, cadastro com aprovação admin em 1 toque, onboarding obrigatório com Google Drive próprio via OAuth (AES-256-GCM) e 51 testes Vitest.",
+    },
+  },
+  {
+    ver: "v2.3.0",
+    state: "upcoming",
+    en: {
+      title: "Phase 2 — Daily Intelligence & Receipt QR Scanner",
+      desc: "'Safe-to-Spend' daily budget indicator on Home, Subscription & Vampire-Expense Radar (annual cost + price-hike alerts), and NFC-e receipt QR Code scanner inside the in-app camera.",
+    },
+    pt: {
+      title: "Fase 2 — Inteligência Diária & QR Code NFC-e",
+      desc: "Indicador 'Quanto posso gastar hoje?' na Home, Radar de Assinaturas & gastos recorrentes (custo anual + alerta de aumento) e leitor de QR Code de nota fiscal na Câmera Interna.",
+    },
+  },
+  {
+    ver: "v2.4.0",
+    state: "upcoming",
+    en: {
+      title: "Phase 3 — Official Telegram Bot & Tax Pack",
+      desc: "Official Telegram Bot (text, voice & receipt photo with inline confirm/card buttons linked per user) plus Annual Tax Deductibles summary with Drive receipt links.",
+    },
+    pt: {
+      title: "Fase 3 — Bot Oficial no Telegram & Pacote IR",
+      desc: "Bot oficial no Telegram (texto, áudio e foto com botões inline de confirmação e escolha de cartão por usuário) + resumo anual de dedutíveis para o Imposto de Renda com links dos comprovantes.",
+    },
+  },
+  {
+    ver: "v2.5.0",
+    state: "upcoming",
+    en: {
+      title: "Phase 4 — Net Worth, Shared Family & Health Score",
+      desc: "Multi-wallet accounts & Net Worth evolution, optional Shared Couple/Family workspace, and 0–100 Financial Health Score with optional savings challenges.",
+    },
+    pt: {
+      title: "Fase 4 — Patrimônio, Família & Saúde Financeira",
+      desc: "Contas, carteiras e evolução do Patrimônio Líquido, espaço compartilhado opcional (casal/família) e Índice de Saúde Financeira (0–100) com desafios opcionais.",
     },
   },
 ];
@@ -645,7 +681,7 @@ function renderPhoneScreen() {
   } else {
     container.innerHTML = `
       <div class="balance-card">
-        <div class="balance-lbl">🛡️ ${pt ? "Segurança v2.1.0" : "v2.1.0 Security"}</div>
+        <div class="balance-lbl">🛡️ ${pt ? "Segurança v2.2.0" : "v2.2.0 Security"}</div>
         <div class="balance-num" style="font-size:1.25rem">${pt ? "Offline + Biometria" : "Offline + Biometrics"}</div>
         <div class="balance-split">
           <span>WebAuthn: <strong>OK</strong></span>
@@ -782,8 +818,8 @@ function applyLanguage(lang) {
   document.documentElement.lang = lang === "pt" ? "pt-BR" : "en";
   document.title =
     lang === "pt"
-      ? "MyPocket v2.1.0 — Smart Finance PWA | Arquitetura & Estudo de Caso"
-      : "MyPocket v2.1.0 — Smart Finance PWA | Architecture & Case Study";
+      ? "MyPocket v2.2.0 — Smart Finance PWA | Arquitetura & Estudo de Caso"
+      : "MyPocket v2.2.0 — Smart Finance PWA | Architecture & Case Study";
 
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");

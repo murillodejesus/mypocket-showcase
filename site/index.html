@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>MyPocket v2.1.0 — Smart Finance PWA | Architecture & Case Study</title>
+    <title>MyPocket v2.2.0 — Smart Finance PWA | Architecture & Case Study</title>
     <meta
       name="description"
-      content="Public product and engineering case study for MyPocket v2.1.0 — an Offline-First mobile Smart Finance PWA with smart credit-card closing-day billing, in-app camera preview & zoom, 6-month cashflow forecast & simulator, free #tags, DevSecOps hardening (0 npm audit vulns), LGPD & WCAG 2.1 AA, Supabase RLS, Gemini API, and 46 Vitest tests."
+      content="Public product and engineering case study for MyPocket v2.2.0 — an Offline-First mobile Smart Finance PWA with multi-user admin approval, 1-click personal Google Drive OAuth onboarding, pt-BR currency mask, smart credit-card closing-day billing, in-app camera preview & zoom, 6-month cashflow forecast & simulator, #tags, DevSecOps hardening, Supabase RLS, Gemini API, and 51 Vitest tests."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -22,7 +22,7 @@
         <a href="#" class="brand">
           <span class="brand-dot" aria-hidden="true"></span>
           <span>My<span class="brand-neon">Pocket</span></span>
-          <span class="version-tag">v2.1.0</span>
+          <span class="version-tag">v2.2.0</span>
         </a>
 
         <nav class="header-nav" aria-label="Section links">
@@ -65,20 +65,20 @@
         <div class="container hero-grid">
           <div class="hero-copy">
             <p class="eyebrow" data-i18n="eyebrow">
-              VERSION 2.1.0 • OFFLINE-FIRST SMART FINANCE PWA • PRIVATE PRODUCTION REPO
+              VERSION 2.2.0 • OFFLINE-FIRST SMART FINANCE PWA • PRIVATE PRODUCTION REPO
             </p>
             <h1 data-i18n="heroTitle">
               Smart Finance PWA engineered for zero-friction daily tracking
             </h1>
             <p class="lead" data-i18n="heroLead">
-              MyPocket combines full-stack engineering (Next.js 15, TypeScript, Supabase RLS, smart credit-card closing-day billing, in-app camera with preview &amp; zoom, 6-month cashflow forecast &amp; simulator, free #tags, DevSecOps hardening &amp; 46 Vitest tests) with direct Gemini AI integration to turn receipts, voice notes, shared Pix screenshots, OFX and CSV files into clean financial insights — even offline.
+              MyPocket combines full-stack engineering (Next.js 15, TypeScript, Supabase RLS, multi-user admin approval, 1-click personal Google Drive OAuth, pt-BR currency mask, smart credit-card closing-day billing, in-app camera preview &amp; zoom, 6-month cashflow forecast &amp; simulator, #tags, DevSecOps &amp; 51 Vitest tests) with direct Gemini AI integration to turn receipts, voice notes, shared Pix screenshots, OFX and CSV files into clean financial insights — even offline.
             </p>
 
             <div class="hero-metrics">
               <div class="metric">
-                <span class="metric-val">v2.1.0</span>
+                <span class="metric-val">v2.2.0</span>
                 <span class="metric-lbl" data-i18n="m1">
-                  Smart Card Closing + Cashflow Forecast + 46 Vitest Tests
+                  Multi-User + Drive OAuth + pt-BR Mask + 51 Vitest Tests
                 </span>
               </div>
               <div class="metric">
@@ -107,17 +107,17 @@
             <div class="ai-clarity-box">
               <strong data-i18n="aiClarityTitle">Real production evolution:</strong>
               <span data-i18n="aiClarityBody">
-                Built and refined across 16+ releases (v1.0 → v2.1.0) from real daily mobile usage — integrating Gemini API structured extraction, credit-card closing-day billing, in-app camera with preview/zoom, 6-month cashflow forecast &amp; simulator, #tags, CSRF/CORS/magic-bytes hardening, LGPD &amp; WCAG 2.1 AA, and PostgreSQL Row Level Security.
+                Built and refined across 17+ releases (v1.0 → v2.2.0) from real daily mobile usage — integrating multi-user admin approval, 1-click personal Google Drive OAuth (AES-256-GCM tokens), pt-BR currency mask, Gemini API structured extraction, credit-card closing-day billing, in-app camera preview/zoom, 6-month cashflow forecast &amp; simulator, #tags, and PostgreSQL Row Level Security.
               </span>
             </div>
           </div>
 
           <!-- Interactive Mobile Phone Preview -->
-          <div class="phone-stage" aria-label="Interactive MyPocket v2.1.0 mobile preview">
+          <div class="phone-stage" aria-label="Interactive MyPocket v2.2.0 mobile preview">
             <div class="phone-frame">
               <div class="phone-notch"></div>
               <div class="phone-topbar">
-                <span class="phone-brand">My<span>Pocket</span> <small>v2.1.0</small></span>
+                <span class="phone-brand">My<span>Pocket</span> <small>v2.2.0</small></span>
                 <span class="phone-month" data-i18n="phoneMonth">Dec 2026</span>
               </div>
 
@@ -134,58 +134,58 @@
         </div>
       </section>
 
-      <!-- What's New in v2.1.0 Banner -->
+      <!-- What's New in v2.2.0 Banner -->
       <section class="section section-highlight" id="whats-new">
         <div class="container">
           <div class="section-head">
-            <span class="pill-badge" data-i18n="newBadge">LATEST RELEASE • v2.1.0</span>
-            <h2 data-i18n="newTitle">What&apos;s New in v2.1.0</h2>
+            <span class="pill-badge" data-i18n="newBadge">LATEST RELEASE • v2.2.0</span>
+            <h2 data-i18n="newTitle">What&apos;s New in v2.2.0 (Phase 1)</h2>
             <p data-i18n="newSubtitle">
-              Smart credit-card closing-day billing on photo/audio/edit, in-app camera preview &amp; zoom, 6-month cashflow forecast &amp; simulator, free #tags &amp; 46 Vitest tests.
+              Brazilian pt-BR currency mask across all inputs, self-signup + 1-tap admin approval panel, mandatory 1-click per-user Google Drive OAuth onboarding &amp; 51 Vitest tests.
             </p>
           </div>
 
           <div class="release-grid">
             <article class="release-card">
-              <div class="release-icon">💳</div>
-              <h3 data-i18n="r1Title">Smart Card Closing-Day Billing</h3>
+              <div class="release-icon">💰</div>
+              <h3 data-i18n="r1Title">Brazilian pt-BR Currency Mask</h3>
               <p data-i18n="r1Body">
-                Photo, audio, text, manual &amp; Drive credit entries ask which registered card was used and auto-route purchases on/after closing day into next month&apos;s statement.
+                Dedicated CurrencyInput across all 11 monetary fields with live thousands dot and decimal comma (e.g., 1.522,59), eliminating Android keyboard comma blocking.
               </p>
             </article>
             <article class="release-card">
-              <div class="release-icon">📸</div>
-              <h3 data-i18n="r2Title">In-App Camera w/ Preview &amp; Zoom</h3>
+              <div class="release-icon">👥</div>
+              <h3 data-i18n="r2Title">Self-Signup &amp; Admin Approval Panel</h3>
               <p data-i18n="r2Body">
-                100% in-app capture (no mobile PWA reloads), smart Main 1x lens switcher, pinch &amp; preset zoom, Eco-RAM compression (~90 KB), and review preview before AI upload.
+                New users request access directly on the login screen (user_profiles + RLS) and are approved or blocked in 1 tap from the admin-only management modal.
+              </p>
+            </article>
+            <article class="release-card">
+              <div class="release-icon">☁️</div>
+              <h3 data-i18n="r3Title">1-Click Personal Google Drive OAuth</h3>
+              <p data-i18n="r3Body">
+                Mandatory onboarding for approved users: connects their own Drive with restricted drive.file scope, auto-creates MyPocket folders &amp; stores AES-256-GCM encrypted tokens.
+              </p>
+            </article>
+            <article class="release-card">
+              <div class="release-icon">💳</div>
+              <h3 data-i18n="r4Title">Smart Card Closing &amp; In-App Camera</h3>
+              <p data-i18n="r4Body">
+                Card prompt &amp; closing-day billing shift on photo/audio/edit, plus 100% in-app camera with lens switcher, pinch zoom, Eco-RAM compression &amp; review preview.
               </p>
             </article>
             <article class="release-card">
               <div class="release-icon">🔮</div>
-              <h3 data-i18n="r3Title">Cashflow Forecast &amp; Simulator</h3>
-              <p data-i18n="r3Body">
-                Projects 3–6 months of income, recurring bills &amp; card installments — plus an interactive &ldquo;Can I Afford It?&rdquo; purchase simulator with safer installment suggestions.
-              </p>
-            </article>
-            <article class="release-card">
-              <div class="release-icon">🏷️</div>
-              <h3 data-i18n="r4Title">Free Project &amp; Trip Tags (#tag)</h3>
-              <p data-i18n="r4Body">
-                Tag any transaction (#viagem, #reforma, #trabalho) to cross categories &amp; months in Activity, 1-tap Global Search chips, and Analytics breakdowns.
-              </p>
-            </article>
-            <article class="release-card">
-              <div class="release-icon">↺</div>
-              <h3 data-i18n="r5Title">1-Click Rollback &amp; 100% Offline Queue</h3>
+              <h3 data-i18n="r5Title">Cashflow Forecast, Simulator &amp; #Tags</h3>
               <p data-i18n="r5Body">
-                Track and undo any OFX/CSV/photo/audio import batch, auto-generate future installments, and sync 21 FIFO IndexedDB queue ops automatically once back online.
+                3–6 month cashflow forecast, interactive &ldquo;Can I Afford It?&rdquo; installment simulator, free project #tags across Search/Analytics &amp; 1-click import rollback.
               </p>
             </article>
             <article class="release-card">
               <div class="release-icon">🛡️</div>
               <h3 data-i18n="r6Title">DevSecOps, LGPD, WCAG AA &amp; Vitest</h3>
               <p data-i18n="r6Body">
-                HTTPS/CSRF/CORS middleware, magic-bytes upload verification, security logs, LGPD &amp; WCAG 2.1 AA, standalone WebAuthn biometrics, 0 npm audit vulns &amp; 46 Vitest tests.
+                HTTPS/CSRF/CORS middleware, magic-bytes upload verification, HMAC OAuth state, LGPD &amp; WCAG 2.1 AA, standalone WebAuthn biometrics, 0 npm audit vulns &amp; 51 Vitest tests.
               </p>
             </article>
           </div>
@@ -220,7 +220,7 @@
           <div class="section-head">
             <h2 data-i18n="archTitle">Interactive Architecture &amp; Security Explorer</h2>
             <p data-i18n="archSubtitle">
-              Select any layer of the v2.1.0 production stack to inspect responsibilities, cryptography, and real engineering patterns.
+              Select any layer of the v2.2.0 production stack to inspect responsibilities, cryptography, and real engineering patterns.
             </p>
           </div>
 
